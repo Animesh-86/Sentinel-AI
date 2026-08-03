@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_snc_sentinel_ai.visa_record_user" name="x_snc_sentinel_ai.visa_record_user">9d9fc2ecf56243107f44beb3fa88065f</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 19:33:33</sys_created_on>
+        <sys_id>119fc2ecf56243107f44beb3fa880663</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>9d9fc2ecf56243107f44beb3fa88065f</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_embedded_help_role_119fc2ecf56243107f44beb3fa880663</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 19:33:33</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

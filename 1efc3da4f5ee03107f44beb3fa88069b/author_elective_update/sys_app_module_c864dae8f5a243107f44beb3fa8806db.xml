@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="SEVIS Tracking">8864dae8f5a243107f44beb3fa8806d7</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>SEVIS Trackings</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_snc_sentinel_ai_sevis_tracking</name>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_snc_sentinel_ai.sevis_tracking_user</roles>
+        <route/>
+        <screen/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 19:54:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c864dae8f5a243107f44beb3fa8806db</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SEVIS Trackings</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_app_module_c864dae8f5a243107f44beb3fa8806db</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 19:54:29</sys_updated_on>
+        <timeline_page/>
+        <title>SEVIS Trackings</title>
+        <uncancelable>false</uncancelable>
+        <ux_list/>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sys_app_module_c864dae8f5a243107f44beb3fa8806db</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="SEVIS Tracking">8864dae8f5a243107f44beb3fa8806d7</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>LIST</link_type><map_page/><mobile_title>SEVIS Trackings</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>x_snc_sentinel_ai_sevis_tracking</name><order/><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles>x_snc_sentinel_ai.sevis_tracking_user</roles><route/><screen/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-03 19:54:29</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>c864dae8f5a243107f44beb3fa8806db</sys_id><sys_mod_count>0</sys_mod_count><sys_name>SEVIS Trackings</sys_name><sys_overrides/><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sys_app_module_c864dae8f5a243107f44beb3fa8806db</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-03 19:54:29</sys_updated_on><timeline_page/><title>SEVIS Trackings</title><uncancelable>false</uncancelable><ux_list/><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>859201791</payload_hash>
+        <record_name>SEVIS Trackings</record_name>
+        <reverted_from/>
+        <source>92fc3da4f5ee03107f44beb3fa8806ba</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 19:54:29</sys_created_on>
+        <sys_id>8464dae8f5a243107f44beb3fa8806de</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fc93127c50000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 19:54:29</sys_updated_on>
+        <type>Module</type>
+        <update_guid>8864dae876a2431046aa157d5b8ff1dd</update_guid>
+        <update_guid_history>8864dae876a2431046aa157d5b8ff1dd:859201791</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="SEVIS Trackings">7984922cf5a243107f44beb3fa8806e3</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 19:55:10</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>450e00aa54f44098b5e85414f5f1f640</sys_id>
+        <sys_metadata>c864dae8f5a243107f44beb3fa8806db</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SEVIS Trackings</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sys_app_module_c864dae8f5a243107f44beb3fa8806db</sys_update_name>
+        <sys_update_version display_value="sys_app_module_c864dae8f5a243107f44beb3fa8806db">8464dae8f5a243107f44beb3fa8806de</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 19:55:10</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

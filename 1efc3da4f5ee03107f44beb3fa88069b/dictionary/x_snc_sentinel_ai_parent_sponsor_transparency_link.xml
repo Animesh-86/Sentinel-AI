@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="8da7aa24f56643107f44beb3fa8806d3" label="Parent/Sponsor Transparency Link" max_length="40" name="x_snc_sentinel_ai_parent_sponsor_transparency_link" type="collection">
+        <element label="Created By" mandatory="true" max_length="32" name="created_by" reference="sys_user" type="reference"/>
+        <element default="true" label="Active" mandatory="true" max_length="255" name="active" type="boolean"/>
+        <element label="Created On" mandatory="true" max_length="40" name="created_on" type="glide_date_time"/>
+        <element label="Times Accessed" max_length="40" name="times_accessed" type="integer"/>
+        <element label="Access Token" mandatory="true" max_length="64" name="access_token" type="string"/>
+        <element label="Student" mandatory="true" max_length="32" name="student" reference="x_snc_sentinel_ai_international_student" type="reference"/>
+        <element choice="3" default="english" label="Display Language" max_length="255" name="display_language" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Spanish" sequence="3" value="spanish"/>
+                <element inactive_on_update="false" label="Chinese" sequence="2" value="chinese"/>
+                <element inactive_on_update="false" label="Japanese" sequence="6" value="japanese"/>
+                <element inactive_on_update="false" label="Hindi" sequence="1" value="hindi"/>
+                <element inactive_on_update="false" label="Korean" sequence="5" value="korean"/>
+                <element inactive_on_update="false" label="English" sequence="0" value="english"/>
+                <element inactive_on_update="false" label="Arabic" sequence="4" value="arabic"/>
+            </choice>
+        </element>
+        <element label="Last Accessed" max_length="40" name="last_accessed" type="glide_date_time"/>
+        <element label="Expires On" mandatory="true" max_length="40" name="expires_on" type="glide_date_time"/>
+        <index name="index">
+            <element name="student"/>
+        </index>
+        <index name="index2">
+            <element name="created_by"/>
+        </index>
+    </element>
+</database>

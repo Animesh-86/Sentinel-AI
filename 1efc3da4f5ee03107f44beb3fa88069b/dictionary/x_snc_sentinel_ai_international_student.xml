@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="cfabcae4f56243107f44beb3fa8806ad" label="International Student" max_length="40" name="x_snc_sentinel_ai_international_student" type="collection">
+        <element label="Nationality" mandatory="true" max_length="100" name="nationality" type="string"/>
+        <element label="Emergency Phone" max_length="40" name="emergency_phone" type="phone_number_e164"/>
+        <element label="Student ID" mandatory="true" max_length="20" name="student_id" type="string"/>
+        <element label="Expected Graduation" mandatory="true" max_length="40" name="expected_graduation" type="glide_date"/>
+        <element choice="3" default="f_1" label="Visa Type" mandatory="true" max_length="255" name="visa_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="F-1" sequence="0" value="f_1"/>
+                <element inactive_on_update="false" label="M-1" sequence="2" value="m_1"/>
+                <element inactive_on_update="false" label="J-1" sequence="1" value="j_1"/>
+            </choice>
+        </element>
+        <element choice="3" default="active" label="Student Status" mandatory="true" max_length="255" name="student_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Active" sequence="0" value="active"/>
+                <element inactive_on_update="false" label="On Leave" sequence="4" value="on_leave"/>
+                <element inactive_on_update="false" label="Graduated" sequence="1" value="graduated"/>
+                <element inactive_on_update="false" label="Transferred Out" sequence="2" value="transferred_out"/>
+                <element inactive_on_update="false" label="Terminated" sequence="3" value="terminated"/>
+            </choice>
+        </element>
+        <element label="Notes" max_length="40" name="notes" type="journal"/>
+        <element default="English" label="Preferred Language" max_length="50" name="preferred_language" type="string"/>
+        <element label="First Name" mandatory="true" max_length="100" name="first_name" type="string"/>
+        <element choice="3" default="low" label="Risk Level" max_length="255" name="risk_level" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Critical" sequence="3" value="critical"/>
+                <element inactive_on_update="false" label="Low" sequence="0" value="low"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>
+                <element inactive_on_update="false" label="High" sequence="2" value="high"/>
+            </choice>
+        </element>
+        <element choice="3" default="full_time" label="Enrollment Status" mandatory="true" max_length="255" name="enrollment_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Reduced Course Load" sequence="2" value="reduced_course_load"/>
+                <element inactive_on_update="false" label="Part-Time (authorized)" sequence="1" value="part_time_authorized"/>
+                <element inactive_on_update="false" label="Graduated" sequence="4" value="graduated"/>
+                <element inactive_on_update="false" label="Full-Time" sequence="0" value="full_time"/>
+                <element inactive_on_update="false" label="Not Enrolled" sequence="3" value="not_enrolled"/>
+            </choice>
+        </element>
+        <element label="Date of Birth" mandatory="true" max_length="40" name="date_of_birth" type="glide_date"/>
+        <element label="Last Name" mandatory="true" max_length="100" name="last_name" type="string"/>
+        <element label="SEVIS ID" mandatory="true" max_length="15" name="sevis_id" type="string"/>
+        <element label="Program" mandatory="true" max_length="200" name="program" type="string"/>
+        <element label="Phone" max_length="40" name="phone" type="phone_number_e164"/>
+        <element label="Emergency Contact" max_length="200" name="emergency_contact" type="string"/>
+        <element label="Immigration Health Score" max_length="40" name="immigration_health_score" type="integer"/>
+        <element choice="1" label="Program Level" mandatory="true" max_length="40" name="program_level" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Certificate" sequence="3" value="certificate"/>
+                <element inactive_on_update="false" label="Doctorate" sequence="2" value="doctorate"/>
+                <element inactive_on_update="false" label="Master" sequence="1" value="master"/>
+                <element inactive_on_update="false" label="Non-Degree" sequence="4" value="non_degree"/>
+                <element inactive_on_update="false" label="Bachelor" sequence="0" value="bachelor"/>
+            </choice>
+        </element>
+        <element label="Assigned Advisor" mandatory="true" max_length="32" name="assigned_advisor" reference="x_snc_sentinel_ai_advisor_dso_staff" type="reference"/>
+        <element label="Email" mandatory="true" max_length="100" name="email" type="string"/>
+        <element label="User Account" mandatory="true" max_length="32" name="user_account" reference="sys_user" type="reference"/>
+        <element label="Program Start" mandatory="true" max_length="40" name="program_start" type="glide_date"/>
+        <index name="index">
+            <element name="assigned_advisor"/>
+        </index>
+        <index name="index2">
+            <element name="user_account"/>
+        </index>
+    </element>
+</database>

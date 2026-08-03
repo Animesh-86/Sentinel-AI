@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="40a65620f5e243107f44beb3fa8806ba" label="Work Authorization (OPT/CPT)" max_length="40" name="x_snc_sentinel_ai_work_authorization_opt_cpt" type="collection">
+        <element label="Supporting Documents" max_length="40" name="supporting_documents" type="file_attachment"/>
+        <element choice="1" label="Authorization Type" mandatory="true" max_length="40" name="authorization_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="STEM OPT Extension" sequence="3" value="stem_opt_extension"/>
+                <element inactive_on_update="false" label="CPT" sequence="0" value="cpt"/>
+                <element inactive_on_update="false" label="Post-Completion OPT" sequence="2" value="post_completion_opt"/>
+                <element inactive_on_update="false" label="Pre-Completion OPT" sequence="1" value="pre_completion_opt"/>
+                <element inactive_on_update="false" label="Economic Hardship" sequence="4" value="economic_hardship"/>
+            </choice>
+        </element>
+        <element label="End Date" max_length="40" name="end_date" type="glide_date"/>
+        <element label="EAD Card Number" max_length="20" name="ead_card_number" type="string"/>
+        <element label="Reviewing Advisor" max_length="32" name="reviewing_advisor" reference="x_snc_sentinel_ai_international_student" type="reference"/>
+        <element label="Student" mandatory="true" max_length="32" name="student" reference="x_snc_sentinel_ai_international_student" type="reference"/>
+        <element label="Unemployment Days Used" max_length="40" name="unemployment_days_used" type="integer"/>
+        <element choice="3" default="draft" label="Status" mandatory="true" max_length="255" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Under Review" sequence="2" value="under_review"/>
+                <element inactive_on_update="false" label="Denied" sequence="4" value="denied"/>
+                <element inactive_on_update="false" label="Submitted" sequence="1" value="submitted"/>
+                <element inactive_on_update="false" label="Approved" sequence="3" value="approved"/>
+                <element inactive_on_update="false" label="Expired" sequence="5" value="expired"/>
+                <element inactive_on_update="false" label="Draft" sequence="0" value="draft"/>
+            </choice>
+        </element>
+        <element label="Approved On" max_length="40" name="approved_on" type="glide_date"/>
+        <element label="Start Date" max_length="40" name="start_date" type="glide_date"/>
+        <element label="Application Submitted" max_length="40" name="application_submitted" type="glide_date"/>
+        <element label="Employer EIN" max_length="20" name="employer_ein" type="string"/>
+        <element label="E-Verify Registered" max_length="255" name="e_verify_registered" type="boolean"/>
+        <element label="Employer Name" max_length="200" name="employer_name" type="string"/>
+        <element label="Job Title" max_length="200" name="job_title" type="string"/>
+        <index name="index">
+            <element name="reviewing_advisor"/>
+        </index>
+        <index name="index2">
+            <element name="student"/>
+        </index>
+    </element>
+</database>

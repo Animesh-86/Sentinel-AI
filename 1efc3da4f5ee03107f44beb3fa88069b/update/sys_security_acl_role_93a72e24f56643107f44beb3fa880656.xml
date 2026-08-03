@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 21:18:49</sys_created_on>
+        <sys_id>93a72e24f56643107f44beb3fa880656</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_sentinel_ai_parent_sponsor_transparency_link.x_snc_sentinel_ai.parent_sponsor_transparency_link_user</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_security_acl display_value="x_snc_sentinel_ai_parent_sponsor_transparency_link">13a72e24f56643107f44beb3fa88064d</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_93a72e24f56643107f44beb3fa880656</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 21:18:49</sys_updated_on>
+        <sys_user_role display_value="x_snc_sentinel_ai.parent_sponsor_transparency_link_user" name="x_snc_sentinel_ai.parent_sponsor_transparency_link_user">83a7ea24f56643107f44beb3fa8806bd</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

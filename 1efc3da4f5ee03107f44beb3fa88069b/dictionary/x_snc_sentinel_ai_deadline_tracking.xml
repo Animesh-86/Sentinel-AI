@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="a73e9aacf5e243107f44beb3fa880601" label="Deadline Tracking" max_length="40" name="x_snc_sentinel_ai_deadline_tracking" type="collection">
+        <element label="Student" mandatory="true" max_length="32" name="student" reference="x_snc_sentinel_ai_international_student" type="reference"/>
+        <element label="Days Remaining" max_length="40" name="days_remaining" type="integer"/>
+        <element label="14-Day Reminder Sent" max_length="40" name="u_14_day_reminder_sent" type="boolean"/>
+        <element label="Compliance Rule" max_length="32" name="compliance_rule" reference="x_snc_sentinel_ai_regulatory_rules_engine" type="reference"/>
+        <element choice="1" label="Deadline Type" mandatory="true" max_length="255" name="deadline_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Enrollment Verification" sequence="6" value="enrollment_verification"/>
+                <element inactive_on_update="false" label="Passport Renewal" sequence="3" value="passport_renewal"/>
+                <element inactive_on_update="false" label="SEVIS Update" sequence="5" value="sevis_update"/>
+                <element inactive_on_update="false" label="Travel Signature Renewal" sequence="2" value="travel_signature_renewal"/>
+                <element inactive_on_update="false" label="I-20 Extension" sequence="4" value="i_20_extension"/>
+                <element inactive_on_update="false" label="CPT Application" sequence="1" value="cpt_application"/>
+                <element inactive_on_update="false" label="Visa Renewal" sequence="8" value="visa_renewal"/>
+                <element inactive_on_update="false" label="OPT Application" sequence="0" value="opt_application"/>
+                <element inactive_on_update="false" label="Program End" sequence="7" value="program_end"/>
+            </choice>
+        </element>
+        <element label="30-Day Reminder Sent" max_length="255" name="u_30_day_reminder_sent" type="boolean"/>
+        <element label="7-Day Reminder Sent" max_length="255" name="u_7_day_reminder_sent" type="boolean"/>
+        <element label="Related Record" max_length="100" name="related_record" type="string"/>
+        <element choice="3" default="upcoming" label="Status" mandatory="true" max_length="255" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Urgent" sequence="2" value="urgent"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="5" value="cancelled"/>
+                <element inactive_on_update="false" label="Upcoming" sequence="0" value="upcoming"/>
+                <element inactive_on_update="false" label="Warning" sequence="1" value="warning"/>
+                <element inactive_on_update="false" label="Completed" sequence="4" value="completed"/>
+                <element inactive_on_update="false" label="Overdue" sequence="3" value="overdue"/>
+            </choice>
+        </element>
+        <element label="Auto Action Taken" max_length="40" name="auto_action_taken" type="boolean"/>
+        <element label="Due Date" mandatory="true" max_length="40" name="due_date" type="glide_date"/>
+        <index name="index">
+            <element name="student"/>
+        </index>
+        <index name="index2">
+            <element name="compliance_rule"/>
+        </index>
+    </element>
+</database>

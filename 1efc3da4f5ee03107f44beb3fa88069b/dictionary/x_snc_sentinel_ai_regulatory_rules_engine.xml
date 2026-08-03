@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="6273c224f52243107f44beb3fa880676" label="Regulatory Rules Engine" max_length="40" name="x_snc_sentinel_ai_regulatory_rules_engine" type="collection">
+        <element default="10" label="Risk Weight" mandatory="true" max_length="255" name="risk_weight" type="integer"/>
+        <element label="Rule Name" mandatory="true" max_length="200" name="rule_name" type="string"/>
+        <element label="Effective Date" mandatory="true" max_length="40" name="effective_date" type="glide_date"/>
+        <element label="Run Code" mandatory="true" max_length="20" name="run_code" type="string"/>
+        <element default="true" label="Active" mandatory="true" max_length="255" name="active" type="boolean"/>
+        <element label="Description" mandatory="true" max_length="1000" name="description" type="string"/>
+        <element label="Applicable Visa Types" mandatory="true" max_length="100" name="applicable_visa_types" type="string"/>
+        <element default="30" label="Warning Days" max_length="255" name="warning_days" type="integer"/>
+        <element label="Condition Script" max_length="4000" name="condition_script" type="string"/>
+        <element label="Expiry Date" max_length="40" name="expiry_date" type="glide_date"/>
+        <element choice="1" label="Category" mandatory="true" max_length="40" name="category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Enrollment" sequence="0" value="enrollment"/>
+                <element inactive_on_update="false" label="Document" sequence="2" value="document"/>
+                <element inactive_on_update="false" label="Reporting" sequence="3" value="reporting"/>
+                <element inactive_on_update="false" label="Travel" sequence="1" value="travel"/>
+            </choice>
+        </element>
+    </element>
+</database>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="3a2df1e4f5ee03107f44beb3fa880676" label="Advisor / DSO Staff" max_length="40" name="x_snc_sentinel_ai_advisor_dso_staff" type="collection">
+        <element label="Phone" max_length="20" name="phone" type="phone_number_e164"/>
+        <element choice="3" default="general" label="Specialization" max_length="40" name="specialization" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="SEVIS Reporting" sequence="4" value="sevis_reporting"/>
+                <element inactive_on_update="false" label="F-1 Compliance" sequence="2" value="f_1_compliance"/>
+                <element inactive_on_update="false" label="General" sequence="0" value="general"/>
+                <element inactive_on_update="false" label="J-1 Exchange" sequence="3" value="j_1_exchange"/>
+                <element inactive_on_update="false" label="OPT/CPT" sequence="1" value="opt_cpt"/>
+            </choice>
+        </element>
+        <element choice="3" default="active" label="Status" mandatory="true" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="On Leave" sequence="1" value="on_leave"/>
+                <element inactive_on_update="false" label="Active" sequence="0" value="active"/>
+                <element inactive_on_update="false" label="Inactive" sequence="2" value="inactive"/>
+            </choice>
+        </element>
+        <element label="Max Caseload" max_length="50" name="max_caseload" type="integer"/>
+        <element label="Email" mandatory="true" max_length="100" name="email" type="string"/>
+        <element default="0" label="Active Cases" max_length="40" name="active_cases" type="integer"/>
+        <element label="Advisor Name" mandatory="true" max_length="32" name="advisor_name" reference="sys_user" type="reference"/>
+        <element label="Employee ID" max_length="40" name="employee_id" type="string"/>
+        <index name="index">
+            <element name="advisor_name"/>
+        </index>
+    </element>
+</database>

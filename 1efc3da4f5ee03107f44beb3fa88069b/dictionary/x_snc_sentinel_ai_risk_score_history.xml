@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="4e00e2a0f52643107f44beb3fa88064f" label="Risk Score History" max_length="40" name="x_snc_sentinel_ai_risk_score_history" type="collection">
+        <element label="Score" mandatory="true" max_length="255" name="score" type="integer"/>
+        <element label="Score Factors" max_length="4000" name="score_factors" type="string"/>
+        <element label="Deadline Sub-Score" max_length="40" name="deadline_sub_score" type="integer"/>
+        <element choice="3" default="low_80_100" label="Risk Level" mandatory="true" max_length="255" name="risk_level" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Critical (0-39)" sequence="3" value="critical_0_39"/>
+                <element inactive_on_update="false" label="High (40-59)" sequence="2" value="high_40_59"/>
+                <element inactive_on_update="false" label="Medium (60-79)" sequence="1" value="medium_60_79"/>
+                <element inactive_on_update="false" label="Low (80-100)" sequence="0" value="low_80_100"/>
+            </choice>
+        </element>
+        <element label="Document Sub-Score" max_length="40" name="document_sub_score" type="integer"/>
+        <element choice="1" label="Triggered By" max_length="40" name="triggered_by" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Policy Update" sequence="4" value="policy_update"/>
+                <element inactive_on_update="false" label="Scheduled" sequence="0" value="scheduled"/>
+                <element inactive_on_update="false" label="Manual" sequence="3" value="manual"/>
+                <element inactive_on_update="false" label="Status Change" sequence="2" value="status_change"/>
+                <element inactive_on_update="false" label="Document Upload" sequence="1" value="document_upload"/>
+            </choice>
+        </element>
+        <element label="Enrollment Sub-Score" max_length="40" name="enrollment_sub_score" type="integer"/>
+        <element label="Student" mandatory="true" max_length="32" name="student" reference="x_snc_sentinel_ai_international_student" type="reference"/>
+        <element label="Calculated At" mandatory="true" max_length="40" name="calculated_at" type="glide_date_time"/>
+        <element label="Visa Sub-Score" max_length="40" name="visa_sub_score" type="integer"/>
+        <element label="Passport Sub-Score" max_length="40" name="passport_sub_score" type="string"/>
+        <index name="index">
+            <element name="student"/>
+        </index>
+    </element>
+</database>

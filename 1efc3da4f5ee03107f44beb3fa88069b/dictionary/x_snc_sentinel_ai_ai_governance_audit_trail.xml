@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="b3552620f56643107f44beb3fa88062b" label="AI Governance Audit Trail" max_length="40" name="x_snc_sentinel_ai_ai_governance_audit_trail" type="collection">
+        <element label="Before State" max_length="4000" name="before_state" type="string"/>
+        <element label="Override Reason" max_length="1000" name="override_reason" type="string"/>
+        <element label="Action Details" mandatory="true" max_length="2000" name="action_details" type="string"/>
+        <element label="Reasoning" max_length="2000" name="reasoning" type="string"/>
+        <element label="Override Date" max_length="255" name="override_date" type="glide_date_time"/>
+        <element choice="3" default="completed" label="Status" mandatory="true" max_length="255" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Completed" sequence="0" value="completed"/>
+                <element inactive_on_update="false" label="Rolled Back" sequence="2" value="rolled_back"/>
+                <element inactive_on_update="false" label="Overriden" sequence="1" value="overriden"/>
+                <element inactive_on_update="false" label="Failed" sequence="3" value="failed"/>
+            </choice>
+        </element>
+        <element choice="1" label="Action Type" mandatory="true" max_length="40" name="action_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Policy Analyzed" sequence="5" value="policy_analyzed"/>
+                <element inactive_on_update="false" label="Case Updated" sequence="1" value="case_updated"/>
+                <element inactive_on_update="false" label="Escalated to Human" sequence="8" value="escalated_to_human"/>
+                <element inactive_on_update="false" label="Risk Score Calculated" sequence="4" value="risk_score_calculated"/>
+                <element inactive_on_update="false" label="Case Summarized" sequence="7" value="case_summarized"/>
+                <element inactive_on_update="false" label="Document Validated" sequence="3" value="document_validated"/>
+                <element inactive_on_update="false" label="Document Request Sent" sequence="0" value="document_request_sent"/>
+                <element inactive_on_update="false" label="Student Query Answered" sequence="6" value="student_query_answered"/>
+                <element inactive_on_update="false" label="Reminder Scheduled" sequence="2" value="reminder_scheduled"/>
+            </choice>
+        </element>
+        <element label="Related Student" max_length="32" name="related_student" reference="x_snc_sentinel_ai_international_student" type="reference"/>
+        <element label="Confidence Score" mandatory="true" max_length="38" name="confidence_score" type="decimal"/>
+        <element label="Target Table" max_length="100" name="target_table" type="string"/>
+        <element label="Overridden By" max_length="32" name="overridden_by" reference="sys_user" type="reference"/>
+        <element label="Executed At" mandatory="true" max_length="40" name="executed_at" type="glide_date_time"/>
+        <element label="Target Record" max_length="40" name="target_record" type="string"/>
+        <element choice="1" label="Agent Name" mandatory="true" max_length="40" name="agent_name" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Student Agent" sequence="3" value="student_agent"/>
+                <element inactive_on_update="false" label="Policy Agent" sequence="2" value="policy_agent"/>
+                <element inactive_on_update="false" label="Document Agent" sequence="1" value="document_agent"/>
+                <element inactive_on_update="false" label="Advisor Copilot" sequence="4" value="advisor_copilot"/>
+                <element inactive_on_update="false" label="Compliance Agent" sequence="0" value="compliance_agent"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="overridden_by"/>
+        </index>
+        <index name="index2">
+            <element name="related_student"/>
+        </index>
+    </element>
+</database>

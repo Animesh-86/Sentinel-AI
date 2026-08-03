@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 18:41:52</sys_created_on>
+        <sys_id>58c3ca24f52243107f44beb3fa880682</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_sentinel_ai_regulatory_rules_engine.x_snc_sentinel_ai.regulatory_rules_engine_user</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_security_acl display_value="x_snc_sentinel_ai_regulatory_rules_engine">50c3ca24f52243107f44beb3fa880679</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_58c3ca24f52243107f44beb3fa880682</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 18:41:52</sys_updated_on>
+        <sys_user_role display_value="x_snc_sentinel_ai.regulatory_rules_engine_user" name="x_snc_sentinel_ai.regulatory_rules_engine_user">3bb34a24f52243107f44beb3fa880657</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

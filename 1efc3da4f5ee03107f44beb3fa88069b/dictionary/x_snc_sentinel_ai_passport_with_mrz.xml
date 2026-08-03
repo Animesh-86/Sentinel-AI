@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="5ce1dae0f5a243107f44beb3fa880604" label="Passport with MRZ" max_length="40" name="x_snc_sentinel_ai_passport_with_mrz" type="collection">
+        <element label="Issuing Number" mandatory="true" max_length="100" name="issuing_number" type="string"/>
+        <element choice="3" default="valid" label="Status" mandatory="true" max_length="255" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pending Renewal" sequence="3" value="pending_renewal"/>
+                <element inactive_on_update="false" label="Lost" sequence="2" value="lost"/>
+                <element inactive_on_update="false" label="Valid" sequence="0" value="valid"/>
+                <element inactive_on_update="false" label="Expired" sequence="1" value="expired"/>
+            </choice>
+        </element>
+        <element label="Student" mandatory="true" max_length="32" name="student" reference="x_snc_sentinel_ai_international_student" type="reference"/>
+        <element label="Expiry Date" mandatory="true" max_length="40" name="expiry_date" type="glide_date"/>
+        <element label="Issue Date" mandatory="true" max_length="255" name="issue_date" type="glide_date"/>
+        <element label="Passport Number" mandatory="true" max_length="20" name="passport_number" type="string"/>
+        <element label="MRZ Checksum Valid" max_length="255" name="mrz_checksum_valid" type="boolean"/>
+        <element label="MRZ Line 1" max_length="50" name="mrz_line_1" type="string"/>
+        <element label="Passport Copy" max_length="40" name="passport_copy" type="file_attachment"/>
+        <element label="MRZ Validated On" max_length="40" name="mrz_validated_on" type="glide_date_time"/>
+        <element label="MRZ Line 2" max_length="50" name="mrz_line_2" type="string"/>
+        <index name="index">
+            <element name="student"/>
+        </index>
+    </element>
+</database>

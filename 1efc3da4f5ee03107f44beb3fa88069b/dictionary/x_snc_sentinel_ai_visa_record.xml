@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="b28f82ecf56243107f44beb3fa88062c" label="Visa Record" max_length="40" name="x_snc_sentinel_ai_visa_record" type="collection">
+        <element choice="1" label="Visa Type" mandatory="true" max_length="40" name="visa_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="J-1" sequence="1" value="j_1"/>
+                <element inactive_on_update="false" label="F-1" sequence="0" value="f_1"/>
+                <element inactive_on_update="false" label="M-1" sequence="2" value="m_1"/>
+            </choice>
+        </element>
+        <element choice="1" label="Number of Entries" max_length="40" name="number_of_entries" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Multiple" sequence="1" value="multiple"/>
+                <element inactive_on_update="false" label="Single" sequence="0" value="single"/>
+            </choice>
+        </element>
+        <element label="Visa Number" max_length="20" name="visa_number" type="string"/>
+        <element label="Visa Copy" max_length="40" name="visa_copy" type="file_attachment"/>
+        <element choice="3" default="valid" label="Status" mandatory="true" max_length="255" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Expired" sequence="1" value="expired"/>
+                <element inactive_on_update="false" label="Renewal" sequence="4" value="renewal"/>
+                <element inactive_on_update="false" label="Valid" sequence="0" value="valid"/>
+                <element inactive_on_update="false" label="Pending" sequence="3" value="pending"/>
+                <element inactive_on_update="false" label="Revoked" sequence="2" value="revoked"/>
+            </choice>
+        </element>
+        <element label="Issue Date" mandatory="true" max_length="40" name="issue_date" type="glide_date"/>
+        <element label="Issuing Embassy/Consulate" max_length="200" name="issuing_embassy_consulate" type="string"/>
+        <element label="Student" mandatory="true" max_length="32" name="student" reference="x_snc_sentinel_ai_international_student" type="reference"/>
+        <element label="Expiry Date" mandatory="true" max_length="40" name="expiry_date" type="glide_date"/>
+        <index name="index">
+            <element name="student"/>
+        </index>
+    </element>
+</database>

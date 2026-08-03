@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_application">
+    <sys_ui_application action="DELETE">
+        <active>true</active>
+        <hint/>
+        <name>SEVIS Tracking</name>
+        <order/>
+        <roles>x_snc_sentinel_ai.sevis_tracking_user</roles>
+        <sys_class_name>sys_ui_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 19:54:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>8064dae8f5a243107f44beb3fa8806df</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SEVIS Tracking</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_ui_application_8064dae8f5a243107f44beb3fa8806df</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 19:54:29</sys_updated_on>
+    </sys_ui_application>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sys_ui_application_8064dae8f5a243107f44beb3fa8806df</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_application"><sys_ui_application action="INSERT_OR_UPDATE"><active>true</active><hint/><name>SEVIS Tracking</name><order/><roles>x_snc_sentinel_ai.sevis_tracking_user</roles><sys_class_name>sys_ui_application</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-03 19:54:29</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>8064dae8f5a243107f44beb3fa8806df</sys_id><sys_mod_count>0</sys_mod_count><sys_name>SEVIS Tracking</sys_name><sys_overrides/><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sys_ui_application_8064dae8f5a243107f44beb3fa8806df</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-03 19:54:29</sys_updated_on></sys_ui_application></record_update>]]></payload>
+        <payload_hash>-447835657</payload_hash>
+        <record_name>SEVIS Tracking</record_name>
+        <reverted_from/>
+        <source>92fc3da4f5ee03107f44beb3fa8806ba</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 19:54:29</sys_created_on>
+        <sys_id>0464dae8f5a243107f44beb3fa8806e1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fc93127e80000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 19:54:29</sys_updated_on>
+        <type>Application Menu</type>
+        <update_guid>0864dae878a24310d486cffdf286e9e0</update_guid>
+        <update_guid_history>0864dae878a24310d486cffdf286e9e0:-447835657</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 21:32:24</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_application">sys_ui_application</sys_db_object>
+        <sys_id>567c24bb9b2447a0a944f1917005a989</sys_id>
+        <sys_metadata>8064dae8f5a243107f44beb3fa8806df</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SEVIS Tracking</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sys_ui_application_8064dae8f5a243107f44beb3fa8806df</sys_update_name>
+        <sys_update_version display_value="sys_ui_application_8064dae8f5a243107f44beb3fa8806df">0464dae8f5a243107f44beb3fa8806e1</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 21:32:24</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

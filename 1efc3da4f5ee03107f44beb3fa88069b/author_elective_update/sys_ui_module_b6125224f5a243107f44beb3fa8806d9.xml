@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_module">
+    <sys_ui_module action="DELETE">
+        <active>true</active>
+        <application display_value="Passport with MRZ">32125224f5a243107f44beb3fa8806d5</application>
+        <filter/>
+        <name>Passport with MRZs</name>
+        <order/>
+        <path/>
+        <path_relative_to_root>false</path_relative_to_root>
+        <roles>x_snc_sentinel_ai.passport_with_mrz_user</roles>
+        <sys_class_name>sys_ui_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 19:44:35</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b6125224f5a243107f44beb3fa8806d9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Passport with MRZs</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_ui_module_b6125224f5a243107f44beb3fa8806d9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 19:44:35</sys_updated_on>
+        <table>x_snc_sentinel_ai_passport_with_mrz</table>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+    </sys_ui_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sys_ui_module_b6125224f5a243107f44beb3fa8806d9</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_module"><sys_ui_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="Passport with MRZ">32125224f5a243107f44beb3fa8806d5</application><filter/><name>Passport with MRZs</name><order/><path/><path_relative_to_root>false</path_relative_to_root><roles>x_snc_sentinel_ai.passport_with_mrz_user</roles><sys_class_name>sys_ui_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-03 19:44:35</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>b6125224f5a243107f44beb3fa8806d9</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Passport with MRZs</sys_name><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sys_ui_module_b6125224f5a243107f44beb3fa8806d9</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-03 19:44:35</sys_updated_on><table>x_snc_sentinel_ai_passport_with_mrz</table><uncancelable>false</uncancelable><view_name/></sys_ui_module></record_update>]]></payload>
+        <payload_hash>-561021570</payload_hash>
+        <record_name>Passport with MRZs</record_name>
+        <reverted_from/>
+        <source>92fc3da4f5ee03107f44beb3fa8806ba</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 19:44:35</sys_created_on>
+        <sys_id>c7125224f5a243107f44beb3fa8806dd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fc92817160000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 19:44:35</sys_updated_on>
+        <type>Module</type>
+        <update_guid>cb125224c2a2431046068fe9b24e39dc</update_guid>
+        <update_guid_history>cb125224c2a2431046068fe9b24e39dc:-561021570</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-03 19:56:11</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_module">sys_ui_module</sys_db_object>
+        <sys_id>432a1fbc10aa442fa518e8ca5d925941</sys_id>
+        <sys_metadata>b6125224f5a243107f44beb3fa8806d9</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Passport with MRZs</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sys_ui_module_b6125224f5a243107f44beb3fa8806d9</sys_update_name>
+        <sys_update_version display_value="sys_ui_module_b6125224f5a243107f44beb3fa8806d9">c7125224f5a243107f44beb3fa8806dd</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-03 19:56:11</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
