@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_snc_sentinel_ai.SentinelTokenGenerator</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>SentinelTokenGenerator</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var SentinelTokenGenerator = Class.create();
+SentinelTokenGenerator.prototype = {
+    initialize: function() {},
+
+    validateToken: function(token) {
+        if (!token) return { valid: false, reason: "No token provided" };
+
+        var grLink = new GlideRecord('x_snc_sentinel_ai_parent_sponsor_transparency_link');
+        grLink.addQuery('access_token', token);
+        grLink.addQuery('active', true);
+        grLink.query();
+
+        if (grLink.next()) {
+            if (grLink.expires_on) {
+                var gdtExpires = new GlideDateTime(grLink.expires_on);
+                var gdtNow = new GlideDateTime();
+
+                if (gdtNow.getNumericValue() > gdtExpires.getNumericValue()) {
+                    grLink.active = false;
+                    grLink.update();
+                    return { valid: false, reason: "Token expired" };
+                }
+            }
+
+            // Increment access count
+            var count = parseInt(grLink.getValue('times_accessed') || 0, 10);
+            grLink.times_accessed = count + 1;
+            grLink.last_accessed = new GlideDateTime();
+            grLink.update();
+
+            return {
+                valid: true,
+                studentSysId: grLink.getValue('student'),
+                language: grLink.getValue('display_language') || 'English'
+            };
+        }
+        return { valid: false, reason: "Invalid token" };
+    },
+
+    type: 'SentinelTokenGenerator'
+};
+]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 00:54:13</sys_created_on>
+        <sys_id>e1d85be8f5ea43107f44beb3fa8806c3</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>SentinelTokenGenerator</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_script_include_e1d85be8f5ea43107f44beb3fa8806c3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 18:27:53</sys_updated_on>
+    </sys_script_include>
+</record_update>

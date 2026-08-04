@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="fea8157ca16603107f44e567eea1209d" sys_domain="global" table="x_snc_sentinel_ai_sevis_tracking" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 10:12:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b6a8157ca16603107f44e567eea120a1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_sevis_tracking" name="x_snc_sentinel_ai_sevis_tracking" sys_domain="global" view="Default view">fea8157ca16603107f44e567eea1209d</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_sentinel_ai_sevis_tracking" sys_domain="global" view="Default view">27a45a2cf5a243107f44beb3fa88064a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 10:12:06</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 10:12:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>76a8157ca16603107f44e567eea120a2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_sevis_tracking" name="x_snc_sentinel_ai_sevis_tracking" sys_domain="global" view="Default view">fea8157ca16603107f44e567eea1209d</sys_ui_form>
+            <sys_ui_section caption="Reporting " display_value="Reporting " name="x_snc_sentinel_ai_sevis_tracking" sys_domain="global" view="Default view">e2a8157ca16603107f44e567eea1209b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 10:12:06</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 10:12:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>76a8157ca16603107f44e567eea120b3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_sevis_tracking" name="x_snc_sentinel_ai_sevis_tracking" sys_domain="global" view="Default view">fea8157ca16603107f44e567eea1209d</sys_ui_form>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_snc_sentinel_ai_sevis_tracking" sys_domain="global" view="Default view">eaa8157ca16603107f44e567eea1209c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 10:12:06</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_snc_sentinel_ai_sevis_tracking</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 10:12:05</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>fea8157ca16603107f44e567eea1209d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_sentinel_ai_sevis_tracking</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+            <sys_update_name>sys_ui_form_sections_fea8157ca16603107f44e567eea1209d</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 10:12:05</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

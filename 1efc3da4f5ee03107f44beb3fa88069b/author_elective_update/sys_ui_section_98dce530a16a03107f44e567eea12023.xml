@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="Reminders Sent" section_id="98dce530a16a03107f44e567eea12023" sys_domain="global" table="x_snc_sentinel_ai_deadline_tracking" version="3" view="Student">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_30_day_reminder_sent</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:40:09</sys_created_on>
+            <sys_id>24dce530a16a03107f44e567eea120b7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Reminders Sent" display_value="Reminders Sent" name="x_snc_sentinel_ai_deadline_tracking" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">98dce530a16a03107f44e567eea12023</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:40:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_7_day_reminder_sent</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:40:09</sys_created_on>
+            <sys_id>acdce530a16a03107f44e567eea120b7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Reminders Sent" display_value="Reminders Sent" name="x_snc_sentinel_ai_deadline_tracking" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">98dce530a16a03107f44e567eea12023</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:40:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:40:09</sys_created_on>
+            <sys_id>28dce530a16a03107f44e567eea120b8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Reminders Sent" display_value="Reminders Sent" name="x_snc_sentinel_ai_deadline_tracking" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">98dce530a16a03107f44e567eea12023</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:40:09</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_14_day_reminder_sent</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:40:09</sys_created_on>
+            <sys_id>68dce530a16a03107f44e567eea120c5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Reminders Sent" display_value="Reminders Sent" name="x_snc_sentinel_ai_deadline_tracking" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">98dce530a16a03107f44e567eea12023</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:40:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>auto_action_taken</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:40:09</sys_created_on>
+            <sys_id>e0dce530a16a03107f44e567eea120c6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Reminders Sent" display_value="Reminders Sent" name="x_snc_sentinel_ai_deadline_tracking" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">98dce530a16a03107f44e567eea12023</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:40:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>Reminders Sent</caption>
+            <header>false</header>
+            <name>x_snc_sentinel_ai_deadline_tracking</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:40:08</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>98dce530a16a03107f44e567eea12023</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_sentinel_ai_deadline_tracking</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+            <sys_update_name>sys_ui_section_98dce530a16a03107f44e567eea12023</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:40:08</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Student" name="Student">d4680db0a1e203107f44e567eea1207a</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sys_ui_section_98dce530a16a03107f44e567eea12023</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Reminders Sent" section_id="98dce530a16a03107f44e567eea12023" sys_domain="global" table="x_snc_sentinel_ai_deadline_tracking" version="3" view="Student"><sys_ui_element action="INSERT_OR_UPDATE"><element>u_30_day_reminder_sent</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-04 11:40:09</sys_created_on><sys_id>24dce530a16a03107f44e567eea120b7</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Reminders Sent" display_value="Reminders Sent" name="x_snc_sentinel_ai_deadline_tracking" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">98dce530a16a03107f44e567eea12023</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-04 11:40:09</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_7_day_reminder_sent</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-04 11:40:09</sys_created_on><sys_id>acdce530a16a03107f44e567eea120b7</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Reminders Sent" display_value="Reminders Sent" name="x_snc_sentinel_ai_deadline_tracking" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">98dce530a16a03107f44e567eea12023</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-04 11:40:09</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-04 11:40:09</sys_created_on><sys_id>28dce530a16a03107f44e567eea120b8</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Reminders Sent" display_value="Reminders Sent" name="x_snc_sentinel_ai_deadline_tracking" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">98dce530a16a03107f44e567eea12023</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-04 11:40:09</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_14_day_reminder_sent</element><position>3</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-04 11:40:09</sys_created_on><sys_id>68dce530a16a03107f44e567eea120c5</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Reminders Sent" display_value="Reminders Sent" name="x_snc_sentinel_ai_deadline_tracking" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">98dce530a16a03107f44e567eea12023</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-04 11:40:09</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>auto_action_taken</element><position>4</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-04 11:40:09</sys_created_on><sys_id>e0dce530a16a03107f44e567eea120c6</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Reminders Sent" display_value="Reminders Sent" name="x_snc_sentinel_ai_deadline_tracking" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">98dce530a16a03107f44e567eea12023</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-04 11:40:09</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>Reminders Sent</caption><header>false</header><name>x_snc_sentinel_ai_deadline_tracking</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-04 11:40:08</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>98dce530a16a03107f44e567eea12023</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_snc_sentinel_ai_deadline_tracking</sys_name><sys_overrides/><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sys_ui_section_98dce530a16a03107f44e567eea12023</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-04 11:40:08</sys_updated_on><sys_user/><title>false</title><view display_value="Student" name="Student">d4680db0a1e203107f44e567eea1207a</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>1933224374</payload_hash>
+        <record_name>Deadline Tracking</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 11:40:09</sys_created_on>
+        <sys_id>e8dce530a16a03107f44e567eea120c8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fcc92eeda0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 11:40:09</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>60dce530926a0310593f039e8a57a0c8</update_guid>
+        <update_guid_history>60dce530926a0310593f039e8a57a0c8:1933224374</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 11:40:26</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>681651e80929431ea6f664688ead4fe4</sys_id>
+        <sys_metadata>98dce530a16a03107f44e567eea12023</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Reminders Sent</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent display_value="Deadline Tracking">a73e9aacf5e243107f44beb3fa880601</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sys_ui_section_98dce530a16a03107f44e567eea12023</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_98dce530a16a03107f44e567eea12023">e8dce530a16a03107f44e567eea120c8</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 11:40:26</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

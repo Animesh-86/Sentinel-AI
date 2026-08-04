@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="5ce1dae0f5a243107f44beb3fa880604" label="Passport with MRZ" max_length="40" name="x_snc_sentinel_ai_passport_with_mrz" type="collection">
-        <element label="Issuing Number" mandatory="true" max_length="100" name="issuing_number" type="string"/>
+        <element label="Issuing Country " mandatory="true" max_length="100" name="issuing_number" type="string"/>
         <element choice="3" default="valid" label="Status" mandatory="true" max_length="255" name="status" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Pending Renewal" sequence="3" value="pending_renewal"/>

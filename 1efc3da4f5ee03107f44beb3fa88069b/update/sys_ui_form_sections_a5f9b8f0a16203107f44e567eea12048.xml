@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="a5f9b8f0a16203107f44e567eea12048" sys_domain="global" table="x_snc_sentinel_ai_international_student" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 07:57:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b9f9b8f0a16203107f44e567eea12073</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_international_student" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">a5f9b8f0a16203107f44e567eea12048</sys_ui_form>
+            <sys_ui_section caption="Student Information" display_value="Student Information" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">0bcbcee4f56243107f44beb3fa880656</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 07:57:57</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 07:57:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>71f9b8f0a16203107f44e567eea12075</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_international_student" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">a5f9b8f0a16203107f44e567eea12048</sys_ui_form>
+            <sys_ui_section caption="Academic Program" display_value="Academic Program" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">e1f9b8f0a16203107f44e567eea12041</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 07:57:57</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 07:57:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3df9b8f0a16203107f44e567eea1207a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_international_student" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">a5f9b8f0a16203107f44e567eea12048</sys_ui_form>
+            <sys_ui_section caption="Immigration Status" display_value="Immigration Status" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">61f9b8f0a16203107f44e567eea12044</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 07:57:57</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 07:57:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b9f9b8f0a16203107f44e567eea12080</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_international_student" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">a5f9b8f0a16203107f44e567eea12048</sys_ui_form>
+            <sys_ui_section caption="Emergency Contact" display_value="Emergency Contact" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">69f9b8f0a16203107f44e567eea12045</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 07:57:57</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 07:57:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>bdf9b8f0a16203107f44e567eea12086</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_international_student" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">a5f9b8f0a16203107f44e567eea12048</sys_ui_form>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">61f9b8f0a16203107f44e567eea12047</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 07:57:57</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 08:07:32</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8a2cf478a16203107f44e567eea1200b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_international_student" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">a5f9b8f0a16203107f44e567eea12048</sys_ui_form>
+            <sys_ui_section caption="Information " display_value="Information " name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">ce2cb478a16203107f44e567eea120c8</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 08:07:32</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_snc_sentinel_ai_international_student</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 07:57:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>a5f9b8f0a16203107f44e567eea12048</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_sentinel_ai_international_student</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+            <sys_update_name>sys_ui_form_sections_a5f9b8f0a16203107f44e567eea12048</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 07:57:56</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

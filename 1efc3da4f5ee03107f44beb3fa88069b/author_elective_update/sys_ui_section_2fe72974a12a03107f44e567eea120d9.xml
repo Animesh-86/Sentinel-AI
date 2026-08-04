@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="Review " section_id="2fe72974a12a03107f44e567eea120d9" sys_domain="global" table="x_snc_sentinel_ai_uploaded_documents" version="3" view="Student">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>reviewed_by</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:18:47</sys_created_on>
+            <sys_id>3be76974a12a03107f44e567eea12007</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Review " display_value="Review " name="x_snc_sentinel_ai_uploaded_documents" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">2fe72974a12a03107f44e567eea120d9</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:18:47</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:18:47</sys_created_on>
+            <sys_id>b3e76974a12a03107f44e567eea12008</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Review " display_value="Review " name="x_snc_sentinel_ai_uploaded_documents" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">2fe72974a12a03107f44e567eea120d9</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:18:47</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>reviewed_on</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:18:47</sys_created_on>
+            <sys_id>3fe76974a12a03107f44e567eea12008</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Review " display_value="Review " name="x_snc_sentinel_ai_uploaded_documents" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">2fe72974a12a03107f44e567eea120d9</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:18:47</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>Review </caption>
+            <header>false</header>
+            <name>x_snc_sentinel_ai_uploaded_documents</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:18:47</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>2fe72974a12a03107f44e567eea120d9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_sentinel_ai_uploaded_documents</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+            <sys_update_name>sys_ui_section_2fe72974a12a03107f44e567eea120d9</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:18:47</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Student" name="Student">d4680db0a1e203107f44e567eea1207a</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sys_ui_section_2fe72974a12a03107f44e567eea120d9</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Review " section_id="2fe72974a12a03107f44e567eea120d9" sys_domain="global" table="x_snc_sentinel_ai_uploaded_documents" version="3" view="Student"><sys_ui_element action="INSERT_OR_UPDATE"><element>reviewed_by</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-04 11:18:47</sys_created_on><sys_id>3be76974a12a03107f44e567eea12007</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Review " display_value="Review " name="x_snc_sentinel_ai_uploaded_documents" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">2fe72974a12a03107f44e567eea120d9</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-04 11:18:47</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-04 11:18:47</sys_created_on><sys_id>b3e76974a12a03107f44e567eea12008</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Review " display_value="Review " name="x_snc_sentinel_ai_uploaded_documents" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">2fe72974a12a03107f44e567eea120d9</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-04 11:18:47</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>reviewed_on</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-04 11:18:47</sys_created_on><sys_id>3fe76974a12a03107f44e567eea12008</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Review " display_value="Review " name="x_snc_sentinel_ai_uploaded_documents" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">2fe72974a12a03107f44e567eea120d9</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-04 11:18:47</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>Review </caption><header>false</header><name>x_snc_sentinel_ai_uploaded_documents</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-04 11:18:47</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>2fe72974a12a03107f44e567eea120d9</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_snc_sentinel_ai_uploaded_documents</sys_name><sys_overrides/><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sys_ui_section_2fe72974a12a03107f44e567eea120d9</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-04 11:18:47</sys_updated_on><sys_user/><title>false</title><view display_value="Student" name="Student">d4680db0a1e203107f44e567eea1207a</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>171424295</payload_hash>
+        <record_name>Uploaded Documents</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 11:18:47</sys_created_on>
+        <sys_id>73e76974a12a03107f44e567eea1200b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fcc7f61ad0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 11:18:47</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>f7e76974872a0310d283e49d71dd740a</update_guid>
+        <update_guid_history>f7e76974872a0310d283e49d71dd740a:171424295</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 11:20:12</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>0e1ea6b3c2fd47889c9c7838695a8c64</sys_id>
+        <sys_metadata>2fe72974a12a03107f44e567eea120d9</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Review </sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent display_value="Uploaded Documents">bd81a264f52643107f44beb3fa8806ca</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sys_ui_section_2fe72974a12a03107f44e567eea120d9</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_2fe72974a12a03107f44e567eea120d9">73e76974a12a03107f44e567eea1200b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 11:20:12</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

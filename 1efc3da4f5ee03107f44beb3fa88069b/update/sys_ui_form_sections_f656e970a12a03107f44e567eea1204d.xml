@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="f656e970a12a03107f44e567eea1204d" sys_domain="global" table="x_snc_sentinel_ai_work_authorization_opt_cpt" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:11:54</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b656e970a12a03107f44e567eea120b4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_work_authorization_opt_cpt" name="x_snc_sentinel_ai_work_authorization_opt_cpt" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">f656e970a12a03107f44e567eea1204d</sys_ui_form>
+            <sys_ui_section caption="Authorization Details" display_value="Authorization Details" name="x_snc_sentinel_ai_work_authorization_opt_cpt" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">fe56e970a12a03107f44e567eea12047</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:11:54</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:11:54</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>7656e970a12a03107f44e567eea120b5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_work_authorization_opt_cpt" name="x_snc_sentinel_ai_work_authorization_opt_cpt" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">f656e970a12a03107f44e567eea1204d</sys_ui_form>
+            <sys_ui_section caption="Employer Information" display_value="Employer Information" name="x_snc_sentinel_ai_work_authorization_opt_cpt" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">7656e970a12a03107f44e567eea12049</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:11:54</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:11:54</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f656e970a12a03107f44e567eea120be</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_work_authorization_opt_cpt" name="x_snc_sentinel_ai_work_authorization_opt_cpt" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">f656e970a12a03107f44e567eea1204d</sys_ui_form>
+            <sys_ui_section caption="Documents " display_value="Documents " name="x_snc_sentinel_ai_work_authorization_opt_cpt" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">f256e970a12a03107f44e567eea1204c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:12:41</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_snc_sentinel_ai_work_authorization_opt_cpt</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:11:54</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f656e970a12a03107f44e567eea1204d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_sentinel_ai_work_authorization_opt_cpt</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+            <sys_update_name>sys_ui_form_sections_f656e970a12a03107f44e567eea1204d</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:11:54</sys_updated_on>
+            <sys_user/>
+            <view display_value="Student" name="Student">d4680db0a1e203107f44e567eea1207a</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

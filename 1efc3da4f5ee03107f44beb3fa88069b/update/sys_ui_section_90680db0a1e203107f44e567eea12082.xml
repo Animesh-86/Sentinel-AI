@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Academic Program" section_id="90680db0a1e203107f44e567eea12082" sys_domain="global" table="x_snc_sentinel_ai_international_student" version="3" view="Student">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>program</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 09:00:57</sys_created_on>
+            <sys_id>68680db0a1e203107f44e567eea120ca</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Academic Program" display_value="Academic Program" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">90680db0a1e203107f44e567eea12082</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 09:00:57</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>program_start</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 09:00:57</sys_created_on>
+            <sys_id>24680db0a1e203107f44e567eea120cb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Academic Program" display_value="Academic Program" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">90680db0a1e203107f44e567eea12082</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 09:00:57</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>enrollment_status</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 09:00:57</sys_created_on>
+            <sys_id>ec680db0a1e203107f44e567eea120cb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Academic Program" display_value="Academic Program" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">90680db0a1e203107f44e567eea12082</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 09:00:57</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 09:00:57</sys_created_on>
+            <sys_id>a8680db0a1e203107f44e567eea120cc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Academic Program" display_value="Academic Program" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">90680db0a1e203107f44e567eea12082</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 09:00:57</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>program_level</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 09:00:57</sys_created_on>
+            <sys_id>64680db0a1e203107f44e567eea120cd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Academic Program" display_value="Academic Program" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">90680db0a1e203107f44e567eea12082</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 09:00:57</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>expected_graduation</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 09:00:57</sys_created_on>
+            <sys_id>20680db0a1e203107f44e567eea120ce</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Academic Program" display_value="Academic Program" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">90680db0a1e203107f44e567eea12082</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 09:00:57</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Academic Program</caption>
+            <header>false</header>
+            <name>x_snc_sentinel_ai_international_student</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 09:00:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>90680db0a1e203107f44e567eea12082</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_sentinel_ai_international_student</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+            <sys_update_name>sys_ui_section_90680db0a1e203107f44e567eea12082</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 09:00:56</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Student" name="Student">d4680db0a1e203107f44e567eea1207a</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

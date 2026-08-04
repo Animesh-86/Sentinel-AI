@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>true</disabled>
+        <field>affected_students</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 13:19:28</sys_created_on>
+        <sys_id>938346b0a12e03107f44e567eea120e1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>affected_students</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_ui_policy_action_938346b0a12e03107f44e567eea120e1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 13:19:28</sys_updated_on>
+        <table>x_snc_sentinel_ai_policy_change_tracking</table>
+        <ui_policy display_value="Policy Update Auto Fields Read Only">1f8346b0a12e03107f44e567eea1202c</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>ignore</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=938346b0a12e03107f44e567eea120e1"/>
+</record_update>

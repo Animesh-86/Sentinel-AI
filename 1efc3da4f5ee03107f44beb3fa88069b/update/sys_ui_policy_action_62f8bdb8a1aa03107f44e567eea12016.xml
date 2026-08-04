@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>true</disabled>
+        <field>override_date</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 12:33:16</sys_created_on>
+        <sys_id>62f8bdb8a1aa03107f44e567eea12016</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>override_date</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_ui_policy_action_62f8bdb8a1aa03107f44e567eea12016</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 12:39:32</sys_updated_on>
+        <table>x_snc_sentinel_ai_ai_governance_audit_trail</table>
+        <ui_policy display_value="Agent Action Log Read Only">aef87db8a1aa03107f44e567eea1203a</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>ignore</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=62f8bdb8a1aa03107f44e567eea12016"/>
+</record_update>

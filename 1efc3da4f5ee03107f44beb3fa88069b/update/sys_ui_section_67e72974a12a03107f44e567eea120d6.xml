@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Document Info" section_id="67e72974a12a03107f44e567eea120d6" sys_domain="global" table="x_snc_sentinel_ai_uploaded_documents" version="3" view="Student">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>student</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:18:47</sys_created_on>
+            <sys_id>bbe72974a12a03107f44e567eea120f0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Document Info" display_value="Document Info" name="x_snc_sentinel_ai_uploaded_documents" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">67e72974a12a03107f44e567eea120d6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:18:47</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>uploaded_on</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:18:47</sys_created_on>
+            <sys_id>77e72974a12a03107f44e567eea120f1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Document Info" display_value="Document Info" name="x_snc_sentinel_ai_uploaded_documents" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">67e72974a12a03107f44e567eea120d6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:18:47</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>validation_status</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:18:47</sys_created_on>
+            <sys_id>ffe72974a12a03107f44e567eea120f1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Document Info" display_value="Document Info" name="x_snc_sentinel_ai_uploaded_documents" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">67e72974a12a03107f44e567eea120d6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:18:47</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:18:47</sys_created_on>
+            <sys_id>7be72974a12a03107f44e567eea120f2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Document Info" display_value="Document Info" name="x_snc_sentinel_ai_uploaded_documents" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">67e72974a12a03107f44e567eea120d6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:18:47</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>document_type</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:18:47</sys_created_on>
+            <sys_id>f3e72974a12a03107f44e567eea120f3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Document Info" display_value="Document Info" name="x_snc_sentinel_ai_uploaded_documents" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">67e72974a12a03107f44e567eea120d6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:18:47</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>uploaded_by</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:18:47</sys_created_on>
+            <sys_id>7fe72974a12a03107f44e567eea120f3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Document Info" display_value="Document Info" name="x_snc_sentinel_ai_uploaded_documents" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">67e72974a12a03107f44e567eea120d6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:18:47</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Document Info</caption>
+            <header>false</header>
+            <name>x_snc_sentinel_ai_uploaded_documents</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 11:18:47</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>67e72974a12a03107f44e567eea120d6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_sentinel_ai_uploaded_documents</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+            <sys_update_name>sys_ui_section_67e72974a12a03107f44e567eea120d6</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 11:18:47</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Student" name="Student">d4680db0a1e203107f44e567eea1207a</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Immigration Status" section_id="61f9b8f0a16203107f44e567eea12044" sys_domain="global" table="x_snc_sentinel_ai_international_student" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>visa_type</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 07:57:58</sys_created_on>
+            <sys_id>8af9b8f0a16203107f44e567eea120d1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Immigration Status" display_value="Immigration Status" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">61f9b8f0a16203107f44e567eea12044</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 07:57:58</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>immigration_health_score</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 07:57:58</sys_created_on>
+            <sys_id>82f9b8f0a16203107f44e567eea120d2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Immigration Status" display_value="Immigration Status" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">61f9b8f0a16203107f44e567eea12044</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 07:57:58</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assigned_advisor</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 07:57:58</sys_created_on>
+            <sys_id>8af9b8f0a16203107f44e567eea120d2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Immigration Status" display_value="Immigration Status" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">61f9b8f0a16203107f44e567eea12044</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 07:57:58</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 07:57:58</sys_created_on>
+            <sys_id>82f9b8f0a16203107f44e567eea120d3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Immigration Status" display_value="Immigration Status" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">61f9b8f0a16203107f44e567eea12044</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 07:57:58</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>sevis_id</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 07:57:58</sys_created_on>
+            <sys_id>8af9b8f0a16203107f44e567eea120d3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Immigration Status" display_value="Immigration Status" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">61f9b8f0a16203107f44e567eea12044</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 07:57:58</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>risk_level</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 07:57:58</sys_created_on>
+            <sys_id>82f9b8f0a16203107f44e567eea120d4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Immigration Status" display_value="Immigration Status" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">61f9b8f0a16203107f44e567eea12044</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 07:57:58</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>student_status</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 07:57:58</sys_created_on>
+            <sys_id>8af9b8f0a16203107f44e567eea120d4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Immigration Status" display_value="Immigration Status" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">61f9b8f0a16203107f44e567eea12044</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 07:57:58</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Immigration Status</caption>
+            <header>false</header>
+            <name>x_snc_sentinel_ai_international_student</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 07:57:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>61f9b8f0a16203107f44e567eea12044</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_sentinel_ai_international_student</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+            <sys_update_name>sys_ui_section_61f9b8f0a16203107f44e567eea12044</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 07:57:56</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

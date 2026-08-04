@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>e_verify_registered</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 10:58:58</sys_created_on>
+        <sys_id>a56321b8a1e603107f44e567eea120a4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>e_verify_registered</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_ui_policy_action_a56321b8a1e603107f44e567eea120a4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 10:58:58</sys_updated_on>
+        <table>x_snc_sentinel_ai_work_authorization_opt_cpt</table>
+        <ui_policy display_value="Hide E-Verify Registered for non-STEM OPT">e16321b8a1e603107f44e567eea120a1</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>false</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=a56321b8a1e603107f44e567eea120a4"/>
+</record_update>

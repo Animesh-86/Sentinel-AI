@@ -22,7 +22,7 @@
         </element>
         <element label="Notes" max_length="40" name="notes" type="journal"/>
         <element default="English" label="Preferred Language" max_length="50" name="preferred_language" type="string"/>
-        <element label="First Name" mandatory="true" max_length="100" name="first_name" type="string"/>
+        <element display="true" label="First Name" mandatory="true" max_length="100" name="first_name" type="string"/>
         <element choice="3" default="low" label="Risk Level" max_length="255" name="risk_level" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Critical" sequence="3" value="critical"/>

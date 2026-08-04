@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="90e39dfca12603107f44e567eea120ba" sys_domain="global" table="x_snc_sentinel_ai_passport_with_mrz" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 09:51:10</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>50e3ddfca12603107f44e567eea12008</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_passport_with_mrz" name="x_snc_sentinel_ai_passport_with_mrz" sys_domain="global" view="Default view">90e39dfca12603107f44e567eea120ba</sys_ui_form>
+            <sys_ui_section caption="Passport Details" display_value="Passport Details" name="x_snc_sentinel_ai_passport_with_mrz" sys_domain="global" view="Default view">61521624f5a243107f44beb3fa88067f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 09:51:10</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 09:51:10</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>10e3ddfca12603107f44e567eea12009</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_passport_with_mrz" name="x_snc_sentinel_ai_passport_with_mrz" sys_domain="global" view="Default view">90e39dfca12603107f44e567eea120ba</sys_ui_form>
+            <sys_ui_section caption="MRZ Verification" display_value="MRZ Verification" name="x_snc_sentinel_ai_passport_with_mrz" sys_domain="global" view="Default view">44e39dfca12603107f44e567eea120b7</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 09:51:10</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 09:51:10</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>14e3ddfca12603107f44e567eea1200d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_passport_with_mrz" name="x_snc_sentinel_ai_passport_with_mrz" sys_domain="global" view="Default view">90e39dfca12603107f44e567eea120ba</sys_ui_form>
+            <sys_ui_section caption="Attachment" display_value="Attachment" name="x_snc_sentinel_ai_passport_with_mrz" sys_domain="global" view="Default view">5ce39dfca12603107f44e567eea120b8</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 09:51:10</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_snc_sentinel_ai_passport_with_mrz</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 09:51:10</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>90e39dfca12603107f44e567eea120ba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_sentinel_ai_passport_with_mrz</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+            <sys_update_name>sys_ui_form_sections_90e39dfca12603107f44e567eea120ba</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 09:51:10</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

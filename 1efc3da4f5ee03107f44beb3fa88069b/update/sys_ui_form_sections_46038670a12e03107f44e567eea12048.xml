@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="46038670a12e03107f44e567eea12048" sys_domain="global" table="x_snc_sentinel_ai_policy_change_tracking" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 13:17:13</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>a6038670a12e03107f44e567eea1204b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_policy_change_tracking" name="x_snc_sentinel_ai_policy_change_tracking" sys_domain="global" view="Default view">46038670a12e03107f44e567eea12048</sys_ui_form>
+            <sys_ui_section caption="Policy Info" display_value="Policy Info" name="x_snc_sentinel_ai_policy_change_tracking" sys_domain="global" view="Default view">1bb822e4f56643107f44beb3fa8806c4</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 13:17:13</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 13:17:13</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>66038670a12e03107f44e567eea1204c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_policy_change_tracking" name="x_snc_sentinel_ai_policy_change_tracking" sys_domain="global" view="Default view">46038670a12e03107f44e567eea12048</sys_ui_form>
+            <sys_ui_section caption="Description " display_value="Description " name="x_snc_sentinel_ai_policy_change_tracking" sys_domain="global" view="Default view">8e038670a12e03107f44e567eea12044</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 13:17:13</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 13:17:13</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ee038670a12e03107f44e567eea12075</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_policy_change_tracking" name="x_snc_sentinel_ai_policy_change_tracking" sys_domain="global" view="Default view">46038670a12e03107f44e567eea12048</sys_ui_form>
+            <sys_ui_section caption="AI Analysis" display_value="AI Analysis" name="x_snc_sentinel_ai_policy_change_tracking" sys_domain="global" view="Default view">42038670a12e03107f44e567eea12046</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 13:17:13</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 13:17:13</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>66038670a12e03107f44e567eea1207a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_policy_change_tracking" name="x_snc_sentinel_ai_policy_change_tracking" sys_domain="global" view="Default view">46038670a12e03107f44e567eea12048</sys_ui_form>
+            <sys_ui_section caption="Impact " display_value="Impact " name="x_snc_sentinel_ai_policy_change_tracking" sys_domain="global" view="Default view">06038670a12e03107f44e567eea12047</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 13:17:13</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_snc_sentinel_ai_policy_change_tracking</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 13:17:12</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>46038670a12e03107f44e567eea12048</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_sentinel_ai_policy_change_tracking</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+            <sys_update_name>sys_ui_form_sections_46038670a12e03107f44e567eea12048</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 13:17:12</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

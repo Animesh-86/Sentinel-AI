@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_snc_sentinel_ai.SentinelMRZValidator</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>SentinelMRZValidator</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var SentinelMRZValidator = Class.create();
+SentinelMRZValidator.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+
+    validateMRZAjax: function() {
+        var line1 = this.getParameter('sysparm_line1');
+        var line2 = this.getParameter('sysparm_line2');
+        return JSON.stringify(this.validateMRZ(line1, line2));
+    },
+
+    validateMRZ: function(line1, line2) {
+        if (!line2 || line2.length < 44) {
+            return { valid: false, reason: "MRZ Line 2 incomplete (must be 44 chars)" };
+        }
+
+        // Standard ICAO 9303 TD3 Line 2 Parsing:
+        // Position 0-8: Document Number (9 chars)
+        // Position 9: Document Number Check Digit (1 char)
+        // Position 10-12: Nationality (3 chars)
+        // Position 13-18: Date of Birth YYMMDD (6 chars)
+        // Position 19: DOB Check Digit (1 char)
+        // Position 20: Sex (1 char)
+        // Position 21-26: Expiry Date YYMMDD (6 chars)
+        // Position 27: Expiry Check Digit (1 char)
+        
+        var docNum = line2.substring(0, 9);
+        var docNumCheck = line2.substring(9, 10);
+        var dob = line2.substring(13, 19);
+        var dobCheck = line2.substring(19, 20);
+        var exp = line2.substring(21, 27);
+        var expCheck = line2.substring(27, 28);
+
+        var calcDocCheck = this._calcCheckDigit(docNum);
+        var calcDobCheck = this._calcCheckDigit(dob);
+        var calcExpCheck = this._calcCheckDigit(exp);
+
+        var isDocValid = (calcDocCheck == docNumCheck);
+        var isDobValid = (calcDobCheck == dobCheck);
+        var isExpValid = (calcExpCheck == expCheck);
+
+        var isValid = isDocValid && isDobValid && isExpValid;
+
+        return {
+            valid: isValid,
+            docNumberValid: isDocValid,
+            dobValid: isDobValid,
+            expiryValid: isExpValid,
+            details: {
+                docNum: docNum,
+                calcDocCheck: calcDocCheck,
+                actualDocCheck: docNumCheck,
+                dob: dob,
+                calcDobCheck: calcDobCheck,
+                actualDobCheck: dobCheck,
+                exp: exp,
+                calcExpCheck: calcExpCheck,
+                actualExpCheck: expCheck
+            }
+        };
+    },
+
+    _calcCheckDigit: function(input) {
+        var weights = [7, 3, 1];
+        var sum = 0;
+        for (var i = 0; i < input.length; i++) {
+            var charCode = input.charCodeAt(i);
+            var val = 0;
+            if (charCode >= 48 && charCode <= 57) val = charCode - 48; // 0-9
+            else if (charCode >= 65 && charCode <= 90) val = charCode - 55; // A-Z
+            else val = 0; // '<' filler or special
+            sum += val * weights[i % 3];
+        }
+        return (sum % 10).toString();
+    },
+
+    type: 'SentinelMRZValidator'
+});
+]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 00:52:52</sys_created_on>
+        <sys_id>bd38dbe8f5ea43107f44beb3fa8806a6</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>SentinelMRZValidator</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_script_include_bd38dbe8f5ea43107f44beb3fa8806a6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 18:15:58</sys_updated_on>
+    </sys_script_include>
+</record_update>

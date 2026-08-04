@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="DELETE">
+        <cleared>false</cleared>
+        <disabled>true</disabled>
+        <field>expected_graduation</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 08:32:32</sys_created_on>
+        <sys_id>9ce10df0a1a203107f44e567eea1202f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>expected_graduation</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_ui_policy_action_9ce10df0a1a203107f44e567eea1202f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 08:32:32</sys_updated_on>
+        <table>x_snc_sentinel_ai_international_student</table>
+        <ui_policy display_value="Make fields read-only when Student Status is Graduated">5ce1c9f0a1a203107f44e567eea120ac</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>ignore</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="DELETE" query="documentkey=9ce10df0a1a203107f44e567eea1202f"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sys_ui_policy_action_9ce10df0a1a203107f44e567eea1202f</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>true</disabled><field>expected_graduation</field><field_message/><field_message_type>none</field_message_type><mandatory>ignore</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-04 08:32:32</sys_created_on><sys_id>9ce10df0a1a203107f44e567eea1202f</sys_id><sys_mod_count>0</sys_mod_count><sys_name>expected_graduation</sys_name><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sys_ui_policy_action_9ce10df0a1a203107f44e567eea1202f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-04 08:32:32</sys_updated_on><table>x_snc_sentinel_ai_international_student</table><ui_policy display_value="Make fields read-only when Student Status is Graduated">5ce1c9f0a1a203107f44e567eea120ac</ui_policy><value/><value_action>ignore</value_action><visible>ignore</visible></sys_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=9ce10df0a1a203107f44e567eea1202f"/></record_update>]]></payload>
+        <payload_hash>-2052386593</payload_hash>
+        <record_name>expected_graduation</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 08:32:32</sys_created_on>
+        <sys_id>9ce10df0a1a203107f44e567eea12032</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fcbe72ad50000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 08:32:32</sys_updated_on>
+        <type>UI Policy Action</type>
+        <update_guid>9ce10df0cea20310c93e08e3dba9de31</update_guid>
+        <update_guid_history>9ce10df0cea20310c93e08e3dba9de31:-2052386593</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 08:46:12</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_policy_action">sys_ui_policy_action</sys_db_object>
+        <sys_id>2b7ad0b202894bfba8a80197c12188d9</sys_id>
+        <sys_metadata>9ce10df0a1a203107f44e567eea1202f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>expected_graduation</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sys_ui_policy_action_9ce10df0a1a203107f44e567eea1202f</sys_update_name>
+        <sys_update_version display_value="sys_ui_policy_action_9ce10df0a1a203107f44e567eea1202f">9ce10df0a1a203107f44e567eea12032</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 08:46:12</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

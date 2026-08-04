@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_version">
+    <sn_aia_version action="DELETE">
+        <condition/>
+        <instructions>1. Receive the student record identifier from Flow Designer or an event trigger.
+
+2. Retrieve the student's employment authorization record, uploaded documents, compliance status, deadlines, and health score.
+
+3. Verify that all required immigration documents are present and valid.
+
+4. Identify missing, expired, or invalid documents.
+
+5. Evaluate the compliance status and determine whether autonomous action is permitted.
+
+6. If autonomous action is allowed, update the case status, generate the required notification, create follow-up reminders, and record the action.
+
+7. If the confidence score is below the configured threshold or the issue is considered high risk, escalate the case to the assigned advisor instead of taking autonomous action.
+
+8. Record every decision and action in the Agent Action Log including the agent name, action type, confidence score, reasoning, execution status, and timestamp.
+
+9. Return the workflow result to Flow Designer for further processing.</instructions>
+        <state>published</state>
+        <sys_class_name>sn_aia_version</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 18:20:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>706847f0a16643107f44e567eea120fd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>V1</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sn_aia_version_706847f0a16643107f44e567eea120fd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 18:20:12</sys_updated_on>
+        <target_id>f0a68f3ca12643107f44e567eea120fa</target_id>
+        <target_table>sn_aia_usecase</target_table>
+        <version_name>V1</version_name>
+        <version_number>1</version_number>
+    </sn_aia_version>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sn_aia_version_706847f0a16643107f44e567eea120fd</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_version"><sn_aia_version action="INSERT_OR_UPDATE"><condition/><instructions>1. Receive the student record identifier from Flow Designer or an event trigger.
+
+2. Retrieve the student's employment authorization record, uploaded documents, compliance status, deadlines, and health score.
+
+3. Verify that all required immigration documents are present and valid.
+
+4. Identify missing, expired, or invalid documents.
+
+5. Evaluate the compliance status and determine whether autonomous action is permitted.
+
+6. If autonomous action is allowed, update the case status, generate the required notification, create follow-up reminders, and record the action.
+
+7. If the confidence score is below the configured threshold or the issue is considered high risk, escalate the case to the assigned advisor instead of taking autonomous action.
+
+8. Record every decision and action in the Agent Action Log including the agent name, action type, confidence score, reasoning, execution status, and timestamp.
+
+9. Return the workflow result to Flow Designer for further processing.</instructions><state>published</state><sys_class_name>sn_aia_version</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-04 18:20:12</sys_created_on><sys_domain>global</sys_domain><sys_id>706847f0a16643107f44e567eea120fd</sys_id><sys_mod_count>0</sys_mod_count><sys_name>V1</sys_name><sys_overrides/><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sn_aia_version_706847f0a16643107f44e567eea120fd</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-04 18:20:12</sys_updated_on><target_id>f0a68f3ca12643107f44e567eea120fa</target_id><target_table>sn_aia_usecase</target_table><version_name>V1</version_name><version_number>1</version_number></sn_aia_version></record_update>]]></payload>
+        <payload_hash>-323085672</payload_hash>
+        <record_name>V1</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 18:20:12</sys_created_on>
+        <sys_id>7c6887f0a16643107f44e567eea1203e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fce0130f90000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 18:20:12</sys_updated_on>
+        <type>AIA Version</type>
+        <update_guid>bc6887f03966431060bc7b2240cac83d</update_guid>
+        <update_guid_history>bc6887f03966431060bc7b2240cac83d:-323085672</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="V1">5b5c87f8a16643107f44e567eea12082</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 18:37:34</sys_created_on>
+        <sys_db_object display_value="" name="sn_aia_version">sn_aia_version</sys_db_object>
+        <sys_id>73c07de508624b4db80c9fdb49812709</sys_id>
+        <sys_metadata>706847f0a16643107f44e567eea120fd</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>V1</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sn_aia_version_706847f0a16643107f44e567eea120fd</sys_update_name>
+        <sys_update_version display_value="sn_aia_version_706847f0a16643107f44e567eea120fd">7c6887f0a16643107f44e567eea1203e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 18:37:34</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

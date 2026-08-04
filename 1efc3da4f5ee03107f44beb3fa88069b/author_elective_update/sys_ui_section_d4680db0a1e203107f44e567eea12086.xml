@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="Notes" section_id="d4680db0a1e203107f44e567eea12086" sys_domain="global" table="x_snc_sentinel_ai_international_student" version="3" view="Student">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>notes</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 09:00:57</sys_created_on>
+            <sys_id>24680db0a1e203107f44e567eea120e5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">d4680db0a1e203107f44e567eea12086</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 09:00:57</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>Notes</caption>
+            <header>false</header>
+            <name>x_snc_sentinel_ai_international_student</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 09:00:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d4680db0a1e203107f44e567eea12086</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_sentinel_ai_international_student</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+            <sys_update_name>sys_ui_section_d4680db0a1e203107f44e567eea12086</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 09:00:56</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Student" name="Student">d4680db0a1e203107f44e567eea1207a</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sys_ui_section_d4680db0a1e203107f44e567eea12086</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Notes" section_id="d4680db0a1e203107f44e567eea12086" sys_domain="global" table="x_snc_sentinel_ai_international_student" version="3" view="Student"><sys_ui_element action="INSERT_OR_UPDATE"><element>notes</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-04 09:00:57</sys_created_on><sys_id>24680db0a1e203107f44e567eea120e5</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Notes" display_value="Notes" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">d4680db0a1e203107f44e567eea12086</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-04 09:00:57</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>Notes</caption><header>false</header><name>x_snc_sentinel_ai_international_student</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-04 09:00:56</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>d4680db0a1e203107f44e567eea12086</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_snc_sentinel_ai_international_student</sys_name><sys_overrides/><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sys_ui_section_d4680db0a1e203107f44e567eea12086</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-04 09:00:56</sys_updated_on><sys_user/><title>false</title><view display_value="Student" name="Student">d4680db0a1e203107f44e567eea1207a</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>-815275129</payload_hash>
+        <record_name>International Student</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 09:00:57</sys_created_on>
+        <sys_id>2c680db0a1e203107f44e567eea120e7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fcc012e860000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 09:00:57</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>a0680db0d7e2031066db3165aa7576e7</update_guid>
+        <update_guid_history>a0680db0d7e2031066db3165aa7576e7:-815275129</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 09:01:41</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>5d1b67c0ec6a4c268d65721c0d6bdab1</sys_id>
+        <sys_metadata>d4680db0a1e203107f44e567eea12086</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Notes</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent display_value="International Student">cfabcae4f56243107f44beb3fa8806ad</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sys_ui_section_d4680db0a1e203107f44e567eea12086</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_d4680db0a1e203107f44e567eea12086">2c680db0a1e203107f44e567eea120e7</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 09:01:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

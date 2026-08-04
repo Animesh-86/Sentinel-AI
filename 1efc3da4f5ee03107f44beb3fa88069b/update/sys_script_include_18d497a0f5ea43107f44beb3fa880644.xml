@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_snc_sentinel_ai.SentinelRiskEngine</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>SentinelRiskEngine</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var SentinelRiskEngine = Class.create();
+SentinelRiskEngine.prototype = {
+
+    initialize: function () {
+    },
+
+    calculateScore: function (studentSysId) {
+
+        if (!studentSysId)
+            return 100;
+
+        var grStudent = new GlideRecord("x_snc_sentinel_ai_international_student");
+
+        if (!grStudent.get(studentSysId))
+            return 100;
+
+        var totalDeductions = 0;
+
+        /******************************
+         * VISA CHECK
+         ******************************/
+        var grVisa = new GlideRecord("x_snc_sentinel_ai_visa_record");
+
+        grVisa.addQuery("student", studentSysId);
+        grVisa.addQuery("status", "Active");
+        grVisa.query();
+
+        if (grVisa.next()) {
+
+            var visaDays = this._getDaysRemaining(grVisa.expiry_date);
+
+            if (visaDays < 0)
+                totalDeductions += 25;
+            else if (visaDays < 30)
+                totalDeductions += 15;
+            else if (visaDays < 90)
+                totalDeductions += 5;
+
+        } else {
+
+            totalDeductions += 25;
+
+        }
+
+        /******************************
+         * PASSPORT CHECK
+         ******************************/
+        var grPassport = new GlideRecord("x_snc_sentinel_ai_passport_with_mrz");
+
+        grPassport.addQuery("student", studentSysId);
+        grPassport.addQuery("status", "Valid");
+        grPassport.query();
+
+        if (grPassport.next()) {
+
+            var passportDays = this._getDaysRemaining(grPassport.expiry_date);
+
+            if (passportDays < 0)
+                totalDeductions += 20;
+            else if (passportDays < 60)
+                totalDeductions += 15;
+            else if (passportDays < 180)
+                totalDeductions += 5;
+
+        } else {
+
+            totalDeductions += 20;
+
+        }
+
+        /******************************
+         * DOCUMENT CHECK
+         ******************************/
+        var grDoc = new GlideRecord("x_snc_sentinel_ai_uploaded_documents");
+
+        grDoc.addQuery("student", studentSysId);
+        grDoc.query();
+
+        while (grDoc.next()) {
+
+            if (grDoc.validation_status == "Invalid Need Re-upload") {
+
+                totalDeductions += 5;
+
+            } else if (grDoc.validation_status == "Pending") {
+
+                totalDeductions += 2;
+
+            }
+
+        }
+
+        /******************************
+         * DEADLINE CHECK
+         ******************************/
+        var grDeadline = new GlideRecord("x_snc_sentinel_ai_deadline_tracking");
+
+        grDeadline.addQuery("student", studentSysId);
+        grDeadline.addQuery("status", "IN", "Overdue,Urgent,Warning");
+        grDeadline.query();
+
+        while (grDeadline.next()) {
+
+            if (grDeadline.status == "Overdue")
+                totalDeductions += 10;
+            else if (grDeadline.status == "Urgent")
+                totalDeductions += 5;
+            else if (grDeadline.status == "Warning")
+                totalDeductions += 3;
+
+        }
+
+        /******************************
+         * ENROLLMENT CHECK
+         ******************************/
+        if (grStudent.enrollment_status == "Not Enrolled") {
+
+            totalDeductions += 15;
+
+        } else if (grStudent.enrollment_status == "Part-Time") {
+
+            totalDeductions += 10;
+
+        }
+
+        /******************************
+         * FINAL SCORE
+         ******************************/
+        var finalScore = Math.max(0, 100 - totalDeductions);
+
+        grStudent.immigration_health_score = finalScore;
+
+        grStudent.update();
+
+        return finalScore;
+
+    },
+
+    _getDaysRemaining: function (dateValue) {
+
+        if (!dateValue)
+            return 999;
+
+        var target = new GlideDateTime(dateValue);
+        var today = new GlideDateTime();
+
+        var diff = gs.dateDiff(today.getLocalDate(),
+            target.getLocalDate(),
+            true);
+
+        return Math.floor(diff / 86400);
+
+    },
+
+    type: "SentinelRiskEngine"
+
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 00:50:26</sys_created_on>
+        <sys_id>18d497a0f5ea43107f44beb3fa880644</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SentinelRiskEngine</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_script_include_18d497a0f5ea43107f44beb3fa880644</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 00:50:26</sys_updated_on>
+    </sys_script_include>
+</record_update>

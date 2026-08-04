@@ -20,7 +20,7 @@
         <element label="Max Caseload" max_length="50" name="max_caseload" type="integer"/>
         <element label="Email" mandatory="true" max_length="100" name="email" type="string"/>
         <element default="0" label="Active Cases" max_length="40" name="active_cases" type="integer"/>
-        <element label="Advisor Name" mandatory="true" max_length="32" name="advisor_name" reference="sys_user" type="reference"/>
+        <element display="true" label="Advisor Name" mandatory="true" max_length="32" name="advisor_name" reference="sys_user" type="reference"/>
         <element label="Employee ID" max_length="40" name="employee_id" type="string"/>
         <index name="index">
             <element name="advisor_name"/>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="Emergency Contact" section_id="10680db0a1e203107f44e567eea12085" sys_domain="global" table="x_snc_sentinel_ai_international_student" version="3" view="Student">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>emergency_contact</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 09:00:57</sys_created_on>
+            <sys_id>a0680db0a1e203107f44e567eea120de</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Emergency Contact" display_value="Emergency Contact" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">10680db0a1e203107f44e567eea12085</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 09:00:57</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 09:00:57</sys_created_on>
+            <sys_id>6c680db0a1e203107f44e567eea120de</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Emergency Contact" display_value="Emergency Contact" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">10680db0a1e203107f44e567eea12085</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 09:00:57</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>emergency_phone</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 09:00:57</sys_created_on>
+            <sys_id>28680db0a1e203107f44e567eea120df</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Emergency Contact" display_value="Emergency Contact" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">10680db0a1e203107f44e567eea12085</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 09:00:57</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>Emergency Contact</caption>
+            <header>false</header>
+            <name>x_snc_sentinel_ai_international_student</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 09:00:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>10680db0a1e203107f44e567eea12085</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_sentinel_ai_international_student</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+            <sys_update_name>sys_ui_section_10680db0a1e203107f44e567eea12085</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 09:00:56</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Student" name="Student">d4680db0a1e203107f44e567eea1207a</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sys_ui_section_10680db0a1e203107f44e567eea12085</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Emergency Contact" section_id="10680db0a1e203107f44e567eea12085" sys_domain="global" table="x_snc_sentinel_ai_international_student" version="3" view="Student"><sys_ui_element action="INSERT_OR_UPDATE"><element>emergency_contact</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-04 09:00:57</sys_created_on><sys_id>a0680db0a1e203107f44e567eea120de</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Emergency Contact" display_value="Emergency Contact" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">10680db0a1e203107f44e567eea12085</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-04 09:00:57</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-04 09:00:57</sys_created_on><sys_id>6c680db0a1e203107f44e567eea120de</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Emergency Contact" display_value="Emergency Contact" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">10680db0a1e203107f44e567eea12085</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-04 09:00:57</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>emergency_phone</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-04 09:00:57</sys_created_on><sys_id>28680db0a1e203107f44e567eea120df</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Emergency Contact" display_value="Emergency Contact" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="d4680db0a1e203107f44e567eea1207a">10680db0a1e203107f44e567eea12085</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-04 09:00:57</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>Emergency Contact</caption><header>false</header><name>x_snc_sentinel_ai_international_student</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-04 09:00:56</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>10680db0a1e203107f44e567eea12085</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_snc_sentinel_ai_international_student</sys_name><sys_overrides/><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sys_ui_section_10680db0a1e203107f44e567eea12085</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-04 09:00:56</sys_updated_on><sys_user/><title>false</title><view display_value="Student" name="Student">d4680db0a1e203107f44e567eea1207a</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>538489861</payload_hash>
+        <record_name>International Student</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 09:00:57</sys_created_on>
+        <sys_id>60680db0a1e203107f44e567eea120e2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fcc012e580000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 09:00:57</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>e4680db02ee20310d999f1fee3e400e1</update_guid>
+        <update_guid_history>e4680db02ee20310d999f1fee3e400e1:538489861</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 09:01:41</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>176e4b9ca5dd4e6982b60abe8ed557f9</sys_id>
+        <sys_metadata>10680db0a1e203107f44e567eea12085</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Emergency Contact</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent display_value="International Student">cfabcae4f56243107f44beb3fa8806ad</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sys_ui_section_10680db0a1e203107f44e567eea12085</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_10680db0a1e203107f44e567eea12085">60680db0a1e203107f44e567eea120e2</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 09:01:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="f37efd74a1ea03107f44e567eea12088" sys_domain="global" table="x_snc_sentinel_ai_advisor_dso_staff" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 12:57:23</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>488efd74a1ea03107f44e567eea120bd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_advisor_dso_staff" name="x_snc_sentinel_ai_advisor_dso_staff" sys_domain="global" view="Default view">f37efd74a1ea03107f44e567eea12088</sys_ui_form>
+            <sys_ui_section caption="Advisor Info" display_value="Advisor Info" name="x_snc_sentinel_ai_advisor_dso_staff" sys_domain="global" view="Default view">ed410eecf5ee03107f44beb3fa880680</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 12:57:23</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 12:57:23</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>088efd74a1ea03107f44e567eea120be</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_advisor_dso_staff" name="x_snc_sentinel_ai_advisor_dso_staff" sys_domain="global" view="Default view">f37efd74a1ea03107f44e567eea12088</sys_ui_form>
+            <sys_ui_section caption="Caseload" display_value="Caseload" name="x_snc_sentinel_ai_advisor_dso_staff" sys_domain="global" view="Default view">777efd74a1ea03107f44e567eea12085</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 12:57:23</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 12:57:23</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4c8efd74a1ea03107f44e567eea120c2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_sentinel_ai_advisor_dso_staff" name="x_snc_sentinel_ai_advisor_dso_staff" sys_domain="global" view="Default view">f37efd74a1ea03107f44e567eea12088</sys_ui_form>
+            <sys_ui_section caption="Assigned Students" display_value="Assigned Students" name="x_snc_sentinel_ai_advisor_dso_staff" sys_domain="global" view="Default view">b37efd74a1ea03107f44e567eea12087</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 12:57:23</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_snc_sentinel_ai_advisor_dso_staff</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 12:57:23</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f37efd74a1ea03107f44e567eea12088</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_sentinel_ai_advisor_dso_staff</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+            <sys_update_name>sys_ui_form_sections_f37efd74a1ea03107f44e567eea12088</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 12:57:23</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

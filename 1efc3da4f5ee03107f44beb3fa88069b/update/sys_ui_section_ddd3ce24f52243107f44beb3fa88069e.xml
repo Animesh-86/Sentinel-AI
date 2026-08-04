@@ -1,7 +1,147 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
-    <sys_ui_section caption="" section_id="ddd3ce24f52243107f44beb3fa88069e" sys_domain="global" table="x_snc_sentinel_ai_regulatory_rules_engine" version="3" view="">
+    <sys_ui_section caption="Rule Definition" section_id="ddd3ce24f52243107f44beb3fa88069e" sys_domain="global" table="x_snc_sentinel_ai_regulatory_rules_engine" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>run_code</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 13:11:25</sys_created_on>
+            <sys_id>2db142fca1ea03107f44e567eea1203c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Rule Definition" display_value="Rule Definition" name="x_snc_sentinel_ai_regulatory_rules_engine" sys_domain="global" view="Default view">ddd3ce24f52243107f44beb3fa88069e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 13:11:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>category</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 13:11:25</sys_created_on>
+            <sys_id>e5b142fca1ea03107f44e567eea1203d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Rule Definition" display_value="Rule Definition" name="x_snc_sentinel_ai_regulatory_rules_engine" sys_domain="global" view="Default view">ddd3ce24f52243107f44beb3fa88069e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 13:11:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>applicable_visa_types</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 13:11:25</sys_created_on>
+            <sys_id>61b142fca1ea03107f44e567eea1203e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Rule Definition" display_value="Rule Definition" name="x_snc_sentinel_ai_regulatory_rules_engine" sys_domain="global" view="Default view">ddd3ce24f52243107f44beb3fa88069e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 13:11:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>effective_date</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 13:11:25</sys_created_on>
+            <sys_id>e9b142fca1ea03107f44e567eea1203e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Rule Definition" display_value="Rule Definition" name="x_snc_sentinel_ai_regulatory_rules_engine" sys_domain="global" view="Default view">ddd3ce24f52243107f44beb3fa88069e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 13:11:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>warning_days</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 13:11:25</sys_created_on>
+            <sys_id>65b142fca1ea03107f44e567eea1203f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Rule Definition" display_value="Rule Definition" name="x_snc_sentinel_ai_regulatory_rules_engine" sys_domain="global" view="Default view">ddd3ce24f52243107f44beb3fa88069e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 13:11:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 13:11:25</sys_created_on>
+            <sys_id>edb142fca1ea03107f44e567eea1203f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Rule Definition" display_value="Rule Definition" name="x_snc_sentinel_ai_regulatory_rules_engine" sys_domain="global" view="Default view">ddd3ce24f52243107f44beb3fa88069e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 13:11:25</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>rule_name</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 13:11:25</sys_created_on>
+            <sys_id>69b142fca1ea03107f44e567eea12040</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Rule Definition" display_value="Rule Definition" name="x_snc_sentinel_ai_regulatory_rules_engine" sys_domain="global" view="Default view">ddd3ce24f52243107f44beb3fa88069e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 13:11:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>active</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 13:11:25</sys_created_on>
+            <sys_id>e1b142fca1ea03107f44e567eea12041</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Rule Definition" display_value="Rule Definition" name="x_snc_sentinel_ai_regulatory_rules_engine" sys_domain="global" view="Default view">ddd3ce24f52243107f44beb3fa88069e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 13:11:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>risk_weight</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 13:11:25</sys_created_on>
+            <sys_id>6db142fca1ea03107f44e567eea12041</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Rule Definition" display_value="Rule Definition" name="x_snc_sentinel_ai_regulatory_rules_engine" sys_domain="global" view="Default view">ddd3ce24f52243107f44beb3fa88069e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 13:11:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>expiry_date</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-04 13:11:25</sys_created_on>
+            <sys_id>e5b142fca1ea03107f44e567eea12042</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Rule Definition" display_value="Rule Definition" name="x_snc_sentinel_ai_regulatory_rules_engine" sys_domain="global" view="Default view">ddd3ce24f52243107f44beb3fa88069e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-04 13:11:25</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
         <sys_ui_section action="INSERT_OR_UPDATE">
-            <caption/>
+            <caption>Rule Definition</caption>
             <header>false</header>
             <name>x_snc_sentinel_ai_regulatory_rules_engine</name>
             <roles/>
@@ -11,7 +151,7 @@
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
             <sys_id>ddd3ce24f52243107f44beb3fa88069e</sys_id>
-            <sys_mod_count>0</sys_mod_count>
+            <sys_mod_count>1</sys_mod_count>
             <sys_name>x_snc_sentinel_ai_regulatory_rules_engine</sys_name>
             <sys_overrides/>
             <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
@@ -19,7 +159,7 @@
             <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
             <sys_update_name>sys_ui_section_ddd3ce24f52243107f44beb3fa88069e</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-08-03 18:42:13</sys_updated_on>
+            <sys_updated_on>2026-08-04 13:10:19</sys_updated_on>
             <sys_user/>
             <title>true</title>
             <view display_value="Default view" name="NULL">Default view</view>

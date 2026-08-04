@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_usecase">
+    <sn_aia_usecase action="DELETE">
+        <advanced_mode>false</advanced_mode>
+        <applicability_script><![CDATA[/** 
+ * Function to process inputs related to ServiceNow change request operations 
+ * 
+ * @param {Object} inputs - The input parameters object 
+ * @param {string} inputs.objective - The purpose or goal of the operation 
+ * @param {string} inputs.execution_plan_id - Unique identifier for the execution plan 
+ * @param {Object} inputs.context - Context information about the ServiceNow change request 
+ * @param {string} inputs.context.url - The URL of the change request in Service Operations Workspace 
+ * @param {string} inputs.context.table - The ServiceNow table name (e.g., 'change_request') 
+ * @param {string} inputs.context.record_sys_id - The sys ID of the record 
+ * @param {string} inputs.context.route - The route type (e.g., 'record') 
+ * @param {string} inputs.context.additional_context - Additional contextual information in JSON format 
+ * @param {string} inputs.context.experience - The UI experience name (e.g., 'Service Operations Workspace') 
+ * @param {string} inputs.context.number - The request number 
+ * @param {string} inputs.context.portal - The portal ID 
+ * @param {string} inputs.context.device_type - The device type from which the experience is accessed, e.g.'mweb' 
+ * @param {string} inputs.context.deployment_id - The unique identifier for the assistant deployment 
+ * @param {string} inputs.context.assistant_type - The type of assistant, e.g., 'nava' 
+ * 
+ * @returns {boolean} Returns true/false 
+ */
+(function(inputs) {
+    /** const { objective, execution_plan_id, context } = inputs; 
+    return context.table == 'incident' ; */
+    return false;
+})(inputs);]]></applicability_script>
+        <base_plan>1. Receive the student record identifier from Flow Designer or an event trigger.
+
+2. Retrieve the student's employment authorization record, uploaded documents, compliance status, deadlines, and health score.
+
+3. Verify that all required immigration documents are present and valid.
+
+4. Identify missing, expired, or invalid documents.
+
+5. Evaluate the compliance status and determine whether autonomous action is permitted.
+
+6. If autonomous action is allowed, update the case status, generate the required notification, create follow-up reminders, and record the action.
+
+7. If the confidence score is below the configured threshold or the issue is considered high risk, escalate the case to the assigned advisor instead of taking autonomous action.
+
+8. Record every decision and action in the Agent Action Log including the agent name, action type, confidence score, reasoning, execution status, and timestamp.
+
+9. Return the workflow result to Flow Designer for further processing.</base_plan>
+        <condition/>
+        <context_processing_script><![CDATA[/*
+ * Available Variables:
+ *
+ * - user_utterance: The user input or message that initiated the use case.
+ *          This represents the user's natural language query or command
+ *          received during the conversation.
+ *
+ * - usecase_id: The unique identifier of the use case being executed.
+ *          Can be used to reference use case configurations, metadata,
+ *          or to apply specific context-handling logic.
+ *
+ * - context: An object containing contextual information for the use case.
+ *          It always includes a "pageContext" and may include a "triggerContext",
+ *          depending on how and from where the use case was invoked.
+ *
+ *          Behavior by invocation type:
+ *          ---------------------------------
+ *          - When invoked via the startAiAgentConversation API:
+ *                If a "contextMemory" parameter is passed in the API request,
+ *                it will be available as the "triggerContext".
+ *                The "pageContext" is always present in this call,
+ *                regardless of the invocation type (standalone or workflow-based).
+ *                Example:
+ *                    {
+ *                        pageContext: { ... },
+ *                        triggerContext: { ... } // Derived from contextMemory (if passed)
+ *                    }
+ *
+ *          - When invoked as part of a workflow or chained use case:
+ *                The "pageContext" and "triggerContext" available here may represent
+ *                the state carried forward from a previous execution step.
+ *                This script can modify, enrich, or restructure these contexts
+ *                before passing them to the downstream agent(s).
+ *
+ *          - When executed directly (standalone use case execution):
+ *                The "pageContext" will always be available (even if empty),
+ *                and "triggerContext" will only be populated if explicitly
+ *                provided through the API call.
+ *
+ * Return Format:
+ * ----------------
+ * This script must return an updated context object to be passed to
+ * the next stage (typically the agent or workflow step):
+ *    { pageContext: {}, triggerContext: {} }
+ *
+ * Example:
+ * ----------------
+ * return {
+ *     pageContext: {
+ *         ...context.pageContext,
+ *         usecaseProcessed: true
+ *     },
+ *     triggerContext: {
+ *         ...context.triggerContext,
+ *         lastModifiedBy: "usecase_context_script"
+ *     }
+ * };
+ */
+(function(user_utterance, usecase_id, context) {
+    return {
+        pageContext: context?.pageContext,
+        triggerContext: context?.triggerContext
+    };
+})(user_utterance, usecase_id, context);
+]]></context_processing_script>
+        <description>The Sentinel Compliance Agent autonomously monitors immigration compliance for international students. It evaluates student records, detects missing or invalid documents, updates case status, schedules follow-up actions, and escalates high-risk cases to human advisors when required.
+
+The workflow operates within defined governance boundaries, logs every autonomous action, and never performs legal or policy decisions independently.</description>
+        <execution_mode>copilot</execution_mode>
+        <internal_name>global.x_snc_sentinel_ai.Sentinel Compliance Agent</internal_name>
+        <name>Sentinel Compliance Agent</name>
+        <parent/>
+        <record_type>custom</record_type>
+        <root_usecase_id/>
+        <source_id/>
+        <strategy display_value="ReActive Planner">b264c470ff1022106c36ffffffffff67</strategy>
+        <sys_class_name>sn_aia_usecase</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 18:20:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>f0a68f3ca12643107f44e567eea120fa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Sentinel Compliance Agent</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sn_aia_usecase_f0a68f3ca12643107f44e567eea120fa</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 18:20:12</sys_updated_on>
+        <team display_value="Sentinel Compliance Agent">206847f0a16643107f44e567eea120f6</team>
+    </sn_aia_usecase>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sn_aia_usecase_f0a68f3ca12643107f44e567eea120fa</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sn_aia_usecase"&gt;&lt;sn_aia_usecase action="INSERT_OR_UPDATE"&gt;&lt;advanced_mode&gt;false&lt;/advanced_mode&gt;&lt;applicability_script&gt;&lt;![CDATA[/** 
+ * Function to process inputs related to ServiceNow change request operations 
+ * 
+ * @param {Object} inputs - The input parameters object 
+ * @param {string} inputs.objective - The purpose or goal of the operation 
+ * @param {string} inputs.execution_plan_id - Unique identifier for the execution plan 
+ * @param {Object} inputs.context - Context information about the ServiceNow change request 
+ * @param {string} inputs.context.url - The URL of the change request in Service Operations Workspace 
+ * @param {string} inputs.context.table - The ServiceNow table name (e.g., 'change_request') 
+ * @param {string} inputs.context.record_sys_id - The sys ID of the record 
+ * @param {string} inputs.context.route - The route type (e.g., 'record') 
+ * @param {string} inputs.context.additional_context - Additional contextual information in JSON format 
+ * @param {string} inputs.context.experience - The UI experience name (e.g., 'Service Operations Workspace') 
+ * @param {string} inputs.context.number - The request number 
+ * @param {string} inputs.context.portal - The portal ID 
+ * @param {string} inputs.context.device_type - The device type from which the experience is accessed, e.g.'mweb' 
+ * @param {string} inputs.context.deployment_id - The unique identifier for the assistant deployment 
+ * @param {string} inputs.context.assistant_type - The type of assistant, e.g., 'nava' 
+ * 
+ * @returns {boolean} Returns true/false 
+ */
+(function(inputs) {
+    /** const { objective, execution_plan_id, context } = inputs; 
+    return context.table == 'incident' ; */
+    return false;
+})(inputs);]]&gt;&lt;/applicability_script&gt;&lt;base_plan&gt;1. Receive the student record identifier from Flow Designer or an event trigger.
+
+2. Retrieve the student's employment authorization record, uploaded documents, compliance status, deadlines, and health score.
+
+3. Verify that all required immigration documents are present and valid.
+
+4. Identify missing, expired, or invalid documents.
+
+5. Evaluate the compliance status and determine whether autonomous action is permitted.
+
+6. If autonomous action is allowed, update the case status, generate the required notification, create follow-up reminders, and record the action.
+
+7. If the confidence score is below the configured threshold or the issue is considered high risk, escalate the case to the assigned advisor instead of taking autonomous action.
+
+8. Record every decision and action in the Agent Action Log including the agent name, action type, confidence score, reasoning, execution status, and timestamp.
+
+9. Return the workflow result to Flow Designer for further processing.&lt;/base_plan&gt;&lt;condition/&gt;&lt;context_processing_script&gt;&lt;![CDATA[/*
+ * Available Variables:
+ *
+ * - user_utterance: The user input or message that initiated the use case.
+ *          This represents the user's natural language query or command
+ *          received during the conversation.
+ *
+ * - usecase_id: The unique identifier of the use case being executed.
+ *          Can be used to reference use case configurations, metadata,
+ *          or to apply specific context-handling logic.
+ *
+ * - context: An object containing contextual information for the use case.
+ *          It always includes a "pageContext" and may include a "triggerContext",
+ *          depending on how and from where the use case was invoked.
+ *
+ *          Behavior by invocation type:
+ *          ---------------------------------
+ *          - When invoked via the startAiAgentConversation API:
+ *                If a "contextMemory" parameter is passed in the API request,
+ *                it will be available as the "triggerContext".
+ *                The "pageContext" is always present in this call,
+ *                regardless of the invocation type (standalone or workflow-based).
+ *                Example:
+ *                    {
+ *                        pageContext: { ... },
+ *                        triggerContext: { ... } // Derived from contextMemory (if passed)
+ *                    }
+ *
+ *          - When invoked as part of a workflow or chained use case:
+ *                The "pageContext" and "triggerContext" available here may represent
+ *                the state carried forward from a previous execution step.
+ *                This script can modify, enrich, or restructure these contexts
+ *                before passing them to the downstream agent(s).
+ *
+ *          - When executed directly (standalone use case execution):
+ *                The "pageContext" will always be available (even if empty),
+ *                and "triggerContext" will only be populated if explicitly
+ *                provided through the API call.
+ *
+ * Return Format:
+ * ----------------
+ * This script must return an updated context object to be passed to
+ * the next stage (typically the agent or workflow step):
+ *    { pageContext: {}, triggerContext: {} }
+ *
+ * Example:
+ * ----------------
+ * return {
+ *     pageContext: {
+ *         ...context.pageContext,
+ *         usecaseProcessed: true
+ *     },
+ *     triggerContext: {
+ *         ...context.triggerContext,
+ *         lastModifiedBy: "usecase_context_script"
+ *     }
+ * };
+ */
+(function(user_utterance, usecase_id, context) {
+    return {
+        pageContext: context?.pageContext,
+        triggerContext: context?.triggerContext
+    };
+})(user_utterance, usecase_id, context);
+]]&gt;&lt;/context_processing_script&gt;&lt;description&gt;The Sentinel Compliance Agent autonomously monitors immigration compliance for international students. It evaluates student records, detects missing or invalid documents, updates case status, schedules follow-up actions, and escalates high-risk cases to human advisors when required.
+
+The workflow operates within defined governance boundaries, logs every autonomous action, and never performs legal or policy decisions independently.&lt;/description&gt;&lt;execution_mode&gt;copilot&lt;/execution_mode&gt;&lt;internal_name&gt;global.x_snc_sentinel_ai.Sentinel Compliance Agent&lt;/internal_name&gt;&lt;name&gt;Sentinel Compliance Agent&lt;/name&gt;&lt;parent/&gt;&lt;record_type&gt;custom&lt;/record_type&gt;&lt;root_usecase_id/&gt;&lt;source_id/&gt;&lt;strategy display_value="ReActive Planner"&gt;b264c470ff1022106c36ffffffffff67&lt;/strategy&gt;&lt;sys_class_name&gt;sn_aia_usecase&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-08-04 18:20:12&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_id&gt;f0a68f3ca12643107f44e567eea120fa&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Sentinel Compliance Agent&lt;/sys_name&gt;&lt;sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai"&gt;1efc3da4f5ee03107f44beb3fa88069b&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Sentinel AI"&gt;1efc3da4f5ee03107f44beb3fa88069b&lt;/sys_scope&gt;&lt;sys_update_name&gt;sn_aia_usecase_f0a68f3ca12643107f44e567eea120fa&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-08-04 18:20:12&lt;/sys_updated_on&gt;&lt;team display_value="Sentinel Compliance Agent"&gt;206847f0a16643107f44e567eea120f6&lt;/team&gt;&lt;/sn_aia_usecase&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>177100087</payload_hash>
+        <record_name>Sentinel Compliance Agent</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 18:20:12</sys_created_on>
+        <sys_id>386887f0a16643107f44e567eea12041</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fce01311d0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 18:20:12</sys_updated_on>
+        <type>Use case</type>
+        <update_guid>786887f0ab6643101dd2fa29aa5b8540</update_guid>
+        <update_guid_history>786887f0ab6643101dd2fa29aa5b8540:177100087</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Sentinel Compliance Agent">935c87f8a16643107f44e567eea1209a</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 18:37:35</sys_created_on>
+        <sys_db_object display_value="" name="sn_aia_usecase">sn_aia_usecase</sys_db_object>
+        <sys_id>039474159f214ba880913bc8528fdae4</sys_id>
+        <sys_metadata>f0a68f3ca12643107f44e567eea120fa</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Sentinel Compliance Agent</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sn_aia_usecase_f0a68f3ca12643107f44e567eea120fa</sys_update_name>
+        <sys_update_version display_value="sn_aia_usecase_f0a68f3ca12643107f44e567eea120fa">386887f0a16643107f44e567eea12041</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 18:37:35</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
