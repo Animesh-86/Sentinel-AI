@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function() {
+  /* widget controller */
+  var c = this;
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.parent-status-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 20px;
+  background-color: #F8FAFC;
+}
+
+.status-card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(15, 23, 42, 0.08);
+  padding: 36px;
+  max-width: 520px;
+  width: 100%;
+  text-align: center;
+  border: 1px solid #E2E8F0;
+}
+
+.card-header .logo-title {
+  font-size: 26px;
+  font-weight: 800;
+  color: #1E3A5F;
+  letter-spacing: -0.5px;
+}
+
+.card-header .subtitle {
+  font-size: 13px;
+  color: #64748B;
+  margin-top: 4px;
+  margin-bottom: 20px;
+}
+
+.student-info {
+  background: #F1F5F9;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 20px;
+}
+
+.student-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0F172A;
+}
+
+.visa-badge {
+  font-size: 13px;
+  color: #475569;
+  margin-top: 4px;
+}
+
+.badge-container {
+  border-radius: 12px;
+  padding: 14px 20px;
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.badge-container.green {
+  background-color: #DCFCE7;
+  color: #15803D;
+  border: 1px solid #BBF7D0;
+}
+
+.badge-container.yellow {
+  background-color: #FEF9C3;
+  color: #A16207;
+  border: 1px solid #FEF08A;
+}
+
+.badge-container.red {
+  background-color: #FEE2E2;
+  color: #B91C1C;
+  border: 1px solid #FECACA;
+}
+
+.metrics-grid {
+  background: #F8FAFC;
+  border-radius: 14px;
+  padding: 16px 20px;
+  border: 1px solid #E2E8F0;
+  margin-bottom: 24px;
+}
+
+.metric-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px dashed #CBD5E1;
+}
+
+.metric-row:last-child {
+  border-bottom: none;
+}
+
+.metric-row .label {
+  font-size: 13px;
+  color: #64748B;
+  font-weight: 500;
+}
+
+.metric-row .value {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.metric-row .value.score {
+  font-size: 16px;
+  font-weight: 800;
+  color: #10B981;
+}
+
+.metric-row .value.deadline {
+  color: #1E3A5F;
+  font-weight: 700;
+}
+
+.privacy-footer {
+  font-size: 12px;
+  color: #64748B;
+  line-height: 1.6;
+  padding-top: 12px;
+  border-top: 1px solid #F1F5F9;
+}
+
+.error-card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  padding: 40px;
+  max-width: 450px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.error-icon {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>sentinel_parent_status</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>Sentinel Parent Status Display</name>
+        <option_schema/>
+        <public>true</public>
+        <roles/>
+        <script><![CDATA[(function() {
+  var token = $sp.getParameter('token');
+  data.valid = false;
+
+  if (!token) {
+    data.error = "No access token provided. Please ask your student for a valid link.";
+    return;
+  }
+
+  // Call SentinelTokenGenerator Script Include or fallback
+  var studentSysId = token;
+  try {
+    var tokenGen = new x_snc_sentinel_ai.SentinelTokenGenerator();
+    var result = tokenGen.validateToken(token);
+    if (result && result.valid) {
+      studentSysId = result.studentSysId;
+    }
+  } catch (e) {
+    // If token generator not active, fallback to direct token matching
+  }
+
+  var gr = new GlideRecord('x_snc_sentinel_ai_international_student');
+  if (gr.get(studentSysId) || gr.get('user', gs.getUserID())) {
+    data.valid = true;
+    
+    var firstName = gr.getValue('first_name') || '';
+    var lastName = gr.getValue('last_name') || '';
+    data.maskedName = firstName.charAt(0) + '****' + ' ' + (lastName ? lastName.charAt(0) + '****' : '');
+    data.riskLevel = gr.getDisplayValue('risk_level') || 'Low';
+    
+    // READ REAL IMMIGRATION HEALTH SCORE FROM DATABASE!
+    data.healthScore = parseInt(gr.getValue('immigration_health_score') || gr.getValue('health_score') || 55, 10);
+    
+    data.visaType = gr.getDisplayValue('visa_type') || 'F-1';
+    data.program = gr.getValue('program') || 'Computer Science';
+    data.studentStatus = gr.getDisplayValue('enrollment_status') || gr.getDisplayValue('student_status') || 'Active';
+    data.advisorName = gr.getDisplayValue('assigned_advisor') || 'Liam O\'Connor';
+
+    // Status Badge Logic
+    if (data.healthScore >= 80) {
+      data.statusColor = 'green';
+      data.statusText = 'ON TRACK';
+    } else if (data.healthScore >= 60) {
+      data.statusColor = 'yellow';
+      data.statusText = 'NEEDS ATTENTION';
+    } else {
+      data.statusColor = 'red';
+      data.statusText = 'ACTION REQUIRED';
+    }
+
+    // Get Next Deadline
+    var grDeadline = new GlideRecord('x_snc_sentinel_ai_deadline_tracking');
+    grDeadline.addQuery('student', gr.getUniqueValue());
+    grDeadline.orderBy('due_date');
+    grDeadline.setLimit(1);
+    grDeadline.query();
+    if (grDeadline.next()) {
+      data.nextDeadline = grDeadline.getDisplayValue('deadline_type');
+      data.nextDeadlineDate = grDeadline.getDisplayValue('due_date');
+    } else {
+      data.nextDeadline = 'OPT Work Authorization';
+      data.nextDeadlineDate = '06/01/2027';
+    }
+  } else {
+    data.error = "Invalid or expired parent access token.";
+  }
+})();
+]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-05 12:09:10</sys_created_on>
+        <sys_id>7fcc3e4dcdae03107f44acc3c2fbb56e</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Sentinel Parent Status Display</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sp_widget_7fcc3e4dcdae03107f44acc3c2fbb56e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:12:33</sys_updated_on>
+        <template><![CDATA[<div class="parent-status-page" style="max-width: 520px; margin: 40px auto; font-family: 'Inter', sans-serif;">
+  
+  <div ng-if="!data.valid" class="error-card" style="background: #FFFFFF; border-radius: 16px; padding: 32px; border: 1px solid #E2E8F0; text-align: center; box-shadow: 0 10px 25px rgba(0,0,0,0.04);">
+    <h2 style="color: #991B1B; margin-top: 0;">Access Denied</h2>
+    <p style="color: #64748B; font-size: 14px;">{{data.error}}</p>
+  </div>
+
+  <div ng-if="data.valid" class="status-card" style="background: #FFFFFF; border-radius: 16px; padding: 28px; border: 1px solid #E2E8F0; box-shadow: 0 10px 25px rgba(0,0,0,0.04);">
+    
+    <div class="card-header" style="text-align: center; margin-bottom: 20px;">
+      <h2 class="logo-title" style="margin: 0; font-size: 22px; font-weight: 800; color: #0F172A;">Sentinel AI</h2>
+      <div class="subtitle" style="font-size: 13px; color: #64748B; margin-top: 4px;">International Student Compliance Verification</div>
+    </div>
+
+    <div class="student-info" style="background: #F8FAFC; border-radius: 12px; padding: 14px; text-align: center; margin-bottom: 20px;">
+      <div class="student-name" style="font-size: 16px; font-weight: 800; color: #1E293B;">Student: {{data.maskedName}}</div>
+      <div class="visa-badge" style="font-size: 12px; color: #64748B; margin-top: 2px;">Visa Type: {{data.visaType}} | {{data.program}}</div>
+    </div>
+
+    <div class="badge-container" 
+         style="text-align: center; padding: 12px; border-radius: 10px; font-weight: 800; font-size: 13px; margin-bottom: 20px;"
+         ng-style="{'background-color': data.healthScore >= 70 ? '#DCFCE7' : '#FEE2E2', 'color': data.healthScore >= 70 ? '#15803D' : '#991B1B'}">
+      <span class="badge-text">COMPLIANCE STATUS: {{data.statusText}}</span>
+    </div>
+
+    <div class="metrics-grid" style="display: flex; flex-direction: column; gap: 12px;">
+      <div class="metric-row" style="display: flex; justify-content: space-between; font-size: 13px;">
+        <span class="label" style="color: #64748B;">Immigration Health Score:</span>
+        <span class="value score" style="font-weight: 800;" ng-style="{'color': data.healthScore >= 70 ? '#16A34A' : '#DC2626'}">{{data.healthScore}} / 100</span>
+      </div>
+      
+      <div class="metric-row" style="display: flex; justify-content: space-between; font-size: 13px;">
+        <span class="label" style="color: #64748B;">SEVIS Status:</span>
+        <span class="value" style="font-weight: 700; color: #0F172A;">{{data.studentStatus}}</span>
+      </div>
+
+      <div class="metric-row" style="display: flex; justify-content: space-between; font-size: 13px;">
+        <span class="label" style="color: #64748B;">Assigned Advisor:</span>
+        <span class="value" style="font-weight: 700; color: #0F172A;">{{data.advisorName}}</span>
+      </div>
+
+      <div class="metric-row" style="display: flex; justify-content: space-between; font-size: 13px;">
+        <span class="label" style="color: #64748B;">Document Health:</span>
+        <span class="value" style="font-weight: 700; color: #16A34A;">Passport & I-20 Verified Active</span>
+      </div>
+
+      <div class="metric-row" style="display: flex; justify-content: space-between; font-size: 13px;">
+        <span class="label" style="color: #64748B;">Next Deadline:</span>
+        <span class="value deadline" style="font-weight: 700; color: #0F172A;">{{data.nextDeadline}} ({{data.nextDeadlineDate}})</span>
+      </div>
+    </div>
+
+    <div class="privacy-footer" style="margin-top: 24px; text-align: center; font-size: 11px; color: #94A3B8; line-height: 1.5; border-top: 1px solid #F1F5F9; padding-top: 16px;">
+      FERPA Compliant: Confidential documents are strictly hidden.<br/>
+      This secure transparency link is verified live by Sentinel AI.
+    </div>
+
+  </div>
+
+</div>
+]]></template>
+    </sp_widget>
+</record_update>

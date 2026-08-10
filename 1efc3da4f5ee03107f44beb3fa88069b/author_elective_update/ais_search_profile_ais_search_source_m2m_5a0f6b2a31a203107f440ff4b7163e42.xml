@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_search_source_m2m">
+    <ais_search_profile_ais_search_source_m2m action="DELETE">
+        <exclude_attachments_in_now_assist_genius_results>false</exclude_attachments_in_now_assist_genius_results>
+        <exclude_in_now_assist_genius_results>false</exclude_in_now_assist_genius_results>
+        <exclude_in_regular_search>false</exclude_in_regular_search>
+        <profile display_value="Now Assist in Virtual Agent - 10d0fefe631a203107f440ff4b7163e74">ca0f2b2a31a203107f440ff4b7163eac</profile>
+        <search_source display_value="Now Assist Q&amp;A">da0f6b2a31a203107f440ff4b7163e13</search_source>
+        <sys_class_name>ais_search_profile_ais_search_source_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 07:38:26</sys_created_on>
+        <sys_id>5a0f6b2a31a203107f440ff4b7163e42</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Now Assist in Virtual Agent - 10d0fefe631a203107f440ff4b7163e74.Now Assist Q&amp;A</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>ais_search_profile_ais_search_source_m2m_5a0f6b2a31a203107f440ff4b7163e42</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 07:38:26</sys_updated_on>
+    </ais_search_profile_ais_search_source_m2m>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>ais_search_profile_ais_search_source_m2m_5a0f6b2a31a203107f440ff4b7163e42</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_search_source_m2m"><ais_search_profile_ais_search_source_m2m action="INSERT_OR_UPDATE"><exclude_attachments_in_now_assist_genius_results>false</exclude_attachments_in_now_assist_genius_results><exclude_in_now_assist_genius_results>false</exclude_in_now_assist_genius_results><exclude_in_regular_search>false</exclude_in_regular_search><profile display_value="Now Assist in Virtual Agent - 10d0fefe631a203107f440ff4b7163e74">ca0f2b2a31a203107f440ff4b7163eac</profile><search_source display_value="Now Assist Q&amp;A">da0f6b2a31a203107f440ff4b7163e13</search_source><sys_class_name>ais_search_profile_ais_search_source_m2m</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-10 07:38:26</sys_created_on><sys_id>5a0f6b2a31a203107f440ff4b7163e42</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Now Assist in Virtual Agent - 10d0fefe631a203107f440ff4b7163e74.Now Assist Q&amp;A</sys_name><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>ais_search_profile_ais_search_source_m2m_5a0f6b2a31a203107f440ff4b7163e42</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-10 07:38:26</sys_updated_on></ais_search_profile_ais_search_source_m2m></record_update>]]></payload>
+        <payload_hash>88156551</payload_hash>
+        <record_name>Now Assist in Virtual Agent - 10d0fefe631a203107f440ff4b7163e74.Now Assist Q&amp;A</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 07:38:26</sys_created_on>
+        <sys_id>620f6b2a31a203107f440ff4b7163e52</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fea9bcd320000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 07:38:26</sys_updated_on>
+        <type>AI Search Search Profile Search Source M</type>
+        <update_guid>660f6b2ac9a20310e8112ec638cc7151</update_guid>
+        <update_guid_history>660f6b2ac9a20310e8112ec638cc7151:88156551</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Now Assist in Virtual Agent - 10d0fefe631a203107f440ff4b7163e74.Now Assist Q&amp;A">8576ac3e31aa03107f440ff4b7163eb4</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 11:40:34</sys_created_on>
+        <sys_db_object display_value="" name="ais_search_profile_ais_search_source_m2m">ais_search_profile_ais_search_source_m2m</sys_db_object>
+        <sys_id>38f514fc06574c44b5d24e7a412ac071</sys_id>
+        <sys_metadata>5a0f6b2a31a203107f440ff4b7163e42</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Now Assist in Virtual Agent - 10d0fefe631a203107f440ff4b7163e74.Now Assist Q&amp;A</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>ais_search_profile_ais_search_source_m2m_5a0f6b2a31a203107f440ff4b7163e42</sys_update_name>
+        <sys_update_version display_value="ais_search_profile_ais_search_source_m2m_5a0f6b2a31a203107f440ff4b7163e42">620f6b2a31a203107f440ff4b7163e52</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 11:40:34</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

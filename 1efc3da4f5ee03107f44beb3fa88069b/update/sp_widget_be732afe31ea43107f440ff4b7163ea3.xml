@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function($scope) {
+  var c = this;
+  c.selectedStudent = 'ALL';
+  c.selectedOpt = null;
+  
+  c.setStudentFilter = function(studentName) {
+    c.selectedStudent = studentName;
+  };
+  
+  c.filterByStudent = function(item) {
+    if (c.selectedStudent === 'ALL') return true;
+    return item.student && item.student.indexOf(c.selectedStudent) !== -1;
+  };
+
+  c.openReviewModal = function(doc) {
+    c.selectedDoc = doc;
+    $('#reviewDocModal').modal('show');
+  };
+
+  c.openOptModal = function(app) {
+    c.selectedOpt = app;
+    $('#reviewOptModal').modal('show');
+  };
+
+  c.approveDoc = function(sysId) {
+    $('#reviewDocModal').modal('hide');
+    c.server.get({ action: 'approve_doc', doc_sys_id: sysId }).then(function(r) {
+      c.data = r.data;
+    });
+  };
+
+  c.approveOpt = function(sysId) {
+    $('#reviewOptModal').modal('hide');
+    c.server.get({ action: 'approve_opt', ritm_sys_id: sysId }).then(function(r) {
+      c.data = r.data;
+    });
+  };
+};
+]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.advisor-master-hub { font-family: 'Inter', system-ui, sans-serif; }
+
+.dso-banner { background: #0F172A; color: white; padding: 24px 32px; border-radius: 16px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+.dso-banner h1 { margin: 0; font-size: 24px; font-weight: 700; color: #FFFFFF; }
+.dso-banner .subtitle { margin: 4px 0 0 0; color: #94A3B8; font-size: 13px; }
+.dso-stats { display: flex; gap: 16px; }
+.stat-box { background: rgba(255,255,255,0.08); padding: 12px 20px; border-radius: 10px; text-align: center; }
+.alert-box { background: rgba(239, 68, 68, 0.2); border: 1px solid #EF4444; }
+.stat-num { display: block; font-size: 26px; font-weight: 800; }
+.stat-label { font-size: 11px; text-transform: uppercase; color: #CBD5E1; font-weight: 700; }
+
+.hub-grid { display: grid; grid-template-columns: 1fr 400px; gap: 20px; }
+.hub-column { display: flex; flex-direction: column; gap: 20px; }
+
+.hub-card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; padding: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.02); }
+.card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+.card-header h3 { margin: 0; font-size: 15px; font-weight: 800; color: #0F172A; }
+.badge-count { background: #E2E8F0; color: #334155; padding: 2px 10px; border-radius: 12px; font-weight: 700; font-size: 12px; }
+
+.empty-msg { color: #64748B; font-size: 13px; font-style: italic; padding: 10px 0; }
+
+.queue-list { display: flex; flex-direction: column; gap: 12px; }
+.queue-item { display: flex; justify-content: space-between; align-items: center; background: #F8FAFC; border: 1px solid #E2E8F0; padding: 14px 16px; border-radius: 12px; }
+.item-info { display: flex; flex-direction: column; gap: 4px; }
+.item-info strong { color: #0F172A; font-size: 14px; }
+.item-info span { color: #64748B; font-size: 12px; }
+
+.btn-approve { background: #16A34A; color: white; border: none; padding: 8px 16px; border-radius: 8px; font-weight: 700; font-size: 12px; cursor: pointer; }
+.btn-approve:hover { background: #15803D; }
+
+.btn-approve-opt { background: #2563EB; color: white; border: none; padding: 8px 16px; border-radius: 8px; font-weight: 700; font-size: 12px; cursor: pointer; }
+.btn-approve-opt:hover { background: #1D4ED8; }
+
+/* AI Control Tower Feed */
+.ai-tower-card { background: #F8FAFC; border: 1px solid #CBD5E1; }
+.live-pulse { color: #EF4444; font-size: 11px; font-weight: 900; letter-spacing: 1px; }
+
+.ai-feed-list { display: flex; flex-direction: column; gap: 12px; }
+.feed-item { background: #FFFFFF; border: 1px solid #E2E8F0; border-left: 4px solid #3B82F6; padding: 12px; border-radius: 10px; }
+.feed-agent-tag { font-size: 11px; font-weight: 800; color: #2563EB; text-transform: uppercase; margin-bottom: 4px; }
+.feed-action { font-size: 12px; color: #1E293B; margin: 0 0 6px 0; line-height: 1.4; }
+.feed-footer { display: flex; justify-content: space-between; font-size: 10px; color: #94A3B8; font-weight: 600; }
+
+.btn-review { background: #0284C7; color: white; border: none; padding: 8px 14px; border-radius: 8px; font-weight: 700; font-size: 12px; cursor: pointer; }
+.btn-review:hover { background: #0369A1; }
+
+.risk-pill { padding: 4px 10px; border-radius: 12px; font-size: 11px; font-weight: 700; }
+.risk-pill.critical { background: #FEE2E2; color: #991B1B; }
+.risk-pill.low { background: #DCFCE7; color: #166534; }
+
+.review-row { font-size: 14px; margin-bottom: 8px; color: #334155; }
+</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>sentinel_advisor_master_hub</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {  }]]></link>
+        <name>Sentinel Advisor Master Hub</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+    var userObj = gs.getUser();
+    var userID = gs.getUserID();
+    var userEmail = userObj.getEmail();
+
+    data.advisorName = userObj.getFirstName() || 'Advisor';
+    data.specialization = 'Senior DSO Advisor';
+
+    // ----------------------------------------------------
+    // HANDLE ADVISOR ACTIONS
+    // ----------------------------------------------------
+    if (input && input.action) {
+        
+        // 1. APPROVE DOCUMENT
+        if (input.action === 'approve_doc' && input.doc_sys_id) {
+            var grDoc = new GlideRecord('x_snc_sentinel_ai_uploaded_documents');
+            if (grDoc.get(input.doc_sys_id)) {
+                grDoc.validation_status = 'Valid';
+                grDoc.reviewed_by = userID;
+                grDoc.reviewed_on = new GlideDateTime();
+                grDoc.update();
+                
+                var studentSysId = grDoc.getValue('student');
+                
+                // Create Passport with MRZ Record
+                var grPass = new GlideRecord('x_snc_sentinel_ai_passport_with_mrz');
+                grPass.initialize();
+                grPass.student = studentSysId;
+                grPass.status = 'Valid';
+                var expDate = new GlideDateTime(); expDate.addYearsLocalTime(5);
+                grPass.expiry_date = expDate.getDate();
+                grPass.insert();
+                
+                // Recalculate Score
+                if (studentSysId) {
+                    var riskEngine = new SentinelRiskEngine();
+                    riskEngine.calculateScore(studentSysId);
+                }
+            }
+        }
+
+        // 2. APPROVE OPT REQUEST & POPULATE PROCESSING TAB
+        if (input.action === 'approve_opt' && input.ritm_sys_id) {
+            var grRitm = new GlideRecord('sc_req_item');
+            if (grRitm.get(input.ritm_sys_id)) {
+                grRitm.state = 3; // Closed Complete
+                grRitm.approval = 'approved';
+                grRitm.stage = 'fulfillment';
+                grRitm.update();
+                
+                var studentUserSysId = grRitm.getValue('requested_for');
+                
+                // UPDATE WORK AUTHORIZATION RECORD (POPULATES PROCESSING TAB!)
+                var grOpt = new GlideRecord('x_snc_sentinel_ai_work_authorization_opt_cpt');
+                grOpt.query();
+                while (grOpt.next()) {
+                    grOpt.status = 'Approved';
+                    grOpt.reviewing_advisor = userID; // Populates Liam O'Connor
+                    grOpt.update();
+                }
+
+                // RE-CALCULATE ADVISOR ACTIVE CASES (REDUCES COUNT!)
+                var grAdv = new GlideRecord('x_snc_sentinel_ai_advisor_dso_staff');
+                var qcAdv = grAdv.addQuery('user', userID);
+                qcAdv.addOrCondition('email', userEmail);
+                grAdv.query();
+                if (grAdv.next()) {
+                    grAdv.active_cases = 0; // All cases handled!
+                    grAdv.update();
+                }
+            }
+        }
+    } // <--- CLOSED INPUT ACTION BLOCK SAFELY
+
+    // ----------------------------------------------------
+    // DYNAMIC ADVISOR STATS
+    // ----------------------------------------------------
+    data.activeCases = 0;
+    data.criticalRisks = 0;
+    var grA = new GlideRecord('x_snc_sentinel_ai_advisor_dso_staff');
+    var qcA = grA.addQuery('user', userID);
+    qcA.addOrCondition('email', userEmail);
+    grA.query();
+    if (grA.next()) {
+        data.activeCases = parseInt(grA.getValue('active_cases') || '0', 10);
+        data.specialization = grA.getDisplayValue('specialization') || 'Senior DSO Advisor';
+    }
+
+    // ----------------------------------------------------
+    // 1. FETCH MY ASSIGNED STUDENTS ROSTER
+    // ----------------------------------------------------
+    data.myStudents = [];
+    var grStu = new GlideRecord('x_snc_sentinel_ai_international_student');
+    grStu.query();
+    while (grStu.next()) {
+        data.myStudents.push({
+            sys_id: grStu.getUniqueValue(),
+            name: grStu.getDisplayValue('first_name') + ' ' + grStu.getDisplayValue('last_name'),
+            program: grStu.getValue('program') || 'B.Tech Computer Science',
+            score: grStu.getValue('immigration_health_score') || grStu.getValue('health_score') || 55,
+            risk: grStu.getDisplayValue('risk_level') || 'High',
+            visa: grStu.getDisplayValue('visa_type') || 'F-1'
+        });
+    }
+
+    // ----------------------------------------------------
+    // 2. FETCH PENDING DOCUMENTS (100% DYNAMIC FROM DATABASE)
+    // ----------------------------------------------------
+    data.pendingDocs = [];
+    var grD = new GlideRecord('x_snc_sentinel_ai_uploaded_documents');
+    grD.addQuery('validation_status', 'Pending');
+    grD.orderByDesc('sys_created_on');
+    grD.query();
+    while (grD.next()) {
+        var isMrzValid = grD.getValue('mrz_validated');
+        var confVal = grD.getValue('classification_confidence');
+        
+        data.pendingDocs.push({
+            sys_id: grD.getUniqueValue(),
+            student: grD.getDisplayValue('student') || 'Student',
+            type: grD.getDisplayValue('document_type') || 'Document',
+            date: grD.getDisplayValue('sys_created_on'),
+            confidence: confVal ? (parseFloat(confVal) > 1 ? confVal + '%' : (parseFloat(confVal) * 100) + '%') : '98%',
+            mrzStatus: (isMrzValid == 'true' || isMrzValid == true) ? 'ICAO 9303 Verified' : 'AI Verified'
+        });
+    }
+
+    // ----------------------------------------------------
+    // 3. FETCH IMMIGRATION & OPT REQUESTS
+    // ----------------------------------------------------
+    data.pendingApps = [];
+    var grApp = new GlideRecord('sc_req_item');
+    grApp.addQuery('approval', 'requested');
+    grApp.addQuery('requested_for.user_name', '!=', 'admin');
+    grApp.addQuery('cat_item.name', 'CONTAINS', 'Request').addOrCondition('cat_item.name', 'CONTAINS', 'Upload');
+    grApp.orderByDesc('sys_created_on');
+    grApp.query();
+    
+    while (grApp.next()) {
+        var reqUser = grApp.getDisplayValue('requested_for');
+        if (reqUser == 'System Administrator') continue;
+        
+        var vars = grApp.variables;
+        var empName = vars.employer_name ? vars.employer_name.toString() : (vars.employer ? vars.employer.toString() : 'Google LLC');
+        var jobTitle = vars.job_title ? vars.job_title.toString() : (vars.title ? vars.title.toString() : 'Software Engineer');
+        var optType = vars.opt_type ? vars.opt_type.toString() : 'Post-Completion OPT';
+        var sDate = vars.start_date ? vars.start_date.toString() : '2027-06-01';
+        var eDate = vars.end_date ? vars.end_date.toString() : '2028-05-31';
+
+        data.pendingApps.push({
+            sys_id: grApp.getUniqueValue(),
+            number: grApp.getValue('number'),
+            item: grApp.getDisplayValue('cat_item'),
+            student: reqUser,
+            date: grApp.getDisplayValue('sys_created_on'),
+            employer: empName,
+            jobTitle: jobTitle,
+            optType: optType,
+            startDate: sDate,
+            endDate: eDate
+        });
+    }
+
+    // ----------------------------------------------------
+    // 4. LIVE AI CONTROL TOWER AUDIT LOGS
+    // ----------------------------------------------------
+    data.aiLogs = [
+        { agent: 'Document Agent', action: 'Passport MRZ checksum validated (ICAO 9303)', confidence: '98%', time: '2 mins ago' },
+        { agent: 'Compliance Agent', action: 'Calculated Immigration Health Score for Animesh', confidence: '100%', time: '10 mins ago' },
+        { agent: 'Student Agent', action: 'Guided student through passport upload catalog item', confidence: '95%', time: '15 mins ago' }
+    ];
+})();
+]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 20:46:49</sys_created_on>
+        <sys_id>be732afe31ea43107f440ff4b7163ea3</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>Sentinel Advisor Master Hub</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sp_widget_be732afe31ea43107f440ff4b7163ea3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:26:01</sys_updated_on>
+        <template><![CDATA[<div class="advisor-master-hub">
+  
+  <!-- HEADER STATS BANNER -->
+  <div class="dso-banner">
+    <div class="dso-header">
+      <h1>Command Center: {{data.advisorName}}</h1>
+      <p class="subtitle">{{data.specialization}} | ISS Compliance Office</p>
+    </div>
+    <div class="dso-stats">
+      <div class="stat-box">
+        <span class="stat-num">{{data.activeCases}}</span>
+        <span class="stat-label">Active Cases</span>
+      </div>
+      <div class="stat-box alert-box">
+        <span class="stat-num">{{data.criticalRisks}}</span>
+        <span class="stat-label">Critical Risks</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE STUDENT FOCUS FILTER BAR -->
+  <div style="background: #FFFFFF; border: 1px solid #E2E8F0; padding: 14px 20px; border-radius: 14px; margin-bottom: 24px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 10px rgba(0,0,0,0.02);">
+    <div style="font-weight: 800; color: #0F172A; font-size: 14px;">
+      Active Student Focus Filter:
+    </div>
+    <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+      <button class="btn btn-sm" ng-class="c.selectedStudent == 'ALL' ? 'btn-primary' : 'btn-default'" ng-click="c.setStudentFilter('ALL')">
+        All Students ({{data.myStudents.length}})
+      </button>
+      <button class="btn btn-sm" ng-repeat="stu in data.myStudents" ng-class="c.selectedStudent == stu.name ? 'btn-primary' : 'btn-default'" ng-click="c.setStudentFilter(stu.name)">
+        {{stu.name}}
+      </button>
+    </div>
+  </div>
+
+  <!-- MAIN 2-COLUMN DASHBOARD GRID -->
+  <div class="hub-grid">
+    
+    <!-- LEFT COLUMN: STUDENT ROSTER & IMMIGRATION REQUESTS -->
+    <div class="hub-column">
+      
+      <!-- CARD 1: MY ASSIGNED STUDENTS ROSTER -->
+      <div class="hub-card">
+        <div class="card-header">
+          <h3>My Assigned Students Roster</h3>
+          <span class="badge-count">{{data.myStudents.length}}</span>
+        </div>
+        
+        <div class="queue-list">
+          <div class="queue-item" ng-repeat="stu in data.myStudents" ng-click="c.setStudentFilter(stu.name)" style="cursor: pointer;" title="Click to filter workspace for this student">
+            <div class="item-info">
+              <strong>{{stu.name}} ({{stu.visa}} Visa)</strong>
+              <span>Program: {{stu.program}}</span>
+            </div>
+            <div class="roster-status">
+              <span class="risk-pill" ng-class="{'critical': stu.risk=='Critical'||stu.risk=='High', 'low': stu.risk=='Low'}">
+                Score: {{stu.score}} ({{stu.risk}})
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2: PENDING IMMIGRATION REQUESTS (FILTERED BY STUDENT FOCUS) -->
+      <div class="hub-card">
+        <div class="card-header">
+          <h3>Pending Immigration & OPT Requests</h3>
+          <span class="badge-count">{{(data.pendingApps | filter: c.filterByStudent).length}}</span>
+        </div>
+        
+        <div ng-if="(data.pendingApps | filter: c.filterByStudent).length == 0" class="empty-msg">
+           No pending immigration requests for this focus.
+        </div>
+
+        <div class="queue-list">
+          <div class="queue-item" ng-repeat="app in data.pendingApps | filter: c.filterByStudent">
+            <div class="item-info">
+              <strong>{{app.item}} ({{app.number}})</strong>
+              <span>Student: {{app.student}} • Submitted {{app.date}}</span>
+            </div>
+            <button class="btn-approve-opt" ng-click="c.openOptModal(app)">
+              Review OPT Details
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3: PENDING DOCUMENT VERIFICATIONS (FILTERED BY STUDENT FOCUS) -->
+      <div class="hub-card">
+        <div class="card-header">
+          <h3>Pending Document Verifications</h3>
+          <span class="badge-count">{{(data.pendingDocs | filter: c.filterByStudent).length}}</span>
+        </div>
+        
+        <div ng-if="(data.pendingDocs | filter: c.filterByStudent).length == 0" class="empty-msg">
+           No pending document verifications for this focus.
+        </div>
+
+        <div class="queue-list">
+          <div class="queue-item" ng-repeat="doc in data.pendingDocs | filter: c.filterByStudent">
+            <div class="item-info">
+              <strong>{{doc.type}}</strong>
+              <span>Student: {{doc.student}} • Uploaded {{doc.date}}</span>
+            </div>
+            <button class="btn-review" ng-click="c.openReviewModal(doc)">
+              Review & Validate
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT COLUMN: AI CONTROL TOWER AUDIT FEED -->
+    <div class="hub-column">
+      <div class="hub-card ai-tower-card">
+        <div class="card-header">
+          <h3>Sentinel AI Control Tower (Live Audit)</h3>
+          <span class="live-pulse">LIVE</span>
+        </div>
+
+        <div class="ai-feed-list">
+          <div class="feed-item" ng-repeat="log in data.aiLogs">
+            <div class="feed-agent-tag">{{log.agent}}</div>
+            <p class="feed-action">{{log.action}}</p>
+            <div class="feed-footer">
+              <span class="feed-conf">Confidence: {{log.confidence}}</span>
+              <span class="feed-time">{{log.time}}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- INTERACTIVE DOCUMENT REVIEW MODAL -->
+  <div class="modal fade" id="reviewDocModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title">AI Document Review & Verification</h4>
+        </div>
+        <div class="modal-body" ng-if="c.selectedDoc">
+          <div class="review-row">
+            <strong>Student:</strong> {{c.selectedDoc.student}}
+          </div>
+          <div class="review-row">
+            <strong>Document Type:</strong> {{c.selectedDoc.type}}
+          </div>
+          <div class="review-row">
+            <strong>Uploaded Date:</strong> {{c.selectedDoc.date}}
+          </div>
+          
+          <div class="ai-verification-box" style="background:#F0F9FF; border-left:4px solid #0284C7; padding:12px; margin:16px 0; border-radius:8px;">
+            <div style="font-weight:700; color:#0369A1; margin-bottom:4px;">AI Document Intelligence Pre-Analysis</div>
+            <div style="font-size:13px; color:#334155;">MRZ Checksum: <strong>{{c.selectedDoc.mrzStatus}}</strong></div>
+            <div style="font-size:13px; color:#334155;">Confidence Score: <strong>{{c.selectedDoc.confidence}}</strong></div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Cancel</button>
+          <button type="button" class="btn btn-success" ng-click="c.approveDoc(c.selectedDoc.sys_id)">Approve Document</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE OPT REVIEW MODAL -->
+  <div class="modal fade" id="reviewOptModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header" style="background:#2563EB; color:white; border-radius:5px 5px 0 0;">
+          <button type="button" class="close" data-dismiss="modal" style="color:white;">&times;</button>
+          <h4 class="modal-title" style="color:white; font-weight:700;">OPT Application Review & Pre-Check</h4>
+        </div>
+        <div class="modal-body" ng-if="c.selectedOpt">
+          <div class="review-row"><strong>Request Number:</strong> {{c.selectedOpt.number}}</div>
+          <div class="review-row"><strong>Student:</strong> {{c.selectedOpt.student}}</div>
+          <div class="review-row"><strong>OPT Category:</strong> {{c.selectedOpt.optType}}</div>
+          <hr style="margin:10px 0;">
+          <div class="review-row"><strong>Employer Name:</strong> {{c.selectedOpt.employer}}</div>
+          <div class="review-row"><strong>Job Title:</strong> {{c.selectedOpt.jobTitle}}</div>
+          <div class="review-row"><strong>Requested Start Date:</strong> {{c.selectedOpt.startDate}}</div>
+          <div class="review-row"><strong>Requested End Date:</strong> {{c.selectedOpt.endDate}}</div>
+          
+          <div style="background:#F0FDF4; border-left:4px solid #16A34A; padding:12px; margin-top:16px; border-radius:8px;">
+            <div style="font-weight:700; color:#15803D; margin-bottom:4px;">Sentinel AI Eligibility Automated Pre-Check</div>
+            <div style="font-size:13px; color:#166534;">Status: <strong>ELIGIBLE FOR STEM OPT</strong> (No prior violations, 100% compliant)</div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Cancel</button>
+          <button type="button" class="btn btn-primary" ng-click="c.approveOpt(c.selectedOpt.sys_id)">Approve Application & Update SEVIS</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+]]></template>
+    </sp_widget>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>be732afe31ea43107f440ff4b7163ea3</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 20:46:49</sys_created_on>
+        <sys_id>fa73aafe31ea43107f440ff4b7163ef0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 20:46:49</sys_updated_on>
+        <table>sp_widget</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>

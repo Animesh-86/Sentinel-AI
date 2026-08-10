@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_version">
+    <sn_aia_version action="DELETE">
+        <condition/>
+        <instructions/>
+        <state>published</state>
+        <sys_class_name>sn_aia_version</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-05 07:25:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>a30cfd81cd6603107f44acc3c2fbb5dd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>V1</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sn_aia_version_a30cfd81cd6603107f44acc3c2fbb5dd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-05 07:25:12</sys_updated_on>
+        <target_id>ecdb7d41cd6603107f44acc3c2fbb56a</target_id>
+        <target_table>sn_aia_agent</target_table>
+        <version_name>V1</version_name>
+        <version_number>1</version_number>
+    </sn_aia_version>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sn_aia_version_a30cfd81cd6603107f44acc3c2fbb5dd</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_version"><sn_aia_version action="INSERT_OR_UPDATE"><condition/><instructions/><state>published</state><sys_class_name>sn_aia_version</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-05 07:25:12</sys_created_on><sys_domain>global</sys_domain><sys_id>a30cfd81cd6603107f44acc3c2fbb5dd</sys_id><sys_mod_count>0</sys_mod_count><sys_name>V1</sys_name><sys_overrides/><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sn_aia_version_a30cfd81cd6603107f44acc3c2fbb5dd</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-05 07:25:12</sys_updated_on><target_id>ecdb7d41cd6603107f44acc3c2fbb56a</target_id><target_table>sn_aia_agent</target_table><version_name>V1</version_name><version_number>1</version_number></sn_aia_version></record_update>]]></payload>
+        <payload_hash>-769200842</payload_hash>
+        <record_name>V1</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-05 07:25:12</sys_created_on>
+        <sys_id>ff0cfd81cd6603107f44acc3c2fbb5df</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fd0cfe2f00000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-05 07:25:12</sys_updated_on>
+        <type>AIA Version</type>
+        <update_guid>ff0cfd81b966031055361b5bd0d846de</update_guid>
+        <update_guid_history>ff0cfd81b966031055361b5bd0d846de:-769200842</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="V1">335300f545a643107f4487559c120210</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 06:33:22</sys_created_on>
+        <sys_db_object display_value="" name="sn_aia_version">sn_aia_version</sys_db_object>
+        <sys_id>068c6b3e33224bc0897d1013749f6c10</sys_id>
+        <sys_metadata>a30cfd81cd6603107f44acc3c2fbb5dd</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>V1</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sn_aia_version_a30cfd81cd6603107f44acc3c2fbb5dd</sys_update_name>
+        <sys_update_version display_value="sn_aia_version_a30cfd81cd6603107f44acc3c2fbb5dd">ff0cfd81cd6603107f44acc3c2fbb5df</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 06:33:22</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

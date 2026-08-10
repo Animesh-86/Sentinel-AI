@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_aw_list">
+    <sys_aw_list action="DELETE">
+        <active>true</active>
+        <category display_value="Students">55f652a1452a03107f4487559c12025e</category>
+        <columns>student_id,first_name,last_name,enrollment_status,program,email,phone,assigned_advisor,expected_graduation,immigration_health_score,risk_level</columns>
+        <condition/>
+        <groups/>
+        <list_attributes/>
+        <order>100</order>
+        <roles>x_snc_sentinel_ai.admin,x_snc_sentinel_ai.advisor,x_snc_sentinel_ai.sentinel_advisor</roles>
+        <sys_class_name>sys_aw_list</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-06 22:54:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>05361a21452a03107f4487559c1202b2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>International Students</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_aw_list_05361a21452a03107f4487559c1202b2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-06 22:54:28</sys_updated_on>
+        <table>x_snc_sentinel_ai_international_student</table>
+        <title>International Students</title>
+        <user/>
+        <workspace display_value="Agent Workspace">7b24ceae5304130084acddeeff7b12a3</workspace>
+    </sys_aw_list>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sys_aw_list_05361a21452a03107f4487559c1202b2</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_aw_list"><sys_aw_list action="INSERT_OR_UPDATE"><active>true</active><category display_value="Students">55f652a1452a03107f4487559c12025e</category><columns>student_id,first_name,last_name,enrollment_status,program,email,phone,assigned_advisor,expected_graduation,immigration_health_score,risk_level</columns><condition/><groups/><list_attributes/><order>100</order><roles>x_snc_sentinel_ai.admin,x_snc_sentinel_ai.advisor,x_snc_sentinel_ai.sentinel_advisor</roles><sys_class_name>sys_aw_list</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-06 22:54:28</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>05361a21452a03107f4487559c1202b2</sys_id><sys_mod_count>0</sys_mod_count><sys_name>International Students</sys_name><sys_overrides/><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sys_aw_list_05361a21452a03107f4487559c1202b2</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-06 22:54:28</sys_updated_on><table>x_snc_sentinel_ai_international_student</table><title>International Students</title><user/><workspace display_value="Agent Workspace">7b24ceae5304130084acddeeff7b12a3</workspace></sys_aw_list></record_update>]]></payload>
+        <payload_hash>-254831981</payload_hash>
+        <record_name>International Students</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-06 22:54:28</sys_created_on>
+        <sys_id>7d5ad229452a03107f4487559c120255</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fd94903c90000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-06 22:54:28</sys_updated_on>
+        <type>Workspace List</type>
+        <update_guid>315ad229692a031083def26eb862dd55</update_guid>
+        <update_guid_history>315ad229692a031083def26eb862dd55:-254831981</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 00:21:58</sys_created_on>
+        <sys_db_object display_value="" name="sys_aw_list">sys_aw_list</sys_db_object>
+        <sys_id>0051cdac078248ac93739e48246e13b1</sys_id>
+        <sys_metadata>05361a21452a03107f4487559c1202b2</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>International Students</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sys_aw_list_05361a21452a03107f4487559c1202b2</sys_update_name>
+        <sys_update_version display_value="sys_aw_list_05361a21452a03107f4487559c1202b2">7d5ad229452a03107f4487559c120255</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 00:21:58</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

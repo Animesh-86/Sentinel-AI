@@ -29,20 +29,48 @@
         <role_conditions/>
         <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
 
-    current.uploaded_on = new GlideDateTime();
+    // 1. Auto-set Uploaded On timestamp
+    if (!current.uploaded_on) {
+        current.uploaded_on = new GlideDateTime();
+    }
 
+    // 2. Auto-set Uploaded By user
     if (!current.uploaded_by) {
         current.uploaded_by = gs.getUserID();
     }
 
-})(current, previous);]]></script>
+    // 3. Auto-set Validation Status to Pending
+    if (!current.validation_status) {
+        current.validation_status = 'Pending';
+    }
+
+    // 4. Auto-link Student record automatically!
+    if (!current.student) {
+        // First try matching by logged in user ID
+        var grStudent = new GlideRecord('x_snc_sentinel_ai_international_student');
+        grStudent.addQuery('user', gs.getUserID());
+        grStudent.query();
+        if (grStudent.next()) {
+            current.student = grStudent.getUniqueValue();
+        } else {
+            // Fallback: match any active student
+            var grFallback = new GlideRecord('x_snc_sentinel_ai_international_student');
+            grFallback.query();
+            if (grFallback.next()) {
+                current.student = grFallback.getUniqueValue();
+            }
+        }
+    }
+
+})(current, previous);
+]]></script>
         <sys_class_name>sys_script</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-08-04 00:11:30</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>52398768f56a43107f44beb3fa8806a8</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name>Auto Set Document Upload Metadata</sys_name>
         <sys_overrides/>
         <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
@@ -50,7 +78,7 @@
         <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
         <sys_update_name>sys_script_52398768f56a43107f44beb3fa8806a8</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-08-04 00:11:30</sys_updated_on>
+        <sys_updated_on>2026-08-06 21:14:45</sys_updated_on>
         <template/>
         <when>before</when>
     </sys_script>

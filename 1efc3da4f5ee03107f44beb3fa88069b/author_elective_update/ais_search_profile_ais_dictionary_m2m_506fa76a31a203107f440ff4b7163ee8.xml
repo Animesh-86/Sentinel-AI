@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_dictionary_m2m">
+    <ais_search_profile_ais_dictionary_m2m action="DELETE">
+        <dictionary display_value="default_synonym_dictionary">b29df374c7531010d1cfd9795cc260cd</dictionary>
+        <dictionary_reference_qualifier/>
+        <marked_for_deletion>false</marked_for_deletion>
+        <profile display_value="Sentinel Assistant Primary">4c6fa76a31a203107f440ff4b7163e6e</profile>
+        <sys_class_name>ais_search_profile_ais_dictionary_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 07:39:56</sys_created_on>
+        <sys_id>506fa76a31a203107f440ff4b7163ee8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>default_synonym_dictionary.Sentinel Assistant Primary</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>ais_search_profile_ais_dictionary_m2m_506fa76a31a203107f440ff4b7163ee8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 07:39:56</sys_updated_on>
+    </ais_search_profile_ais_dictionary_m2m>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>ais_search_profile_ais_dictionary_m2m_506fa76a31a203107f440ff4b7163ee8</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_dictionary_m2m"><ais_search_profile_ais_dictionary_m2m action="INSERT_OR_UPDATE"><dictionary display_value="default_synonym_dictionary">b29df374c7531010d1cfd9795cc260cd</dictionary><dictionary_reference_qualifier/><marked_for_deletion>false</marked_for_deletion><profile display_value="Sentinel Assistant Primary">4c6fa76a31a203107f440ff4b7163e6e</profile><sys_class_name>ais_search_profile_ais_dictionary_m2m</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-10 07:39:56</sys_created_on><sys_id>506fa76a31a203107f440ff4b7163ee8</sys_id><sys_mod_count>0</sys_mod_count><sys_name>default_synonym_dictionary.Sentinel Assistant Primary</sys_name><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>ais_search_profile_ais_dictionary_m2m_506fa76a31a203107f440ff4b7163ee8</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-10 07:39:56</sys_updated_on></ais_search_profile_ais_dictionary_m2m></record_update>]]></payload>
+        <payload_hash>826544367</payload_hash>
+        <record_name>default_synonym_dictionary.Sentinel Assistant Primary</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 07:39:56</sys_created_on>
+        <sys_id>686fa76a31a203107f440ff4b7163eea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fea9d2cb00000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 07:39:56</sys_updated_on>
+        <type>AI Search Search Profile Dictionary Mapp</type>
+        <update_guid>6c6fa76ad3a20310ff1f37b1302dc5e9</update_guid>
+        <update_guid_history>6c6fa76ad3a20310ff1f37b1302dc5e9:826544367</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="default_synonym_dictionary.Sentinel Assistant Primary">15ef2baa31a203107f440ff4b7163e82</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 07:42:12</sys_created_on>
+        <sys_db_object display_value="" name="ais_search_profile_ais_dictionary_m2m">ais_search_profile_ais_dictionary_m2m</sys_db_object>
+        <sys_id>5ed7b3382c284a51aec51fea6f63a1d9</sys_id>
+        <sys_metadata>506fa76a31a203107f440ff4b7163ee8</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>default_synonym_dictionary.Sentinel Assistant Primary</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>ais_search_profile_ais_dictionary_m2m_506fa76a31a203107f440ff4b7163ee8</sys_update_name>
+        <sys_update_version display_value="ais_search_profile_ais_dictionary_m2m_506fa76a31a203107f440ff4b7163ee8">686fa76a31a203107f440ff4b7163eea</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 07:42:12</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

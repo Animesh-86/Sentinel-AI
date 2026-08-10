@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="bd81a264f52643107f44beb3fa8806ca" label="Uploaded Documents" max_length="40" name="x_snc_sentinel_ai_uploaded_documents" type="collection">
         <element label="File" mandatory="true" max_length="40" name="file" type="file_attachment"/>
-        <element label="Reviewed By" max_length="32" name="reviewed_by" reference="x_snc_sentinel_ai_advisor_dso_staff" type="reference"/>
-        <element label="Uploaded On" mandatory="true" max_length="40" name="uploaded_on" type="glide_date_time"/>
+        <element label="Reviewed By" max_length="32" name="reviewed_by" read_only="true" read_only_option="display_read_only" reference="x_snc_sentinel_ai_advisor_dso_staff" type="reference"/>
+        <element default="javascript:gs.nowDateTime()" dynamic_default_value="79cb83a85f220100a9ad2572f2b4773c" label="Uploaded On" mandatory="true" max_length="40" name="uploaded_on" type="glide_date_time" use_dynamic_default="true"/>
         <element label="OCR Extracted Text" max_length="4000" name="ocr_extracted_text" type="string"/>
         <element label="Validation Notes" max_length="1000" name="validation_notes" type="string"/>
         <element choice="1" label="Document Type" mandatory="true" max_length="40" name="document_type" type="choice">
@@ -21,11 +21,11 @@
             </choice>
         </element>
         <element label="Student" mandatory="true" max_length="32" name="student" reference="x_snc_sentinel_ai_international_student" type="reference"/>
-        <element label="MRZ Validated" max_length="255" name="mrz_validated" type="boolean"/>
-        <element label="Classification Confidence" max_length="38" name="classification_confidence" type="decimal"/>
+        <element label="MRZ Validated" max_length="255" name="mrz_validated" read_only="true" read_only_option="display_read_only" type="boolean"/>
+        <element label="Classification Confidence" max_length="38" name="classification_confidence" read_only="true" read_only_option="display_read_only" type="decimal"/>
         <element label="Document Expiry" max_length="40" name="document_expiry" type="glide_date"/>
         <element label="Uploaded By" mandatory="true" max_length="32" name="uploaded_by" reference="sys_user" type="reference"/>
-        <element label="Reviewed On" max_length="40" name="reviewed_on" type="glide_date_time"/>
+        <element label="Reviewed On" max_length="40" name="reviewed_on" read_only="true" read_only_option="display_read_only" type="glide_date_time"/>
         <element choice="3" default="pending" label="Validation Status" mandatory="true" max_length="255" name="validation_status" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Under Review" sequence="3" value="under_review"/>
@@ -34,7 +34,7 @@
                 <element inactive_on_update="false" label="Pending" sequence="0" value="pending"/>
             </choice>
         </element>
-        <element label="AI Classification" max_length="100" name="ai_classification" type="string"/>
+        <element label="AI Classification" max_length="100" name="ai_classification" read_only="true" read_only_option="display_read_only" type="string"/>
         <index name="index">
             <element name="student"/>
         </index>

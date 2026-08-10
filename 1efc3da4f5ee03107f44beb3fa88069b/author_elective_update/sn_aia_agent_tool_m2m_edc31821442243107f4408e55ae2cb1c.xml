@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent_tool_m2m">
+    <sn_aia_agent_tool_m2m action="DELETE">
+        <active>true</active>
+        <agent display_value="Sentinel Compliance Agentss">b15d2a11446203107f4408e55ae2cbdb</agent>
+        <description>Creates a follow-up deadline record for a student when a response or action is required within a set number of days. Use this after sending a document request or when a case needs review after a certain period.</description>
+        <display_mode>inline</display_mode>
+        <display_output>true</display_output>
+        <document_status/>
+        <entity>sn_aia_agent</entity>
+        <entity_id>b15d2a11446203107f4408e55ae2cbdb</entity_id>
+        <execution_mode>copilot</execution_mode>
+        <inputs>[{"name":"student_sys_id","value":"","description":"Sys ID of the student to schedule a follow-up for","mandatory":false},{"name":"days","value":"","description":"Number of days from today until the follow-up is due","mandatory":false},{"name":"reason","value":"","description":"The type of deadline this follow-up relates to. Must be exactly one of: OPT Application, CPT Application, Travel Signature Renewal, Passport Renewal, I-20 Extension, SEVIS Update, Enrollment Verification, Program End, Visa Renewal.","mandatory":false},{"name":"crudInputs","value":{"operation":"create","table":{"value":"x_snc_sentinel_ai_deadline_tracking","displayValue":"Deadline Tracking"},"fieldValues":[{"field":{"name":"student","label":"Student","type":"reference","referenceTable":"x_snc_sentinel_ai_international_student","referenceTableDefaultField":"first_name","referenceKey":null,"id":"student","sublabel":"student"},"value":{"fieldValue":"{{student_sys_id}}"}},{"field":{"name":"days_remaining","label":"Days Remaining","type":"integer","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"days_remaining","sublabel":"days_remaining"},"value":{"fieldValue":"{{days}}"}},{"field":{"name":"deadline_type","label":"Deadline Type","type":"choice","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"deadline_type","sublabel":"deadline_type"},"value":{"fieldValue":"{{reason}}"}}]},"description":"CRUD Input Variables. These are already pre-defined. Under no circumstances should you prompt the user for this information or attempt to change these values."}]</inputs>
+        <max_auto_executions>10</max_auto_executions>
+        <name>Schedule Follow-Up</name>
+        <output_transformation_strategy>none</output_transformation_strategy>
+        <post_message>Scheduled follow-up deadline</post_message>
+        <post_processing_script/>
+        <pre_message>Scheduling follow-up deadline</pre_message>
+        <pre_run>false</pre_run>
+        <requires_text_refined_message>false</requires_text_refined_message>
+        <requires_widget_transformation>true</requires_widget_transformation>
+        <should_display_refined_message>false</should_display_refined_message>
+        <sys_class_name>sn_aia_agent_tool_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-06 13:06:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>edc31821442243107f4408e55ae2cb1c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Schedule Follow-Up</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sn_aia_agent_tool_m2m_edc31821442243107f4408e55ae2cb1c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-06 13:06:33</sys_updated_on>
+        <timeout/>
+        <tool display_value="Schedule Follow-Up">e1c31821442243107f4408e55ae2cb19</tool>
+        <tool_attributes>{}</tool_attributes>
+        <transformation_instructions/>
+        <widgets>db0e858eff62b210f465ffffffffff2c</widgets>
+    </sn_aia_agent_tool_m2m>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sn_aia_agent_tool_m2m_edc31821442243107f4408e55ae2cb1c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent_tool_m2m"><sn_aia_agent_tool_m2m action="INSERT_OR_UPDATE"><active>true</active><agent display_value="Sentinel Compliance Agentss">b15d2a11446203107f4408e55ae2cbdb</agent><description>Creates a follow-up deadline record for a student when a response or action is required within a set number of days. Use this after sending a document request or when a case needs review after a certain period.</description><display_mode>inline</display_mode><display_output>true</display_output><document_status/><entity>sn_aia_agent</entity><entity_id>b15d2a11446203107f4408e55ae2cbdb</entity_id><execution_mode>copilot</execution_mode><inputs>[{"name":"student_sys_id","value":"","description":"Sys ID of the student to schedule a follow-up for","mandatory":false},{"name":"days","value":"","description":"Number of days from today until the follow-up is due","mandatory":false},{"name":"reason","value":"","description":"The type of deadline this follow-up relates to. Must be exactly one of: OPT Application, CPT Application, Travel Signature Renewal, Passport Renewal, I-20 Extension, SEVIS Update, Enrollment Verification, Program End, Visa Renewal.","mandatory":false},{"name":"crudInputs","value":{"operation":"create","table":{"value":"x_snc_sentinel_ai_deadline_tracking","displayValue":"Deadline Tracking"},"fieldValues":[{"field":{"name":"student","label":"Student","type":"reference","referenceTable":"x_snc_sentinel_ai_international_student","referenceTableDefaultField":"first_name","referenceKey":null,"id":"student","sublabel":"student"},"value":{"fieldValue":"{{student_sys_id}}"}},{"field":{"name":"days_remaining","label":"Days Remaining","type":"integer","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"days_remaining","sublabel":"days_remaining"},"value":{"fieldValue":"{{days}}"}},{"field":{"name":"deadline_type","label":"Deadline Type","type":"choice","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"deadline_type","sublabel":"deadline_type"},"value":{"fieldValue":"{{reason}}"}}]},"description":"CRUD Input Variables. These are already pre-defined. Under no circumstances should you prompt the user for this information or attempt to change these values."}]</inputs><max_auto_executions>10</max_auto_executions><name>Schedule Follow-Up</name><output_transformation_strategy>none</output_transformation_strategy><post_message>Scheduled follow-up deadline</post_message><post_processing_script/><pre_message>Scheduling follow-up deadline</pre_message><pre_run>false</pre_run><requires_text_refined_message>false</requires_text_refined_message><requires_widget_transformation>true</requires_widget_transformation><should_display_refined_message>false</should_display_refined_message><sys_class_name>sn_aia_agent_tool_m2m</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-06 13:06:33</sys_created_on><sys_domain>global</sys_domain><sys_id>edc31821442243107f4408e55ae2cb1c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Schedule Follow-Up</sys_name><sys_overrides/><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sn_aia_agent_tool_m2m_edc31821442243107f4408e55ae2cb1c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-06 13:06:33</sys_updated_on><timeout/><tool display_value="Schedule Follow-Up">e1c31821442243107f4408e55ae2cb19</tool><tool_attributes>{}</tool_attributes><transformation_instructions/><widgets>db0e858eff62b210f465ffffffffff2c</widgets></sn_aia_agent_tool_m2m></record_update>]]></payload>
+        <payload_hash>-1450437080</payload_hash>
+        <record_name>Schedule Follow-Up</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-06 13:06:33</sys_created_on>
+        <sys_id>21c31821442243107f4408e55ae2cb21</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fd72ec0920000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-06 13:06:33</sys_updated_on>
+        <type>Agent Tool</type>
+        <update_guid>a1c3182108224310bcefb24a1f8ced20</update_guid>
+        <update_guid_history>a1c3182108224310bcefb24a1f8ced20:-1450437080</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Schedule Follow-Up">ee538cb545a643107f4487559c1202de</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 06:33:17</sys_created_on>
+        <sys_db_object display_value="" name="sn_aia_agent_tool_m2m">sn_aia_agent_tool_m2m</sys_db_object>
+        <sys_id>07a0aca5426d41ac81e230c5d34f64e4</sys_id>
+        <sys_metadata>edc31821442243107f4408e55ae2cb1c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Schedule Follow-Up</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sn_aia_agent_tool_m2m_edc31821442243107f4408e55ae2cb1c</sys_update_name>
+        <sys_update_version display_value="sn_aia_agent_tool_m2m_edc31821442243107f4408e55ae2cb1c">21c31821442243107f4408e55ae2cb21</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 06:33:17</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

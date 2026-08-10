@@ -4,7 +4,7 @@
         <element default="true" label="Active" mandatory="true" max_length="255" name="active" type="boolean"/>
         <element label="Created On" mandatory="true" max_length="40" name="created_on" type="glide_date_time"/>
         <element label="Times Accessed" max_length="40" name="times_accessed" type="integer"/>
-        <element label="Access Token" mandatory="true" max_length="64" name="access_token" type="string"/>
+        <element label="Access Token" max_length="64" name="access_token" type="string"/>
         <element label="Student" mandatory="true" max_length="32" name="student" reference="x_snc_sentinel_ai_international_student" type="reference"/>
         <element choice="3" default="english" label="Display Language" max_length="255" name="display_language" type="choice">
             <choice>

@@ -4,13 +4,13 @@
             <element>first_name</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-08-04 09:47:46</sys_created_on>
-            <sys_id>561319bca12603107f44e567eea120f3</sys_id>
+            <sys_created_on>2026-08-06 20:43:53</sys_created_on>
+            <sys_id>057cb169452603107f4487559c12023b</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Student Information" display_value="Student Information" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">0bcbcee4f56243107f44beb3fa880656</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-08-04 09:47:46</sys_updated_on>
+            <sys_updated_on>2026-08-06 20:43:53</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -18,13 +18,13 @@
             <element>student_id</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-08-04 09:47:46</sys_created_on>
-            <sys_id>121319bca12603107f44e567eea120f4</sys_id>
+            <sys_created_on>2026-08-06 20:43:53</sys_created_on>
+            <sys_id>cd7cb169452603107f4487559c12023b</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Student Information" display_value="Student Information" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">0bcbcee4f56243107f44beb3fa880656</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-08-04 09:47:46</sys_updated_on>
+            <sys_updated_on>2026-08-06 20:43:53</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -32,13 +32,13 @@
             <element>email</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-08-04 09:47:46</sys_created_on>
-            <sys_id>da1319bca12603107f44e567eea120f4</sys_id>
+            <sys_created_on>2026-08-06 20:43:53</sys_created_on>
+            <sys_id>897cb169452603107f4487559c12023c</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Student Information" display_value="Student Information" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">0bcbcee4f56243107f44beb3fa880656</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-08-04 09:47:46</sys_updated_on>
+            <sys_updated_on>2026-08-06 20:43:53</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -46,83 +46,97 @@
             <element>nationality</element>
             <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-08-04 09:47:46</sys_created_on>
-            <sys_id>961319bca12603107f44e567eea120f5</sys_id>
+            <sys_created_on>2026-08-06 20:43:53</sys_created_on>
+            <sys_id>457cb169452603107f4487559c12023d</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Student Information" display_value="Student Information" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">0bcbcee4f56243107f44beb3fa880656</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-08-04 09:47:46</sys_updated_on>
+            <sys_updated_on>2026-08-06 20:43:53</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>user</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-06 20:43:53</sys_created_on>
+            <sys_id>017cb169452603107f4487559c12023e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Student Information" display_value="Student Information" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">0bcbcee4f56243107f44beb3fa880656</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-06 20:43:53</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
-            <position>4</position>
+            <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-08-04 09:47:46</sys_created_on>
-            <sys_id>521319bca12603107f44e567eea120f6</sys_id>
+            <sys_created_on>2026-08-06 20:43:53</sys_created_on>
+            <sys_id>c97cb169452603107f4487559c12023e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Student Information" display_value="Student Information" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">0bcbcee4f56243107f44beb3fa880656</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-08-04 09:47:46</sys_updated_on>
+            <sys_updated_on>2026-08-06 20:43:53</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>last_name</element>
-            <position>5</position>
+            <position>6</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-08-04 09:47:46</sys_created_on>
-            <sys_id>1e1319bca12603107f44e567eea120f6</sys_id>
+            <sys_created_on>2026-08-06 20:43:53</sys_created_on>
+            <sys_id>857cb169452603107f4487559c12023f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Student Information" display_value="Student Information" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">0bcbcee4f56243107f44beb3fa880656</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-08-04 09:47:46</sys_updated_on>
+            <sys_updated_on>2026-08-06 20:43:53</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>date_of_birth</element>
-            <position>6</position>
+            <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-08-04 09:47:46</sys_created_on>
-            <sys_id>d61319bca12603107f44e567eea120f7</sys_id>
+            <sys_created_on>2026-08-06 20:43:53</sys_created_on>
+            <sys_id>417cb169452603107f4487559c120240</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Student Information" display_value="Student Information" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">0bcbcee4f56243107f44beb3fa880656</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-08-04 09:47:46</sys_updated_on>
+            <sys_updated_on>2026-08-06 20:43:53</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>phone</element>
-            <position>7</position>
+            <position>8</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-08-04 09:47:46</sys_created_on>
-            <sys_id>921319bca12603107f44e567eea120f8</sys_id>
+            <sys_created_on>2026-08-06 20:43:53</sys_created_on>
+            <sys_id>0d7cb169452603107f4487559c120240</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Student Information" display_value="Student Information" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">0bcbcee4f56243107f44beb3fa880656</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-08-04 09:47:46</sys_updated_on>
+            <sys_updated_on>2026-08-06 20:43:53</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>preferred_language</element>
-            <position>8</position>
+            <position>9</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-08-04 09:47:46</sys_created_on>
-            <sys_id>5e1319bca12603107f44e567eea120f8</sys_id>
+            <sys_created_on>2026-08-06 20:43:53</sys_created_on>
+            <sys_id>c57cb169452603107f4487559c120241</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Student Information" display_value="Student Information" name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">0bcbcee4f56243107f44beb3fa880656</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-08-04 09:47:46</sys_updated_on>
+            <sys_updated_on>2026-08-06 20:43:53</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>

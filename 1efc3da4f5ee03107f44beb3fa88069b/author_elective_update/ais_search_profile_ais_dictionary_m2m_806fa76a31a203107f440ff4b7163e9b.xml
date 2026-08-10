@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_dictionary_m2m">
+    <ais_search_profile_ais_dictionary_m2m action="DELETE">
+        <dictionary display_value="x_snc_sentinel_ai_sentinel_assistant_primary_default_spell_check_dictionary">886fa76a31a203107f440ff4b7163e98</dictionary>
+        <dictionary_reference_qualifier/>
+        <marked_for_deletion>true</marked_for_deletion>
+        <profile display_value="">4c6fa76a31a203107f440ff4b7163e6e</profile>
+        <sys_class_name>ais_search_profile_ais_dictionary_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 07:39:55</sys_created_on>
+        <sys_id>806fa76a31a203107f440ff4b7163e9b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>x_snc_sentinel_ai_sentinel_assistant_primary_default_spell_check_dictionary.</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>ais_search_profile_ais_dictionary_m2m_806fa76a31a203107f440ff4b7163e9b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 11:40:36</sys_updated_on>
+    </ais_search_profile_ais_dictionary_m2m>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>ais_search_profile_ais_dictionary_m2m_806fa76a31a203107f440ff4b7163e9b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_dictionary_m2m"><ais_search_profile_ais_dictionary_m2m action="INSERT_OR_UPDATE"><dictionary display_value="x_snc_sentinel_ai_sentinel_assistant_primary_default_spell_check_dictionary">886fa76a31a203107f440ff4b7163e98</dictionary><dictionary_reference_qualifier/><marked_for_deletion>true</marked_for_deletion><profile display_value="">4c6fa76a31a203107f440ff4b7163e6e</profile><sys_class_name>ais_search_profile_ais_dictionary_m2m</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-10 07:39:55</sys_created_on><sys_id>806fa76a31a203107f440ff4b7163e9b</sys_id><sys_mod_count>1</sys_mod_count><sys_name>x_snc_sentinel_ai_sentinel_assistant_primary_default_spell_check_dictionary.</sys_name><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>ais_search_profile_ais_dictionary_m2m_806fa76a31a203107f440ff4b7163e9b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-10 11:40:36</sys_updated_on></ais_search_profile_ais_dictionary_m2m></record_update>]]></payload>
+        <payload_hash>1650327466</payload_hash>
+        <record_name>x_snc_sentinel_ai_sentinel_assistant_primary_default_spell_check_dictionary.</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 11:40:37</sys_created_on>
+        <sys_id>f576ec3e31aa03107f440ff4b7163eb1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19feb79830f0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 11:40:37</sys_updated_on>
+        <type>AI Search Search Profile Dictionary Mapp</type>
+        <update_guid>f976ec3eccaa031051199b362e7b06b0</update_guid>
+        <update_guid_history>f976ec3eccaa031051199b362e7b06b0:1650327466,486fa76a68a2031015740cabb21d489c:-1781991485</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_snc_sentinel_ai_sentinel_assistant_primary_default_spell_check_dictionary.">4e76ec3e31aa03107f440ff4b7163ecf</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 11:40:37</sys_created_on>
+        <sys_db_object display_value="" name="ais_search_profile_ais_dictionary_m2m">ais_search_profile_ais_dictionary_m2m</sys_db_object>
+        <sys_id>1b3382b9b81042589a0df418b8848840</sys_id>
+        <sys_metadata>806fa76a31a203107f440ff4b7163e9b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_sentinel_ai_sentinel_assistant_primary_default_spell_check_dictionary.</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>ais_search_profile_ais_dictionary_m2m_806fa76a31a203107f440ff4b7163e9b</sys_update_name>
+        <sys_update_version display_value="ais_search_profile_ais_dictionary_m2m_806fa76a31a203107f440ff4b7163e9b">f576ec3e31aa03107f440ff4b7163eb1</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 11:40:37</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

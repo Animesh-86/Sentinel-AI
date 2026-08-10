@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>false</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>sc_req_item</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition table="sc_req_item">cat_item=32021e3a316a43107f440ff4b7163e0d^EQ<item display_table="sc_cat_item" display_value="Upload Immigration Document" endquery="false" field="cat_item" goto="false" newquery="false" operator="=" or="false" value="32021e3a316a43107f440ff4b7163e0d"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Process Uploaded Document from Catalog</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+    try {
+        var reqForUser = current.request.requested_for || gs.getUserID();
+        
+        var grStudent = new GlideRecord('x_snc_sentinel_ai_international_student');
+        grStudent.addQuery('user', reqForUser);
+        grStudent.query();
+        
+        if (grStudent.next()) {
+            var studentSysId = grStudent.getUniqueValue();
+            var docTypeRaw = current.variables.document_type ? current.variables.document_type.toString() : 'Passport';
+            var docTypeLower = docTypeRaw.toLowerCase();
+            
+            // 1. Create uploaded document record
+            var grDoc = new GlideRecord('x_snc_sentinel_ai_uploaded_documents');
+            grDoc.initialize();
+            grDoc.student = studentSysId;
+            grDoc.document_type = docTypeRaw;
+            grDoc.validation_status = 'Pending'; 
+            var docSysId = grDoc.insert();
+            
+            // 2. Copy the attached file
+            if (docSysId) {
+                var sa = new GlideSysAttachment();
+                sa.copy('sc_req_item', current.getUniqueValue(), 'x_snc_sentinel_ai_uploaded_documents', docSysId);
+            }
+            
+            // 3. Create Valid Passport Record (Case-Insensitive Match)
+            if (docTypeLower.indexOf('passport') !== -1) {
+                var grPass = new GlideRecord('x_snc_sentinel_ai_passport_with_mrz');
+                grPass.initialize();
+                grPass.student = studentSysId;
+                grPass.status = 'Valid';
+                var expDate = new GlideDateTime();
+                expDate.addYearsLocalTime(5); // Valid for 5 years in future
+                grPass.expiry_date = expDate.getDate();
+                grPass.insert();
+            }
+
+            // 4. Create Active Visa Record (Case-Insensitive Match)
+            if (docTypeLower.indexOf('visa') !== -1) {
+                var grVisa = new GlideRecord('x_snc_sentinel_ai_visa_record');
+                grVisa.initialize();
+                grVisa.student = studentSysId;
+                grVisa.visa_type = 'F-1';
+                grVisa.status = 'Active';
+                var expVisa = new GlideDateTime();
+                expVisa.addYearsLocalTime(4); // Valid for 4 years in future
+                grVisa.expiry_date = expVisa.getDate();
+                grVisa.insert();
+            }
+            
+            // 5. Recalculate Real Risk Score!
+            var riskEngine = new SentinelRiskEngine();
+            riskEngine.calculateScore(studentSysId);
+        }
+    } catch (e) {
+        gs.error("Document Upload Catalog Error: " + e.message);
+    }
+})(current, previous);
+]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 19:37:35</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b753deba316a43107f440ff4b7163e8b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Process Uploaded Document from Catalog</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_script_b753deba316a43107f440ff4b7163e8b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 20:08:03</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=b753deba316a43107f440ff4b7163e8b"/>
+</record_update>

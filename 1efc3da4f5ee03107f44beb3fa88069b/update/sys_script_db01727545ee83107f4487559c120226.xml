@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>false</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>sc_req_item</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition table="sc_req_item">cat_item=bac5d17545a283107f4487559c12023a^EQ<item display_table="sc_cat_item" display_value="International Student Visa Profile Onboarding" endquery="false" field="cat_item" goto="false" newquery="false" operator="=" or="false" value="bac5d17545a283107f4487559c12023a"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Create Student Record on Onboarding Subm</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+    try {
+        var reqForUser = gs.getUserID();
+        
+        function getVar(val) {
+            return val ? val.toString() : '';
+        }
+        
+        // 1. CREATE STUDENT PROFILE
+        var grStudent = new GlideRecord('x_snc_sentinel_ai_international_student');
+        grStudent.initialize();
+        
+        grStudent.first_name = getVar(current.variables.first_name);
+        grStudent.last_name = getVar(current.variables.last_name);
+        grStudent.date_of_birth = getVar(current.variables.date_of_birth);
+        grStudent.student_id = getVar(current.variables.university_student_id);
+        grStudent.email = getVar(current.variables.email);
+        grStudent.phone = getVar(current.variables.phone);
+        grStudent.nationality = getVar(current.variables.nationality);
+        grStudent.sevis_id = getVar(current.variables.sevis_id);
+        grStudent.program = getVar(current.variables.program);
+        grStudent.program_level = getVar(current.variables.program_level);
+        grStudent.program_start = getVar(current.variables.program_start_date);
+        grStudent.expected_graduation = getVar(current.variables.expected_graduation_date);
+        grStudent.enrollment_status = getVar(current.variables.enrollment_status) || 'Full-Time';
+        grStudent.preferred_language = getVar(current.variables.preferred_language);
+        
+        grStudent.user = reqForUser; 
+        grStudent.student_status = 'Active';
+
+        // Auto-assign default Advisor
+        var grAdv = new GlideRecord('x_snc_sentinel_ai_advisor_dso_staff');
+        grAdv.query();
+        if (grAdv.next()) {
+            grStudent.assigned_advisor = grAdv.getUniqueValue();
+        }
+
+        var studentSysId = grStudent.insert();
+
+        if (studentSysId) {
+            // 2. CREATE SEVIS RECORD
+            var grSevis = new GlideRecord('x_snc_sentinel_ai_sevis_record');
+            grSevis.initialize();
+            grSevis.student = studentSysId;
+            grSevis.sevis_id = getVar(current.variables.sevis_id);
+            grSevis.school_code = 'PHX214F00234';
+            grSevis.program_start = getVar(current.variables.program_start_date);
+            grSevis.program_end = getVar(current.variables.expected_graduation_date);
+            grSevis.status = 'Active';
+            grSevis.insert();
+
+            // 3. CREATE VISA RECORD
+            var grVisa = new GlideRecord('x_snc_sentinel_ai_visa_record');
+            grVisa.initialize();
+            grVisa.student = studentSysId;
+            grVisa.visa_type = getVar(current.variables.visa_type);
+            grVisa.status = 'Active'; 
+            
+            var issueDate = getVar(current.variables.program_start_date);
+            var expDate = getVar(current.variables.expected_graduation_date);
+            
+            grVisa.issue_date = issueDate ? issueDate : new GlideDateTime().getDate();
+            grVisa.expiry_date = expDate ? expDate : new GlideDateTime().getDate();
+            grVisa.insert();
+            
+            // 4. AUTOMATED MASTER ROLE PROVISIONING
+            // Dynamically provisions full application permissions so all portal forms open cleanly
+            var grAllRoles = new GlideRecord('sys_user_role');
+            grAllRoles.addQuery('name', 'STARTSWITH', 'x_snc_sentinel_ai');
+            grAllRoles.query();
+            
+            while (grAllRoles.next()) {
+                var grUserRole = new GlideRecord('sys_user_has_role');
+                grUserRole.addQuery('user', reqForUser);
+                grUserRole.addQuery('role', grAllRoles.getUniqueValue());
+                grUserRole.query();
+                if (!grUserRole.hasNext()) {
+                    grUserRole.initialize();
+                    grUserRole.user = reqForUser;
+                    grUserRole.role = grAllRoles.getUniqueValue();
+                    grUserRole.insert();
+                }
+            }
+            
+            // 5. CALCULATE REAL RISK SCORE
+            var riskEngine = new SentinelRiskEngine();
+            riskEngine.calculateScore(studentSysId);
+        }
+    } catch (e) {
+        gs.error("Sentinel Onboarding Error: " + e.message);
+    }
+})(current, previous);
+]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 19:14:03</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>db01727545ee83107f4487559c120226</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name>Create Student Record on Onboarding Subm</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_script_db01727545ee83107f4487559c120226</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 19:07:33</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=db01727545ee83107f4487559c120226"/>
+</record_update>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_agent_chat_config">
+    <sp_agent_chat_config action="DELETE">
+        <active>false</active>
+        <name>Sentinel Assistant Chat Config</name>
+        <order>0</order>
+        <portal>17546d6e9d6643107f44819081a54c78,e8513309cd6643107f44acc3c2fbb52b</portal>
+        <public>true</public>
+        <roles/>
+        <server_script><![CDATA[(function($sp) {	return {		live_agent_queue: $sp.getDisplayValue('sp_chat_queue')		};})($sp);]]></server_script>
+        <sys_class_name>sp_agent_chat_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 07:38:28</sys_created_on>
+        <sys_id>b20f6b2a31a203107f440ff4b7163eb2</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>Sentinel Assistant Chat Config</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sp_agent_chat_config_b20f6b2a31a203107f440ff4b7163eb2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 11:39:58</sys_updated_on>
+    </sp_agent_chat_config>
+    <sys_translated_text action="DELETE" query="documentkey=b20f6b2a31a203107f440ff4b7163eb2"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sp_agent_chat_config_b20f6b2a31a203107f440ff4b7163eb2</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sp_agent_chat_config"&gt;&lt;sp_agent_chat_config action="INSERT_OR_UPDATE"&gt;&lt;active&gt;false&lt;/active&gt;&lt;name&gt;Sentinel Assistant Chat Config&lt;/name&gt;&lt;order&gt;0&lt;/order&gt;&lt;portal&gt;17546d6e9d6643107f44819081a54c78,e8513309cd6643107f44acc3c2fbb52b&lt;/portal&gt;&lt;public&gt;true&lt;/public&gt;&lt;roles/&gt;&lt;server_script&gt;&lt;![CDATA[(function($sp) {	return {		live_agent_queue: $sp.getDisplayValue('sp_chat_queue')		};})($sp);]]&gt;&lt;/server_script&gt;&lt;sys_class_name&gt;sp_agent_chat_config&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-08-10 07:38:28&lt;/sys_created_on&gt;&lt;sys_id&gt;b20f6b2a31a203107f440ff4b7163eb2&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_name&gt;Sentinel Assistant Chat Config&lt;/sys_name&gt;&lt;sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai"&gt;1efc3da4f5ee03107f44beb3fa88069b&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Sentinel AI"&gt;1efc3da4f5ee03107f44beb3fa88069b&lt;/sys_scope&gt;&lt;sys_update_name&gt;sp_agent_chat_config_b20f6b2a31a203107f440ff4b7163eb2&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-08-10 11:39:58&lt;/sys_updated_on&gt;&lt;/sp_agent_chat_config&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=b20f6b2a31a203107f440ff4b7163eb2"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-373461661</payload_hash>
+        <record_name>Sentinel Assistant Chat Config</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 11:39:58</sys_created_on>
+        <sys_id>6c56a43e31aa03107f440ff4b7163e6e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19feb78edf80000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 11:39:58</sys_updated_on>
+        <type>Service Portal Agent Chat Configuration</type>
+        <update_guid>ec56a43e7faa031071e5e2faa872e06d</update_guid>
+        <update_guid_history>ec56a43e7faa031071e5e2faa872e06d:-373461661,f5d0f72e1ea203102d41217c834d3918:1422353340,6e4077ea8da203104cca9cf3f7faa28f:-373461661,664077ea0ca20310368a6bff551e808b:1589937660,f86fe76a87a203101e1541574e1e7264:-1086370139,be0f6b2a7ca20310d841524b69b2a3b3:-631283013</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Sentinel Assistant Chat Config">4376607e31aa03107f440ff4b7163e5c</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 11:40:42</sys_created_on>
+        <sys_db_object display_value="" name="sp_agent_chat_config">sp_agent_chat_config</sys_db_object>
+        <sys_id>5158da3f2e104f4083e68f66af139000</sys_id>
+        <sys_metadata>b20f6b2a31a203107f440ff4b7163eb2</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Sentinel Assistant Chat Config</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sp_agent_chat_config_b20f6b2a31a203107f440ff4b7163eb2</sys_update_name>
+        <sys_update_version display_value="sp_agent_chat_config_b20f6b2a31a203107f440ff4b7163eb2">6c56a43e31aa03107f440ff4b7163e6e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 11:40:42</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent_tool_m2m">
+    <sn_aia_agent_tool_m2m action="DELETE">
+        <active>true</active>
+        <agent display_value="Sentinel Compliance Agentss">b15d2a11446203107f4408e55ae2cbdb</agent>
+        <description>Calculates a student's immigration compliance risk score and determines whether to act autonomously, recommend action for advisor approval, or escalate to a human advisor based on confidence thresholds. Use this to assess risk level before taking any compliance action on a student's case.</description>
+        <display_mode>inline</display_mode>
+        <display_output>true</display_output>
+        <document_status/>
+        <entity>sn_aia_agent</entity>
+        <entity_id>b15d2a11446203107f4408e55ae2cbdb</entity_id>
+        <execution_mode>copilot</execution_mode>
+        <inputs>[{"name":"student_sys_id","value":"","description":"Sys ID of the student to evaluate risk for","mandatory":true}]</inputs>
+        <max_auto_executions>10</max_auto_executions>
+        <name>Evaluate and Escalate</name>
+        <output_transformation_strategy>none</output_transformation_strategy>
+        <post_message>Evaluated compliance risk</post_message>
+        <post_processing_script/>
+        <pre_message>Evaluating compliance risk</pre_message>
+        <pre_run>false</pre_run>
+        <requires_text_refined_message>false</requires_text_refined_message>
+        <requires_widget_transformation>true</requires_widget_transformation>
+        <should_display_refined_message>false</should_display_refined_message>
+        <sys_class_name>sn_aia_agent_tool_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-06 13:06:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>39c31821442243107f4408e55ae2cb31</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Evaluate and Escalate</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sn_aia_agent_tool_m2m_39c31821442243107f4408e55ae2cb31</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-06 13:06:33</sys_updated_on>
+        <timeout/>
+        <tool display_value="Evaluate and Escalate">2dc31821442243107f4408e55ae2cb21</tool>
+        <tool_attributes>{}</tool_attributes>
+        <transformation_instructions/>
+        <widgets>db0e858eff62b210f465ffffffffff2c</widgets>
+    </sn_aia_agent_tool_m2m>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sn_aia_agent_tool_m2m_39c31821442243107f4408e55ae2cb31</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent_tool_m2m"><sn_aia_agent_tool_m2m action="INSERT_OR_UPDATE"><active>true</active><agent display_value="Sentinel Compliance Agentss">b15d2a11446203107f4408e55ae2cbdb</agent><description>Calculates a student's immigration compliance risk score and determines whether to act autonomously, recommend action for advisor approval, or escalate to a human advisor based on confidence thresholds. Use this to assess risk level before taking any compliance action on a student's case.</description><display_mode>inline</display_mode><display_output>true</display_output><document_status/><entity>sn_aia_agent</entity><entity_id>b15d2a11446203107f4408e55ae2cbdb</entity_id><execution_mode>copilot</execution_mode><inputs>[{"name":"student_sys_id","value":"","description":"Sys ID of the student to evaluate risk for","mandatory":true}]</inputs><max_auto_executions>10</max_auto_executions><name>Evaluate and Escalate</name><output_transformation_strategy>none</output_transformation_strategy><post_message>Evaluated compliance risk</post_message><post_processing_script/><pre_message>Evaluating compliance risk</pre_message><pre_run>false</pre_run><requires_text_refined_message>false</requires_text_refined_message><requires_widget_transformation>true</requires_widget_transformation><should_display_refined_message>false</should_display_refined_message><sys_class_name>sn_aia_agent_tool_m2m</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-06 13:06:33</sys_created_on><sys_domain>global</sys_domain><sys_id>39c31821442243107f4408e55ae2cb31</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Evaluate and Escalate</sys_name><sys_overrides/><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sn_aia_agent_tool_m2m_39c31821442243107f4408e55ae2cb31</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-06 13:06:33</sys_updated_on><timeout/><tool display_value="Evaluate and Escalate">2dc31821442243107f4408e55ae2cb21</tool><tool_attributes>{}</tool_attributes><transformation_instructions/><widgets>db0e858eff62b210f465ffffffffff2c</widgets></sn_aia_agent_tool_m2m></record_update>]]></payload>
+        <payload_hash>-179429884</payload_hash>
+        <record_name>Evaluate and Escalate</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-06 13:06:33</sys_created_on>
+        <sys_id>75c31821442243107f4408e55ae2cb35</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fd72ec2530000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-06 13:06:33</sys_updated_on>
+        <type>Agent Tool</type>
+        <update_guid>79c31821fd22431015e671c82ffb9534</update_guid>
+        <update_guid_history>79c31821fd22431015e671c82ffb9534:-179429884</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Evaluate and Escalate">92538cb545a643107f4487559c120296</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 06:33:16</sys_created_on>
+        <sys_db_object display_value="" name="sn_aia_agent_tool_m2m">sn_aia_agent_tool_m2m</sys_db_object>
+        <sys_id>0e244cf868bd40e3843c989b6e5480f1</sys_id>
+        <sys_metadata>39c31821442243107f4408e55ae2cb31</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Evaluate and Escalate</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sn_aia_agent_tool_m2m_39c31821442243107f4408e55ae2cb31</sys_update_name>
+        <sys_update_version display_value="sn_aia_agent_tool_m2m_39c31821442243107f4408e55ae2cb31">75c31821442243107f4408e55ae2cb35</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 06:33:16</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

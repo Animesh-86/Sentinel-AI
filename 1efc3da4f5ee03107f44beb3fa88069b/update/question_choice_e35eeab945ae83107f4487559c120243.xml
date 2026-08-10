@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>100</order>
+        <published_ref/>
+        <question display_value="Preferred Portal Language">6f1deeb545ae83107f4487559c12023d</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 19:00:42</sys_created_on>
+        <sys_id>e35eeab945ae83107f4487559c120243</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Hindi</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>question_choice_e35eeab945ae83107f4487559c120243</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 19:01:10</sys_updated_on>
+        <text>Hindi</text>
+        <value>Hindi</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=e35eeab945ae83107f4487559c120243"/>
+</record_update>

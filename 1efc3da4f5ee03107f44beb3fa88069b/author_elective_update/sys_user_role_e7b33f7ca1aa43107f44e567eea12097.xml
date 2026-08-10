@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="DELETE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description/>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id/>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_snc_sentinel_ai.advisor</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>advisor</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 21:29:48</sys_created_on>
+        <sys_id>e7b33f7ca1aa43107f44e567eea12097</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_sentinel_ai.advisor</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_user_role_e7b33f7ca1aa43107f44e567eea12097</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 21:29:48</sys_updated_on>
+    </sys_user_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sys_user_role_e7b33f7ca1aa43107f44e567eea12097</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role"><sys_user_role action="INSERT_OR_UPDATE"><assignable_by/><can_delegate>true</can_delegate><description/><elevated_privilege>false</elevated_privilege><federated_id/><grantable>true</grantable><includes_roles/><name>x_snc_sentinel_ai.advisor</name><scoped_admin>false</scoped_admin><suffix>advisor</suffix><sys_class_name>sys_user_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-04 21:29:48</sys_created_on><sys_id>e7b33f7ca1aa43107f44e567eea12097</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_snc_sentinel_ai.advisor</sys_name><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sys_user_role_e7b33f7ca1aa43107f44e567eea12097</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-04 21:29:48</sys_updated_on></sys_user_role></record_update>]]></payload>
+        <payload_hash>1081243884</payload_hash>
+        <record_name>x_snc_sentinel_ai.advisor</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 21:29:48</sys_created_on>
+        <sys_id>82c37f7ca1aa43107f44e567eea120ea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fceaec7e10000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 21:29:48</sys_updated_on>
+        <type>Role</type>
+        <update_guid>82c37f7c95aa4310b06bb06de2664fe9</update_guid>
+        <update_guid_history>82c37f7c95aa4310b06bb06de2664fe9:1081243884</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_snc_sentinel_ai.advisor">3e14bce29dee03107f44819081a54c24</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-09 18:01:45</sys_created_on>
+        <sys_db_object display_value="" name="sys_user_role">sys_user_role</sys_db_object>
+        <sys_id>acad959654f2459fa8485a4154514731</sys_id>
+        <sys_metadata>e7b33f7ca1aa43107f44e567eea12097</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_sentinel_ai.advisor</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sys_user_role_e7b33f7ca1aa43107f44e567eea12097</sys_update_name>
+        <sys_update_version display_value="sys_user_role_e7b33f7ca1aa43107f44e567eea12097">82c37f7ca1aa43107f44e567eea120ea</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-09 18:01:45</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function() {  /* widget controller */  var c = this;};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.compliance-dashboard-container {
+  width: 100%;
+  margin-bottom: 28px;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 992px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Left Panel */
+.left-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.score-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+}
+
+.score-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #64748B;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.score-display {
+  margin: 10px 0 6px 0;
+}
+
+.score-number {
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.score-max {
+  font-size: 16px;
+  color: #94A3B8;
+  font-weight: 600;
+}
+
+.progress-bar-bg {
+  height: 8px;
+  background: #F1F5F9;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 10px auto 14px auto;
+  width: 85%;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+.risk-badge {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+/* AI Copilot Card */
+.ai-insight-card {
+  background: linear-gradient(135deg, #F0F7FF 0%, #E0F2FE 100%);
+  border: 1px solid #BAE6FD;
+  border-left: 5px solid #0284C7;
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.ai-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.ai-bot-icon { font-size: 20px; }
+.ai-title { font-size: 13px; font-weight: 800; color: #0369A1; }
+.ai-message { font-size: 13px; color: #334155; line-height: 1.5; margin: 0 0 8px 0; }
+.ai-action-text { font-size: 13px; font-weight: 700; color: #0284C7; }
+
+/* Right Panel */
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.checklist-card, .documents-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+}
+
+.card-title-row h3 {
+  font-size: 15px;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0 0 14px 0;
+}
+
+.checklist-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.checklist-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #F8FAFC;
+  border: 1px solid #F1F5F9;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.item-icon { font-size: 20px; }
+
+.item-details {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.item-label { font-size: 11px; color: #64748B; font-weight: 600; text-transform: uppercase; }
+.item-status { font-size: 13px; font-weight: 700; }
+.item-status.success { color: #16A34A; }
+.item-status.warning { color: #D97706; }
+.item-status.info { color: #2563EB; }
+
+.check-mark { color: #16A34A; font-weight: 900; }
+
+/* Documents List */
+.empty-docs { color: #94A3B8; font-size: 13px; font-style: italic; }
+
+.docs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.doc-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #F8FAFC;
+  border: 1px solid #F1F5F9;
+  padding: 10px 14px;
+  border-radius: 10px;
+}
+
+.doc-info { display: flex; align-items: center; gap: 10px; }
+.doc-type-icon { font-size: 16px; }
+.doc-type-name { font-size: 13px; font-weight: 700; color: #1E293B; }
+.doc-date { font-size: 11px; color: #64748B; }
+
+.doc-status-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.doc-status-badge.valid { background: #DCFCE7; color: #15803D; }
+.doc-status-badge.pending { background: #FEF9C3; color: #854D0E; }
+</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>sentinel_health_gauge</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {  }]]></link>
+        <name>Sentinel Health Gauge</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+  var userID = gs.getUserID();
+  
+  // 1. DYNAMIC ONBOARDING CHECK: Does this user have a student profile?
+  var grStudent = new GlideRecord('x_snc_sentinel_ai_international_student');
+  grStudent.addQuery('user', userID);
+  grStudent.query();
+  
+  if (!grStudent.next()) {
+    // Stop right here if they are a new student!
+    data.hasProfile = false;
+    return; 
+  }
+  
+  // If they DO have a profile, proceed with loading the data:
+  data.hasProfile = true;
+  var studentSysId = grStudent.getUniqueValue();
+  
+  // Load basic info
+  var dbScore = grStudent.getValue('immigration_health_score') || grStudent.getValue('health_score') || grStudent.getValue('score');
+  data.healthScore = parseInt(dbScore || 55, 10);
+  data.riskLevel = grStudent.getDisplayValue('risk_level') || "Low";
+  data.advisorName = grStudent.getDisplayValue('assigned_advisor') || "Abel Tuter";
+  
+  // Defaults for documents
+  data.passportStatus = "Valid";
+  data.passportValid = true;
+  data.i20Status = "Active & Endorsed";
+  data.nextDeadline = "No Upcoming Deadlines";
+
+  // 2. DYNAMIC PASSPORT CHECK: Query Uploaded Documents for Invalid Passports
+  var grDoc = new GlideRecord('x_snc_sentinel_ai_uploaded_documents');
+  grDoc.addQuery('student', studentSysId);
+  grDoc.addQuery('document_type', 'Passport');
+  grDoc.query();
+  while (grDoc.next()) {
+    var valStatus = grDoc.getValue('validation_status');
+    if (valStatus == 'Invalid' || valStatus == 'Flagged') {
+      data.passportStatus = "❌ Invalid / Flagged for Review";
+      data.passportValid = false;
+      break;
+    }
+  }
+
+	  // FETCH ALL UPLOADED DOCUMENTS FOR THIS LOGGED-IN STUDENT
+  data.myDocuments = [];
+  if (studentSysId) {
+    var grMyDocs = new GlideRecord('x_snc_sentinel_ai_uploaded_documents');
+    grMyDocs.addQuery('student', studentSysId);
+    grMyDocs.orderByDesc('sys_created_on');
+    grMyDocs.query();
+    while (grMyDocs.next()) {
+      data.myDocuments.push({
+        type: grMyDocs.getDisplayValue('document_type') || 'Document',
+        status: grMyDocs.getDisplayValue('validation_status') || 'Valid',
+        date: grMyDocs.getDisplayValue('sys_created_on') || ''
+      });
+    }
+  }
+
+  // 3. DYNAMIC DEADLINE CHECK: Query Deadline Tracking
+  var grDl = new GlideRecord('x_snc_sentinel_ai_deadline_tracking');
+  grDl.addQuery('student', studentSysId);
+  grDl.addQuery('status', 'CONTAINS', 'Upcoming').addOrCondition('status', 'CONTAINS', 'Urgent');
+  grDl.query();
+  if (grDl.next()) {
+    data.nextDeadline = grDl.getDisplayValue('deadline_type') + " (Due " + grDl.getDisplayValue('due_date') + ")";
+  }
+
+  // Set colors based on score
+  if (data.healthScore >= 80) {
+    data.scoreColor = "#10B981"; // Green
+    data.badgeBg = "#DCFCE7";
+    data.badgeText = "#15803D";
+  } else if (data.healthScore >= 60) {
+    data.scoreColor = "#F59E0B"; // Yellow
+    data.badgeBg = "#FEF9C3";
+    data.badgeText = "#A16207";
+  } else {
+    data.scoreColor = "#EF4444"; // Red for High Risk!
+    data.badgeBg = "#FEE2E2";
+    data.badgeText = "#B91C1C";
+  }
+	  // DYNAMIC AI COPILOT INSIGHTS
+  if (data.healthScore == 100) {
+    data.aiInsight = "Your profile is fully compliant. No immediate action is required.";
+    data.aiAction = "";
+  } else if (!data.passportValid) {
+    data.aiInsight = "I detected that we do not have a verified Passport on file for you, which dropped your Health Score to " + data.healthScore + ". Passports are required by DHS to maintain F-1 status.";
+    data.aiAction = "Please click 'Upload Document' below to submit your passport for AI verification.";
+  } else {
+    data.aiInsight = "You have missing compliance requirements.";
+    data.aiAction = "Please review your checklist.";
+  }
+})();
+]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-05 16:42:16</sys_created_on>
+        <sys_id>bf8bf3c9cda643107f44acc3c2fbb597</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_name>Sentinel Health Gauge</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sp_widget_bf8bf3c9cda643107f44acc3c2fbb597</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 20:11:37</sys_updated_on>
+        <template><![CDATA[<div ng-if="data.hasProfile" class="compliance-dashboard-container">
+  
+  <div class="dashboard-grid">
+    
+    <!-- LEFT PANEL: HEALTH SCORE & AI COPILOT -->
+    <div class="left-panel">
+      
+      <!-- HEALTH SCORE CARD -->
+      <div class="score-card">
+        <span class="score-label">Immigration Health Score</span>
+        
+        <div class="score-display">
+          <span class="score-number" style="color: {{data.scoreColor}};">{{data.healthScore}}</span>
+          <span class="score-max">/ 100</span>
+        </div>
+        
+        <div class="progress-bar-bg">
+          <div class="progress-bar-fill" style="width: {{data.healthScore}}%; background-color: {{data.scoreColor}};"></div>
+        </div>
+        
+        <div class="risk-badge" style="background-color: {{data.badgeBg}}; color: {{data.badgeText}};">
+          ]]>🛡<![CDATA[️ RISK LEVEL: {{data.riskLevel}}
+        </div>
+      </div>
+
+      <!-- AI COPILOT INSIGHT CARD -->
+      <div class="ai-insight-card">
+        <div class="ai-header">
+          <span class="ai-bot-icon">]]>🤖<![CDATA[</span>
+          <span class="ai-title">Sentinel AI Copilot Insight</span>
+        </div>
+        <p class="ai-message">{{data.aiInsight}}</p>
+        <div class="ai-action" ng-if="data.aiAction">
+          <span class="ai-action-text">➔ {{data.aiAction}}</span>
+        </div>
+      </div>
+      
+    </div>
+
+    <!-- RIGHT PANEL: CHECKLIST & VERIFIED DOCUMENTS -->
+    <div class="right-panel">
+      
+      <!-- LIVE COMPLIANCE CHECKLIST -->
+      <div class="checklist-card">
+        <div class="card-title-row">
+          <h3>]]>📋<![CDATA[ Live Compliance Checklist</h3>
+        </div>
+        
+        <div class="checklist-grid">
+          <div class="checklist-item">
+            <div class="item-icon">]]>📘<![CDATA[</div>
+            <div class="item-details">
+              <span class="item-label">Passport Status</span>
+              <span class="item-status success">{{data.passportStatus}}</span>
+            </div>
+            <span class="check-mark">✓</span>
+          </div>
+
+          <div class="checklist-item">
+            <div class="item-icon">]]>📄<![CDATA[</div>
+            <div class="item-details">
+              <span class="item-label">Form I-20 Status</span>
+              <span class="item-status success">{{data.i20Status}}</span>
+            </div>
+            <span class="check-mark">✓</span>
+          </div>
+
+          <div class="checklist-item">
+            <div class="item-icon">⏰</div>
+            <div class="item-details">
+              <span class="item-label">Next Deadline</span>
+              <span class="item-status warning">{{data.nextDeadline}}</span>
+            </div>
+            <span class="warn-mark">⚠️</span>
+          </div>
+
+          <div class="checklist-item">
+            <div class="item-icon">]]>👨<![CDATA[</div>
+            <div class="item-details">
+              <span class="item-label">Assigned Advisor</span>
+              <span class="item-status info">{{data.advisorName}}</span>
+            </div>
+            <span class="info-mark">ℹ️</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- VERIFIED DOCUMENTS CARD -->
+      <div class="documents-card">
+        <div class="card-title-row">
+          <h3>]]>📂<![CDATA[ My Verified Documents</h3>
+        </div>
+        
+        <div ng-if="data.myDocuments.length == 0" class="empty-docs">
+          No uploaded documents on file yet.
+        </div>
+
+        <div class="docs-list">
+          <div class="doc-row" ng-repeat="doc in data.myDocuments">
+            <div class="doc-info">
+              <span class="doc-type-icon">]]>📁<![CDATA[</span>
+              <span class="doc-type-name">{{doc.type}}</span>
+              <span class="doc-date">Uploaded {{doc.date}}</span>
+            </div>
+            <span class="doc-status-badge" ng-class="{'valid': doc.status=='Valid', 'pending': doc.status=='Pending'}">
+              {{doc.status}}
+            </span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+]]></template>
+    </sp_widget>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>bf8bf3c9cda643107f44acc3c2fbb597</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-05 16:42:16</sys_created_on>
+        <sys_id>3b8bf3c9cda643107f44acc3c2fbb59b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-05 16:42:16</sys_updated_on>
+        <table>sp_widget</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>

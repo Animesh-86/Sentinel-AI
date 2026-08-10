@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=276747000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>automated_daily_deadline_reminder_flow</internal_name>
+        <label_cache>[{"name":"54ce40ab-8bad-4d3c-a29b-4446b5c845be.item","label":"2 - For Each➛Deadline Tracking Record","reference":"x_snc_sentinel_ai_deadline_tracking","reference_display":"Deadline Tracking","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"54ce40ab-8bad-4d3c-a29b-4446b5c845be.item.due_date","label":"2 - For Each➛Deadline Tracking Record➛Due Date","reference":"","reference_display":"Due Date","type":"glide_date","base_type":"glide_date","parent_table_name":"x_snc_sentinel_ai_deadline_tracking","column_name":"due_date","choices":[{"order":0.0}],"usedInstances":{}},{"name":"2f023601-d6f8-44a0-a1c8-404372003b89.Records","label":"1 - Look Up Records➛Deadline Tracking Records","reference":"x_snc_sentinel_ai_deadline_tracking","reference_display":"Deadline Tracking","type":"records","base_type":"records","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>1b02b27231ae43107f440ff4b7163e3d</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Automated Daily Deadline Reminder Flow</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>a702b27231ae43107f440ff4b7163e71</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 16:58:00</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>f552de3545aa83107f4487559c1202d5</sys_id>
+        <sys_mod_count>22</sys_mod_count>
+        <sys_name>Automated Daily Deadline Reminder Flow</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_hub_flow_f552de3545aa83107f4487559c1202d5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:50:29</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>7b02b27231ae43107f440ff4b7163ed0</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=f552de3545aa83107f4487559c1202d5"/>
+    <sys_variable_value action="delete_multiple" query="document_key=f552de3545aa83107f4487559c1202d5"/>
+    <sys_flow_timer_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <day_of_month>1</day_of_month>
+        <day_of_week/>
+        <name/>
+        <published_version/>
+        <run_period/>
+        <run_start>2026-08-10 21:50:29</run_start>
+        <sys_class_name>sys_flow_timer_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 21:50:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a702b27231ae43107f440ff4b7163e71</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:50:29</sys_updated_on>
+        <time>1970-01-01 08:00:00</time>
+        <timer_type>11</timer_type>
+        <trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition>
+    </sys_flow_timer_trigger>
+    <sys_flow_trigger_auto_script action="delete_multiple" query="name=Trigger:a702b27231ae43107f440ff4b7163e71^sys_idNOT INaf02b27231ae43107f440ff4b7163e71"/>
+    <sys_flow_trigger_auto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time/>
+        <max_drift/>
+        <name>Trigger:a702b27231ae43107f440ff4b7163e71</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <repeat_every/>
+        <run_as display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek/>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month/>
+        <run_period/>
+        <run_start>2026-08-10 21:50:29</run_start>
+        <run_time>1970-01-01 08:00:00</run_time>
+        <run_type>daily</run_type>
+        <run_weekinmonth/>
+        <script><![CDATA[sn_flow_trigger.FlowTriggerAPI.fireTimerTrigger('a702b27231ae43107f440ff4b7163e71');]]></script>
+        <sys_class_name>sys_flow_trigger_auto_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 21:50:29</sys_created_on>
+        <sys_id>af02b27231ae43107f440ff4b7163e71</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:50:29</sys_updated_on>
+        <time_zone/>
+        <trigger display_value="">a702b27231ae43107f440ff4b7163e71</trigger>
+        <upgrade_safe>true</upgrade_safe>
+    </sys_flow_trigger_auto_script>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=f552de3545aa83107f4487559c1202d5"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=f552de3545aa83107f4487559c1202d5"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=f552de3545aa83107f4487559c1202d5^sys_idNOT IN8252de3545aa83107f4487559c1202d6"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>f552de3545aa83107f4487559c1202d5</id>
+        <name>Automated Daily Deadline Reminder Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 16:58:00</sys_created_on>
+        <sys_id>8252de3545aa83107f4487559c1202d6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 16:58:00</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=8252de3545aa83107f4487559c1202d6"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=f552de3545aa83107f4487559c1202d5"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=f552de3545aa83107f4487559c1202d5"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f552de3545aa83107f4487559c1202d5"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=f552de3545aa83107f4487559c1202d5^sys_idNOT INaf62dab545aa83107f4487559c1202ef"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Automated Daily Deadline Reminder Flow">f552de3545aa83107f4487559c1202d5</flow>
+        <generation_source/>
+        <name>Daily</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 16:58:24</sys_created_on>
+        <sys_id>af62dab545aa83107f4487559c1202ef</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:50:27</sys_updated_on>
+        <trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/21Sy27bMBD8lYJnV6DstEl1K1AY6KEJ0Bi5BIGwElc2geUjFOVEDfzvWUq0kLoVeNnX7MxoH98EQYMkKrHTBsVKaBsxWKDd6JGze9IK6zjXDFgF0YVRVDEMuBJdcGaHxhNEbu6Aek66oDCIqpRyJY5AA96P/U/FWIxgwSTUjDdVOSy/XcvPsuT3Sd5UUvLjqtI9A48PuYkz7UGTCmhF9fi0Eh4Co8W06+2iFJl8fSksUdiAukLVynaz5k/K9c1V2XzdNOVabQDxC/ddjP3NOP7HlY968TWiVagWM/6xLCCoO0vj0nFgx2d5Bl57/QczVMAOWVCbtS9hnX05W+J0i3c+amfnTISGzn45Goy9nRUkR7GDgeIHR4ee8dAnzolFptTdH9zL7/PCrbaTwFwk1wItEcQYdDNE7NNfQELDQLUB77Xd1z64o56GmYspJtuKjtwLL+313hbQJuIFWwTFlvM/pvQDBJ1U/GIYHj5N6uvnIe2ddWTG9Sz6tBzLViPlU+vboH38zguO59s8Pb0DV2wC1PACAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>daily</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=f552de3545aa83107f4487559c1202d5^sys_idNOT IN2bc2def5452a83107f4487559c1202e8,a822aa39452e83107f4487559c120215,1d3362f9452e83107f4487559c1202a6"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Automated Daily Deadline Reminder Flow">f552de3545aa83107f4487559c1202d5</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 17:00:02</sys_created_on>
+        <sys_id>2bc2def5452a83107f4487559c1202e8</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:50:27</sys_updated_on>
+        <ui_id>2f023601-d6f8-44a0-a1c8-404372003b89</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1WTU/jMBD9K1XOUeXSUtjeViAkDlAJKi4IWY7ttBauk7WdflDx33cc56O0oZRSVrvSnqqMZzxv3ryZ+nEVCBYMAhT3ECKd0/MzhLpdhPr9LiWdKOr2aYSi0x9BGCgy5eBpEm2xXaYcTDMis8pGDAUTEyaVZPlQnJCWTVovYKcTIZnmKhg8PoVBSjTcZrkOBquNI3c1liTiEsIvJomgLtO+IMvAe0DUGnmUDcDznwFkLq5PNHNYumHAF5YrxiFdTKThYTAlihGb6GVl0ZywoZK1YSKUhdsC57ww4gWu7p44v5hDWZT7s+oTFxx5s8dgoPhVhb5irYHgAip6DWv/F+dPNv0ZXw/ovAK5jMckk/bisJydz+Y8cTl9gcPUigRaHHQd/SSSBSs0kdlU3foWBRXChwZl+ZPLdwSWGSCWp655rhtFa+L7STK/K5m/EirHVRzKhBJZfRFrtYgy63hZBTHDseCSYaGkUC6T1ZmTCpd8ChnwlKSpUGOc6mQm8luhlml7LOGjHctk7rgQY9Um1FXeBhGR9hXYL3PzA9HCsXAD10Bw6BJOILTIhw3VIrV4LtiY2zp76cUSOyfyuem8UFc1Q3l5wWsuQPwrcxV7oguucN4W5+Bz/gS8M17Q4jqezx492zl7pxtz5tu6po7t1XDwUrhyfWnlkgn3BlcGD50yW9HyPbzFZvC9Vz5HqeajbYdz9LntUA3Pp2ZneyicSL4wE98o/aZZ+0iynokPdNvb+Z/R79Q6gO5gzQ0QaNZ020EIbWu3E3rzYQK+VpaP88r3hVhG3pBF667C2Ai8ELCochTq7R1Nvb0/ot6S+MatX/J/5KX/PQL/6uo93/3sQbUSaKKYcIjWFWwssZm5HY5a17dQRSpBoSykBKiREsSwJe6PAw58zK2j27eyxuCmcssn3bqtfLccUfro/+reX9l7bejdIuhFdb/9dbWyF9goig2kg38NiYkA8ITlzyerCX2GQrfVfVm4tEa1y2F6Hjk4b94he5TyJni7tELF+efG8wP988+Pv3M9AyAhodvYk26STOeszDCVmckPNFHG33XwMn/6DdoGAFpqDwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2bc2def5452a83107f4487559c1202e8"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Automated Daily Deadline Reminder Flow">f552de3545aa83107f4487559c1202d5</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>f93fbe49-4769-42a8-9779-0f0d86fe76cc</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 18:07:00</sys_created_on>
+        <sys_id>a822aa39452e83107f4487559c120215</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:50:27</sys_updated_on>
+        <ui_id>4b59f237-a292-4d1b-aed9-53966f0a16ff</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2STW/aQBCG/wryGSwbGwTcKiGkHppIaZRLGlnj3QFWXa/d3TWBIv57Z+010HwJRamqSvVtxvPxvrPP/T4QPJgFKfIonsZjlsRJMoyi4SSN83GSx0OeAGIc9AMFBVKlRlZqTvEGZO0S+/0oZZhGkA8mOfBByhM2gOE0H6RpOs5HbJKOcgyFxeJwoD4uTCVhd+fbKcPWQnKNKpjdP/SDCjRtsqiD2f7JL7urMJOQo6TGecnqApXtfZ7TjEtddN03nY2nttwOirmfngmXpF9OTxz1A9xaVBxp3RKkwX5QgOJgS70LZlbXlNAI/FrJ3bFiLZRtnRawNeInzU8jV7dEssb8FY5h5i/UHacUDK8rK0rVZizksrtcKetCXbUW3G1xCbW0Z7etDc3Dykl2IlqFy6/r8vGm27cQqnHn1cqSgTxGYK0WeW3RuOdAic1RCqgqoVZZpcuNaJpJShGuJAXhUpaPtNOIlQqBOd0hHQjCBeXnTfoOtHAmvtAYaj405rMftdvb2vCCs8ZzYzhrHopKDdOisp9o8Aa9zEPfYxwN3wQAT+/d0GvOMDYWbG2+1VGU8Fqv3LWesfpizfvovcWCJlvstbP7F+vvBiwESm5eMOQBtn5BtvELjgx/GMTxOGq+/yj/AZTz0VsosOnp5c9mnnDeZkaxzNBioVBmIMgGcElBZjWw72T5Od9zX9K7PZW8E2+nqXfVarrUz2/Nr/jr6D7PebJHHwb25C8h7RX9Y0y/RvLDLwCrYlNdCAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a822aa39452e83107f4487559c120215"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Automated Daily Deadline Reminder Flow">f552de3545aa83107f4487559c1202d5</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>54ce40ab-8bad-4d3c-a29b-4446b5c845be</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 18:11:41</sys_created_on>
+        <sys_id>1d3362f9452e83107f4487559c1202a6</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:50:27</sys_updated_on>
+        <ui_id>1fe4f938-9645-4887-b4d1-208ca9a9c562</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VT32vbMBD+V4KejbHjLrR5C5SMPayFrfSl68RZujgCWfIkOU1W+r/vZDlu9yNQRmEs+CF3On3fd3ef7h6ZkmzJFhKLi4tyIaqyquZFMT8/K+tFVZdzWQGWNcuYgRapcge6R0/x8IcS0KAJPJ5+6YuiksK2nVZgBPLh6CuIoKzh4dCNFQ5bZSQ67sUWZa9REpxUvtNwuH1bVLFVmk4MW97dZ6wDR4ABHVs+/nIUcbiGGjWR3yCRQcBZUpO9ekZHgLVCLf0fhhZpKA4jAd+NBNbJqKrMGO4DUhtEuAHtMWMtGAnBugNbBtdTwiHIa6MPU8VWmUCgLNbuvfpODOWiGH6xeoPUpcBUMYV8HHhKi61VAq+7ONOUCVDr8Y6wum/NVWolrgo30OtwXBVlek942EXhUUrSufm8tQ+fjnzrYTmTZm0F6CmCEJyq+0Azos2gxjZuv4WuU6bhnbM7NVwmKW3eaAryjbYPxOlVY/LkhZzGBPma8pdD+hacik18JBi6/DQ0z7/1kTe1MQrmQ89Dw4PjYqkXTnVhRcA7HGU+ZcfHUmLx7qQR8Ox57y8wnx/MnnsjuCdiZVBzUPFr7A6dSf7upQo8OFD693ex+jB7P5XOVrF0djOW/qXZo8bZVdL42v5+unyi36PXX+ZGnxdv5fPzf+TwUdF/ZvFTxr7/AbyminIHBgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1d3362f9452e83107f4487559c1202a6"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=f552de3545aa83107f4487559c1202d5"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=f552de3545aa83107f4487559c1202d5^sys_idNOT INe483527945aa83107f4487559c120272,f6c31a7945aa83107f4487559c1202f6"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">6883527945aa83107f4487559c120271</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Automated Daily Deadline Reminder Flow">f552de3545aa83107f4487559c1202d5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 17:03:06</sys_created_on>
+        <sys_id>e483527945aa83107f4487559c120272</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:50:27</sys_updated_on>
+        <ui_id>54ce40ab-8bad-4d3c-a29b-4446b5c845be</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51SwW7bMAz9F50TQ7YDL8mtwFCgh7VAV/QyFAYt0YkwWdIkOaln+N9HxU5a9LiTzUfyvUeRI7N9dH0ML/YuBHUwbP/rbcWUSRj9j8xAh2zPVMQusBU7ge5TPI5Fy4uy4vlaVu12vdkAX0Mu6I9vym8F52Wz3WXPKKyXYZqoVargNAyv/88gjkpLj4tJB568RfRsP35JxcFhraFBTUILA/UrSWG+k+0u5ztRFlVJKsV2kzdV2eSFLAFlRXXXzodl6C9vkNgp9Dde+iQXBV8xfI9oJJJQCzrginVgJETrB7aPvifAI8gno4dbxVGZSHQs1b4H9Ze4c85TYYs0kcA5eQvr5SFnWBytEvjkorJmRiI0eukRVvedeZztpxVgC72O1xUQ0gfiQ5c8JxeLpfbn0Z6fr4L3ylzmW5LaCtC3CGL0qukjhrQG1NgRUd2Bc8ocauftSV2ayUuXHTQFWavtmUTTuWUgkvGMngiye8K/X+BX8CpN8YNoqHm6TF//6ZPuPMfiuJ6HpoIgvHLxjuhOuJib3tK9zkxhPgyJQgUSfEnYw/XKU2KgJSvxGTpb/ztZ/cCmf4vdaCYvAwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">72c31a7945aa83107f4487559c1202f6</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Automated Daily Deadline Reminder Flow">f552de3545aa83107f4487559c1202d5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>54ce40ab-8bad-4d3c-a29b-4446b5c845be</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 17:04:21</sys_created_on>
+        <sys_id>f6c31a7945aa83107f4487559c1202f6</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:50:27</sys_updated_on>
+        <ui_id>f93fbe49-4769-42a8-9779-0f0d86fe76cc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXW/aMBT9K8jPEAWSMOCtGqtUaS3TQJWmrYpu7Buw5sRZ7EAZ4r/vOh8UDaZOUx/3gvDx/Tjn3hMfmK5sUVmz0jfGyHXOZl+f+kzmDqP/B5ZDhmzGuM6FtFLnrM+2oCqHHQ5RyDH0IRlMEhCDUAR8AKNpMgjDcJxEfBJGCXrSYuaJCmMBFo/Hu+XDYvXh/tPqC5US0hQK9o9vV5FvpBIltkIKKIm/xZLNDr9d2X2BsYIEFTVe2lLma0qXgk5TiNJo6Ec8GI2Dke+PJuEwGQfJcCQCwHBMcV3i+7O5XBmVa0KQ6crrUjguI7/P8NliLpD6paAM9lkGOenR5Z7NbFkRUCKIRa72p4iNzC1VYy722cif6Cr5votMkYRxbG5Px7idbwPzjZYcF0XNrUYsJKrN4VpVWf7QSHCbwRQqZbvNEFIZqoeFI+1otJzS5UbvPncNb2VeC2wvleagTiewNIaksmjcNlBhRoXiDIqChhMXpd7KOpm4ZN5a0cFLld5RU+dMD7gj7tGMwLslfF7Dj1BKp+KeylAybdDEhpey6LTVzdmxnkr8o3J8Gn2tkrgZBgU0aTfUZost6WP/8guIa+DlM5hX2JuTEXvfKt8PeP0reu96Avbm0uKvRL+FfVMf0uGUD6/bF4Jr9u19rJFLE3dq/+Dk4StObpG/snIU/XfyuZMdzQSM5HH9HlM59y78s5WfnGWbFqbxkEAuDTFZOeyue/PdxZ62Lvk5tNPld6fhBTv+AklWU3Q9BgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=f552de3545aa83107f4487559c1202d5"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=f552de3545aa83107f4487559c1202d5"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_f552de3545aa83107f4487559c1202d5"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_f552de3545aa83107f4487559c1202d5"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>automated_daily_deadline_reminder_flow</internal_name>
+        <label_cache>[{"name":"54ce40ab-8bad-4d3c-a29b-4446b5c845be.item","label":"2 - For Each➛Deadline Tracking Record","reference":"x_snc_sentinel_ai_deadline_tracking","reference_display":"Deadline Tracking","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"54ce40ab-8bad-4d3c-a29b-4446b5c845be.item.due_date","label":"2 - For Each➛Deadline Tracking Record➛Due Date","reference":"","reference_display":"Due Date","type":"glide_date","base_type":"glide_date","parent_table_name":"x_snc_sentinel_ai_deadline_tracking","column_name":"due_date","choices":[{"order":0.0}],"usedInstances":{}},{"name":"2f023601-d6f8-44a0-a1c8-404372003b89.Records","label":"1 - Look Up Records➛Deadline Tracking Records","reference":"x_snc_sentinel_ai_deadline_tracking","reference_display":"Deadline Tracking","type":"records","base_type":"records","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>Automated Daily Deadline Reminder Flow</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Automated Daily Deadline Reminder Flow">f552de3545aa83107f4487559c1202d5</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 21:50:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1b02b27231ae43107f440ff4b7163e3d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:50:28</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=1b02b27231ae43107f440ff4b7163e3d"/>
+    <sys_variable_value action="delete_multiple" query="document_key=1b02b27231ae43107f440ff4b7163e3d"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=1b02b27231ae43107f440ff4b7163e3d"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=1b02b27231ae43107f440ff4b7163e3d^sys_idNOT INd702b27231ae43107f440ff4b7163e3f"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>1b02b27231ae43107f440ff4b7163e3d</id>
+        <name>Automated Daily Deadline Reminder Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 21:50:28</sys_created_on>
+        <sys_id>d702b27231ae43107f440ff4b7163e3f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:50:28</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=d702b27231ae43107f440ff4b7163e3f"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=1b02b27231ae43107f440ff4b7163e3d"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=1b02b27231ae43107f440ff4b7163e3d"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1b02b27231ae43107f440ff4b7163e3d"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=1b02b27231ae43107f440ff4b7163e3d^sys_idNOT IN1702b27231ae43107f440ff4b7163e5b"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Automated Daily Deadline Reminder Flow">1b02b27231ae43107f440ff4b7163e3d</flow>
+        <generation_source/>
+        <name>Daily</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 21:50:28</sys_created_on>
+        <sys_id>1702b27231ae43107f440ff4b7163e5b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:50:28</sys_updated_on>
+        <trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/21Sy27bMBD8lYJnV6DstEl1K1AY6KEJ0Bi5BIGwElc2geUjFOVEDfzvWUq0kLoVeNnX7MxoH98EQYMkKrHTBsVKaBsxWKDd6JGze9IK6zjXDFgF0YVRVDEMuBJdcGaHxhNEbu6Aek66oDCIqpRyJY5AA96P/U/FWIxgwSTUjDdVOSy/XcvPsuT3Sd5UUvLjqtI9A48PuYkz7UGTCmhF9fi0Eh4Co8W06+2iFJl8fSksUdiAukLVynaz5k/K9c1V2XzdNOVabQDxC/ddjP3NOP7HlY968TWiVagWM/6xLCCoO0vj0nFgx2d5Bl57/QczVMAOWVCbtS9hnX05W+J0i3c+amfnTISGzn45Goy9nRUkR7GDgeIHR4ee8dAnzolFptTdH9zL7/PCrbaTwFwk1wItEcQYdDNE7NNfQELDQLUB77Xd1z64o56GmYspJtuKjtwLL+313hbQJuIFWwTFlvM/pvQDBJ1U/GIYHj5N6uvnIe2ddWTG9Sz6tBzLViPlU+vboH38zguO59s8Pb0DV2wC1PACAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>daily</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=1b02b27231ae43107f440ff4b7163e3d^sys_idNOT INd702b27231ae43107f440ff4b7163e58,d702b27231ae43107f440ff4b7163e59,d302b27231ae43107f440ff4b7163e5a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Automated Daily Deadline Reminder Flow">1b02b27231ae43107f440ff4b7163e3d</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 21:50:28</sys_created_on>
+        <sys_id>d702b27231ae43107f440ff4b7163e58</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:50:28</sys_updated_on>
+        <ui_id>2f023601-d6f8-44a0-a1c8-404372003b89</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VWTW/iMBD9KyjnCIVCaZfbClSpUgtSi3qpVtYkccCqSbK2w0dR//uOHSdhIaWwm0pd7SnKeOx5M/Oex89bh4XOwPGinudB5/L6yvO6Xc/r97sBdHy/2w98z7/85rhODAuKnjIRiqhNStG0BJ6VNpABmkImUw6bJ7sCLZW0XtEezBkPBY2dwfMP10lB4GmKCmew3Vs6FQ4Hn3J0fcTYrWmOpwai+QwwRsKC4v/Obh0WxkSEGkrXdeha0TikiCECLqnrLCAOQSViU1oEhXAS88owZ7HC0xztvJbsFeN1L7RfRDGrgOZr5S+xJcrN0QgUPCqRBSoT1jUHK7Ee2zLNspA1NbfwvTe38n/V/rDvH9LdDZ03rHdII8i4Gv5ZzM65MS90zDzBSapYgl13urov4PMi/YRni3ic99IpET7VkC1fGb3DuUxisWmqG6o7ZNsVPc6T1UPRjRsWG1x2kScB8PIPlBLMz5Suy9aJQhIxykPCYs5iHQnbpulDOV1gBLKANGXxjKQiWTJzKuayaM84/rQjnqx0LdgsbkOgM28jsaB9g/aRMT+BYLoK93gMbnZ1wDlutfGIDARLFVmxcEZVFb3wChO1Av5St24ZR4pGmfScN9eRGznkIGVVbKQp+ZnpGuSlt9UjplFmi0HxHTNYUlsozQEj2+DqqGwv9ySaN3qHL4f3x9k3xwkQiipMNCNb/uY9VPbqyHtuPH6/Pm70QmucLxT0buwKufaauULqJH4owbMUeCgtTbW/UNYnCqhOsecTP6/NB+zvHR1a/U7FM2wyEVRiSeUO+zue5x0qoOPm5vNkcAKWQgb3sG49lGBqEVolIEnpzBR2Vwa3pdVqoNeYBnpfVwNFs2onUNGzhgfQ58ik+TFwffz15lU0C5I4ZBrjrg6kApXJ8WTauh1jXilHnoduAFgszpFTBxL5eMN54jkBfyGe4W4CdUkV7899213dAcWjqkEBeV9XQv/IGPmkaXGcZD2/4lN+XKWPNZFxQCSGw5nGCTBMB0LzRFQCghdM/VAjI+vSmlYuTarCAC5UMbWI9xKwWjC/dQ8qs23vQeX9nw+qrzkqEBDjyBCSt1AmmTClXJKAZ9IsCIhlflaDg+XHLzsxZ1WnEAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d702b27231ae43107f440ff4b7163e58"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Automated Daily Deadline Reminder Flow">1b02b27231ae43107f440ff4b7163e3d</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>f93fbe49-4769-42a8-9779-0f0d86fe76cc</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 21:50:28</sys_created_on>
+        <sys_id>d702b27231ae43107f440ff4b7163e59</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:50:28</sys_updated_on>
+        <ui_id>4b59f237-a292-4d1b-aed9-53966f0a16ff</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TTW/aQBD9K2jPgGxsEHCrgpAqpYmUIC5pZI13B7Lqeu3urgkU8d87ttdAkzRKpBwaqb7N1857z/Pu9kwKNmUxiiCchCMehVE0CILBOA7TUZSGAxEBYsi6TEOG1GmQ50ZQvAFVVon9fhhzjANIe+MURC8WEe/BYJL24jgepUM+jocp9qXD7HCgOSFtoWC39OOU4Q9SCYOaTe/uu6wAQ5scGjbdPym9FaqCFBW13rRYn2J3u6KKRc7LDLVLZJu89JMzX+l8nVGFhio4YdBluHWoBRKQFSiLXZaBFuBys2NTZ0pKGARxrdXu2PEgtWuIZrC18hdtjoOqb4XEjHsRjmHiBWrSqxk4uKWXuSvNUa9ccrSNJgJXUCp3cZ5rGq4LJ3PdjDhIVTudqzLTV40i7PjA2f8oLYHAouJZIW9orW4f8sebFuRc6loST1HlHNQxAueMTEtXwdkzVFhrnEFRSL1OCpNvZD1MULL+WlHQX6n8kXZaudZ94BXuPqkK/TnlZ3V6CUZWJL7RMzR86DK7sxcKrD1RIQ2Tn2WFpCHmKSS1CrUESX0J1TA3snBfaNUGPfBD15shGLx6YXg6qNoD9swM1oEr7fcyCCJRmnWl37OLf7HnfR54A8LWA3OJStgXIHsPkC0JnMOkofCnDRa+2Fn64tEJH2aFcBTU339D/LuGSIevnRufnK7r7M2TKbaJ1TyxtFhqVAlIIgZCUZA4A/wHifDcJTPf0lmcWt5nkjegbk2yqK/hZRatT57mLs9nO1dNwftj+GH2GH8mY3gan94Zf/PD/W+wj+dYLwkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d702b27231ae43107f440ff4b7163e59"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Automated Daily Deadline Reminder Flow">1b02b27231ae43107f440ff4b7163e3d</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>54ce40ab-8bad-4d3c-a29b-4446b5c845be</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 21:50:28</sys_created_on>
+        <sys_id>d302b27231ae43107f440ff4b7163e5a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:50:28</sys_updated_on>
+        <ui_id>1fe4f938-9645-4887-b4d1-208ca9a9c562</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VTUWvbMBD+K0HPIdh1F9q8hZaMQdfCGvLSdeIsnROBLHuSnCYL/e87WbYTupZt0JcGP0R3352+73Tfw4EpyWZsKjG5vEynIkuz7CxJzi7O03ya5emZzADTnI2ZgRIJuQXdoKNz+4cCsEbjech+b5Ikk6Iqa63ACORt6gcIryrD/b7uEBZLZSRa7sQGZaNRUjupXK1hv3rfrmKjNGUMmz08jlkNlhp6tGx2eJH61yloyFETdKFQS/fKWAIhOnskvuCRxzHF+E1XvOySo1WXrKwMpNIxw51HUkFsCtAOx6wEI8FXds9m3jYUsAjyzuj9gNgo46kpC9idU7/o+nSatL+ALpBECoyI4ci7ecdwcQ0e7qm/8I3toGJTKUGS2vFILKDR/uo0FgF3dXiHWOIh1311pZvS3MbhsKFB/7wUaRyRwDqoDfyjuOJ+Uz1960ku2gcdhOpKgB5O4L1VeeMDnQNDjWXYmBLqWpk1r221VW0xUSkna02HSaGrJ7rTqbWZxP2Z0GxhsqD4dRtegVVBxFdqQ8XPY+b27kqDc0cpNEP+swlMorBOAm+n0I6g3du2WFhV+zldtcWO+PO4t1yKyac3lw3Pj7t10vNoux13RnBHFyuDmoMK37raojXRJY1UnnsLSv/prvmX0ecBOpoH6GjZQf/TMn9X0Vtm2W7H66p617yM3ZzWjm5jonNL8l5uufhIPulkfHijvGWPx99S5hl7kwYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d302b27231ae43107f440ff4b7163e5a"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=1b02b27231ae43107f440ff4b7163e3d"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=1b02b27231ae43107f440ff4b7163e3d^sys_idNOT IN9b02b27231ae43107f440ff4b7163e55,d302b27231ae43107f440ff4b7163e57"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">6883527945aa83107f4487559c120271</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Automated Daily Deadline Reminder Flow">1b02b27231ae43107f440ff4b7163e3d</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 21:50:28</sys_created_on>
+        <sys_id>9b02b27231ae43107f440ff4b7163e55</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:50:28</sys_updated_on>
+        <ui_id>54ce40ab-8bad-4d3c-a29b-4446b5c845be</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51TwW6jMBD9F58JMhCxSW5Vq0qV2q2UVr2sKjTYJrHW2F7bJGUR/77jQGjV455gnmfevPcwAzFdsF3wr+bGe3nQZPfrPSFSRwzfB6KhFWRHZBCtJwk5gepiPQx5Q/OipNmKl81mtV4DXUHG8I2uix85pUW92aZ7wYzjfhxxlEtvFfRv/8/AjlJxJ2aRFhxqC8KR3fDtSHJckG15s83olhV5WSBdvllndVnUWc4LELxEQgW1UNj6MLv7Zjb0NpZukjADj/PMfkHxEUXkNCHiIwjNBa5vQHmRkBY0h2BcT3bBdQg4AfxZq37pOEodkI7E3g8v/+LGjNLY2Ag0xMR0uJTVnOMEN3cQ4AWpWejc3MqORjLhpyi4aKBT4fYrNjU82yCNnkYC1Oo6bVTX6p9TEmQhuH42RDqPIoSNRqP02UfzcjTn/VXlvdSXUOZDZRiopYIQnKy7EPUMRCjRIlHVgrVSHyrrzElehlFLmx4UFmmjzBmXxiuaAovCU8wV0nvE7y7wGzgZXTwhDQ6PCfG9v1Xg/acXDLH600Ulk7PZQzXFEEeYkzbc4IKTmOWO7/HWT9xLpkx6lPAasYfrvxIPerxBkn2Fzsb9juI/sfEfh7WJNnUDAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">72c31a7945aa83107f4487559c1202f6</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Automated Daily Deadline Reminder Flow">1b02b27231ae43107f440ff4b7163e3d</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>54ce40ab-8bad-4d3c-a29b-4446b5c845be</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 21:50:28</sys_created_on>
+        <sys_id>d302b27231ae43107f440ff4b7163e57</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:50:28</sys_updated_on>
+        <ui_id>f93fbe49-4769-42a8-9779-0f0d86fe76cc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9K5Wf2yhtkg76hmBISAOmUSFNG4pu7BtqzYkzfwBZ1f++63wUNJAYGo97qerje6/POfFJtkx713hn1/rIWnlbs9W3mymTdcDo/5bVUCFbMa5rIZ3UNZuyO1A+YNttlnJMYyhmBwWIWSoSPoPFYTFL03RZZPwgzQqMpMMqEh5zAQ53u7Ori8v1x/PP6680SkjbKGiv328i30glDA5CGjDE36Fhq+0fW1LQgYeQldk8zniyWCaLOF4cpPNimRTzhUgA0yUNVFCgotLjJw68YIprmwBZZ2R9O6w/Da1XI6iNCFQW8ZThg8NaIJEoQVmcsgpqkqNNy1bOeAIMgrisVbuv2Mja0TQWah+s/IVhUhyHyhJJF8d+d7/MB3t7uDwBB0TFc+fNUMo3WnK0vSMCS/DKHT/F+oLLplPZtTgo1Nitla/qi94Mth8wPk1CvCUS2ASlgfsgpLza6PsvI8tTWXeuDJtKc1D7FTjyrvAu8NkyVFjRoLyCpiFH88boO9k1E5cqulW0iEql7+nQcJsj4IF4RMZCdEr4SQdfg5FBxTmNoWa6Cza33Mhm1NYdznZTZlt7rMDaR41kbv7TB4a94kFb3tsTWrpBR3TwHQ4ydtPnOco74DFMJx4n9IBw8t3HccK7XzH5MBHQ2udBeaX6bSEoYyjnh3z+cgggeSkEk/5uP4/CqOsteZi/kocB+atAZNn/PPxzHgLNAqzkefcloHHhlfSOgbgJF78/dG82l5a4rQN2Nn5/wkZLN0ryp9C9Nj+Cqkds9xtzvLhvyQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=1b02b27231ae43107f440ff4b7163e3d"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=1b02b27231ae43107f440ff4b7163e3d"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_1b02b27231ae43107f440ff4b7163e3d"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_1b02b27231ae43107f440ff4b7163e3d"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>f552de3545aa83107f4487559c1202d5</sys_id>
+        <latest_snapshot>1b02b27231ae43107f440ff4b7163e3d</latest_snapshot>
+        <compiler_build/>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=f552de3545aa83107f4487559c1202d5^sys_idNOT IN2f02b27231ae43107f440ff4b7163e73"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan/>
+        <plan_id>f552de3545aa83107f4487559c1202d5</plan_id>
+        <snapshot>1b02b27231ae43107f440ff4b7163e3d</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 21:50:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2f02b27231ae43107f440ff4b7163e73</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:50:29</sys_updated_on>
+        <trigger display_value="">a702b27231ae43107f440ff4b7163e71</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=f552de3545aa83107f4487559c1202d5"/>
+</record_update>

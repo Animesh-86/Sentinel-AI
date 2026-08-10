@@ -60,10 +60,14 @@
         <element label="Email" mandatory="true" max_length="100" name="email" type="string"/>
         <element label="User Account" mandatory="true" max_length="32" name="user_account" reference="sys_user" type="reference"/>
         <element label="Program Start" mandatory="true" max_length="40" name="program_start" type="glide_date"/>
+        <element label="User" max_length="32" name="user" reference="sys_user" type="reference"/>
         <index name="index">
-            <element name="assigned_advisor"/>
+            <element name="user"/>
         </index>
         <index name="index2">
+            <element name="assigned_advisor"/>
+        </index>
+        <index name="index3">
             <element name="user_account"/>
         </index>
     </element>

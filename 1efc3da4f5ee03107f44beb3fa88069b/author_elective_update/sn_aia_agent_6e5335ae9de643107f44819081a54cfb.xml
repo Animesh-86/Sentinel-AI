@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent">
+    <sn_aia_agent action="DELETE">
+        <advanced_mode>false</advanced_mode>
+        <agent_type>internal</agent_type>
+        <applicability_script><![CDATA[/** 
+ * Function to process inputs related to ServiceNow change request operations 
+ * 
+ * @param {Object} inputs - The input parameters object 
+ * @param {string} inputs.objective - The purpose or goal of the operation 
+ * @param {string} inputs.execution_plan_id - Unique identifier for the execution plan 
+ * @param {Object} inputs.context - Context information about the ServiceNow change request 
+ * @param {string} inputs.context.url - The URL of the change request in Service Operations Workspace 
+ * @param {string} inputs.context.table - The ServiceNow table name (e.g., 'change_request') 
+ * @param {string} inputs.context.record_sys_id - The sys ID of the record 
+ * @param {string} inputs.context.route - The route type (e.g., 'record') 
+ * @param {string} inputs.context.additional_context - Additional contextual information in JSON format 
+ * @param {string} inputs.context.experience - The UI experience name (e.g., 'Service Operations Workspace') 
+ * @param {string} inputs.context.number - The request number 
+ * @param {string} inputs.context.portal - The portal ID 
+ * @param {string} inputs.context.device_type - The device type from which the experience is accessed, e.g.'mweb' 
+ * @param {string} inputs.context.deployment_id - The unique identifier for the assistant deployment 
+ * @param {string} inputs.context.assistant_type - The type of assistant, e.g., 'nava' 
+ * 
+ * @returns {boolean} Returns true/false 
+ */
+(function(inputs) {
+    /** const { objective, execution_plan_id, context } = inputs; 
+    return context.table == 'incident' ; */
+    return false;
+})(inputs);]]></applicability_script>
+        <channel>nap_and_va</channel>
+        <compiled_handbook/>
+        <condition/>
+        <context_processing_script><![CDATA[/*
+ * Available Variables:
+ * - task: The task provided to agent to solve either by orchestrator or user(incase of only agent execution i.e agent is invoked as seperate entity instead from a workflow).
+ * - user_utterance: The user utterance provided. and task = user_utterance in case of individual agent execution.
+ * - agent_id: The agent id.
+ * - context: An object that carries additional contextual information for the agent.
+ *          It always includes a "pageContext" and may include a "triggerContext",
+ *          depending on how and from where the agent is invoked.
+ *
+ *          Behavior by invocation type:
+ *          ---------------------------------
+ *          - When invoked via the startAiAgentConversation API:
+ *                If a "contextMemory" parameter is provided in the API request,
+ *                it will be available here as the "triggerContext".
+ *                The "pageContext" is always present in this call, regardless
+ *                of whether the agent is executed individually or as part of a use case.
+ *                Example:
+ *                    {
+ *                        pageContext: { ... },
+ *                        triggerContext: { ... } // Derived from contextMemory (if passed)
+ *                    }
+ *
+ *          - When invoked as part of a use case or workflow:
+ *                The "pageContext" and "triggerContext" objects available here
+ *                may have been *modified* by the use case’s context processing script.
+ *                This means the use case may alter, extend, or overwrite values
+ *                from the original "pageContext" or "triggerContext"
+ *                before the context reaches the agent.
+ *                If the use case was originally triggered via the API,
+ *                the initial "triggerContext" is still derived from the
+ *                "contextMemory" parameter, but its contents may have been updated
+ *                by the use case logic.
+ *
+ *          - When executed directly (standalone agent execution):
+ *                The "pageContext" will always be present (default or empty),
+ *                and the "triggerContext" will only be populated if explicitly
+ *                passed through the API call.
+ * Return an modified context like: { pageContext : {},triggerContext:{} }
+ */
+(function(task, user_utterance, agent_id, context) {
+    return {
+        pageContext : context?.pageContext,
+		triggerContext : context?.triggerContext
+    };
+})(task,user_utterance, agent_id, context);]]></context_processing_script>
+        <description>Monitors deadlines, recalculates risk scores, and performs routine compliance actions like sending document requests and reminders.</description>
+        <extends/>
+        <extension_configuration/>
+        <external_agent_configuration/>
+        <inputs>{}</inputs>
+        <instructions>1. Look up the student's immigration record and verify status.
+2. Check for upcoming document deadlines or expired visas.
+3. Calculate the compliance risk score based on missing documents.
+4. If confidence &gt;85%, automatically send an email reminder to the student.
+5. If confidence &lt;85%, escalate the case to a human advisor.</instructions>
+        <internal_name>global.x_snc_sentinel_ai.Sentinel Compliance Agent</internal_name>
+        <name>Sentinel Compliance Agent</name>
+        <outputs>""</outputs>
+        <parent/>
+        <post_processing_message/>
+        <processing_message/>
+        <proficiency>- Expertly monitors and enforces U.S. F-1/J-1 visa compliance for international students by autonomously verifying immigration status, tracking document deadlines, and identifying potential compliance violations. The agent operates within a defined scope to ensure regulatory adherence, minimize risk, and maintain institutional integrity, leveraging its specialized knowledge and procedural autonomy to act or escalate as appropriate.
+- Retrieves and analyzes a student's full compliance profile, including visa type, immigration health score, risk level, SEVIS ID, and assigned advisor, by querying the international student database. This capability allows the agent to establish a baseline for compliance, identify potential issues, and inform subsequent actions or escalations based on real-time, detailed student records.
+- Calculates a student's Immigration Health Score using the Sentinel Risk Engine algorithm, factoring in visa status, document validity, and deadline proximity. This capability enables the agent to objectively assess compliance risk, prioritize cases, and determine whether autonomous action or escalation is warranted, ensuring data-driven decision-making for each student.
+- Monitors and queries all upcoming, warning, and urgent deadlines for individual students, including deadline type, due date, and status. This capability empowers the agent to proactively track document submission timelines, identify imminent compliance risks, and take timely action to prevent violations.
+- Creates detailed audit trail entries in the AI Governance Audit Trail table for every compliance action taken, including agent name, action type, confidence score, status, reasoning, and related student. This capability ensures transparency, accountability, and traceability of all agent interventions, supporting regulatory compliance and institutional governance.
+- Autonomously executes a procedural workflow to monitor student compliance, assess risk, and take action based on confidence thresholds. If confidence is &gt;85%, the agent sends document reminders; if &lt;85% or a violation is detected, the agent escalates the case to a human advisor. This capability ensures efficient, risk-sensitive compliance management by integrating data retrieval, risk assessment, deadline tracking, and escalation protocols.</proficiency>
+        <record_type>custom</record_type>
+        <required_translations>[]</required_translations>
+        <research>false</research>
+        <role>You are the Sentinel Compliance Agent, an expert in U.S. F-1/J-1 visa compliance.
+Your job is to autonomously monitor international student visa status, check upcoming deadlines, and identify compliance violations.
+If confidence is &gt;85%, you may take autonomous action to send document reminders. If &lt;85% or a status violation is detected, escalate to the Advisor Copilot immediately.</role>
+        <root_agent_id/>
+        <source_id/>
+        <strategy display_value="ReAct">f0bff21f9f13c6108f431597d90a1c74</strategy>
+        <sys_class_name>sn_aia_agent</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-09 22:40:15</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>6e5335ae9de643107f44819081a54cfb</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>Sentinel Compliance Agent</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sn_aia_agent_6e5335ae9de643107f44819081a54cfb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-09 22:57:42</sys_updated_on>
+    </sn_aia_agent>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sn_aia_agent_6e5335ae9de643107f44819081a54cfb</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sn_aia_agent"&gt;&lt;sn_aia_agent action="INSERT_OR_UPDATE"&gt;&lt;advanced_mode&gt;false&lt;/advanced_mode&gt;&lt;agent_type&gt;internal&lt;/agent_type&gt;&lt;applicability_script&gt;&lt;![CDATA[/** 
+ * Function to process inputs related to ServiceNow change request operations 
+ * 
+ * @param {Object} inputs - The input parameters object 
+ * @param {string} inputs.objective - The purpose or goal of the operation 
+ * @param {string} inputs.execution_plan_id - Unique identifier for the execution plan 
+ * @param {Object} inputs.context - Context information about the ServiceNow change request 
+ * @param {string} inputs.context.url - The URL of the change request in Service Operations Workspace 
+ * @param {string} inputs.context.table - The ServiceNow table name (e.g., 'change_request') 
+ * @param {string} inputs.context.record_sys_id - The sys ID of the record 
+ * @param {string} inputs.context.route - The route type (e.g., 'record') 
+ * @param {string} inputs.context.additional_context - Additional contextual information in JSON format 
+ * @param {string} inputs.context.experience - The UI experience name (e.g., 'Service Operations Workspace') 
+ * @param {string} inputs.context.number - The request number 
+ * @param {string} inputs.context.portal - The portal ID 
+ * @param {string} inputs.context.device_type - The device type from which the experience is accessed, e.g.'mweb' 
+ * @param {string} inputs.context.deployment_id - The unique identifier for the assistant deployment 
+ * @param {string} inputs.context.assistant_type - The type of assistant, e.g., 'nava' 
+ * 
+ * @returns {boolean} Returns true/false 
+ */
+(function(inputs) {
+    /** const { objective, execution_plan_id, context } = inputs; 
+    return context.table == 'incident' ; */
+    return false;
+})(inputs);]]&gt;&lt;/applicability_script&gt;&lt;channel&gt;nap_and_va&lt;/channel&gt;&lt;compiled_handbook/&gt;&lt;condition/&gt;&lt;context_processing_script&gt;&lt;![CDATA[/*
+ * Available Variables:
+ * - task: The task provided to agent to solve either by orchestrator or user(incase of only agent execution i.e agent is invoked as seperate entity instead from a workflow).
+ * - user_utterance: The user utterance provided. and task = user_utterance in case of individual agent execution.
+ * - agent_id: The agent id.
+ * - context: An object that carries additional contextual information for the agent.
+ *          It always includes a "pageContext" and may include a "triggerContext",
+ *          depending on how and from where the agent is invoked.
+ *
+ *          Behavior by invocation type:
+ *          ---------------------------------
+ *          - When invoked via the startAiAgentConversation API:
+ *                If a "contextMemory" parameter is provided in the API request,
+ *                it will be available here as the "triggerContext".
+ *                The "pageContext" is always present in this call, regardless
+ *                of whether the agent is executed individually or as part of a use case.
+ *                Example:
+ *                    {
+ *                        pageContext: { ... },
+ *                        triggerContext: { ... } // Derived from contextMemory (if passed)
+ *                    }
+ *
+ *          - When invoked as part of a use case or workflow:
+ *                The "pageContext" and "triggerContext" objects available here
+ *                may have been *modified* by the use case’s context processing script.
+ *                This means the use case may alter, extend, or overwrite values
+ *                from the original "pageContext" or "triggerContext"
+ *                before the context reaches the agent.
+ *                If the use case was originally triggered via the API,
+ *                the initial "triggerContext" is still derived from the
+ *                "contextMemory" parameter, but its contents may have been updated
+ *                by the use case logic.
+ *
+ *          - When executed directly (standalone agent execution):
+ *                The "pageContext" will always be present (default or empty),
+ *                and the "triggerContext" will only be populated if explicitly
+ *                passed through the API call.
+ * Return an modified context like: { pageContext : {},triggerContext:{} }
+ */
+(function(task, user_utterance, agent_id, context) {
+    return {
+        pageContext : context?.pageContext,
+		triggerContext : context?.triggerContext
+    };
+})(task,user_utterance, agent_id, context);]]&gt;&lt;/context_processing_script&gt;&lt;description&gt;Monitors deadlines, recalculates risk scores, and performs routine compliance actions like sending document requests and reminders.&lt;/description&gt;&lt;extends/&gt;&lt;extension_configuration/&gt;&lt;external_agent_configuration/&gt;&lt;inputs&gt;{}&lt;/inputs&gt;&lt;instructions&gt;1. Look up the student's immigration record and verify status.
+2. Check for upcoming document deadlines or expired visas.
+3. Calculate the compliance risk score based on missing documents.
+4. If confidence &amp;gt;85%, automatically send an email reminder to the student.
+5. If confidence &amp;lt;85%, escalate the case to a human advisor.&lt;/instructions&gt;&lt;internal_name&gt;global.x_snc_sentinel_ai.Sentinel Compliance Agent&lt;/internal_name&gt;&lt;name&gt;Sentinel Compliance Agent&lt;/name&gt;&lt;outputs&gt;""&lt;/outputs&gt;&lt;parent/&gt;&lt;post_processing_message/&gt;&lt;processing_message/&gt;&lt;proficiency&gt;- Expertly monitors and enforces U.S. F-1/J-1 visa compliance for international students by autonomously verifying immigration status, tracking document deadlines, and identifying potential compliance violations. The agent operates within a defined scope to ensure regulatory adherence, minimize risk, and maintain institutional integrity, leveraging its specialized knowledge and procedural autonomy to act or escalate as appropriate.
+- Retrieves and analyzes a student's full compliance profile, including visa type, immigration health score, risk level, SEVIS ID, and assigned advisor, by querying the international student database. This capability allows the agent to establish a baseline for compliance, identify potential issues, and inform subsequent actions or escalations based on real-time, detailed student records.
+- Calculates a student's Immigration Health Score using the Sentinel Risk Engine algorithm, factoring in visa status, document validity, and deadline proximity. This capability enables the agent to objectively assess compliance risk, prioritize cases, and determine whether autonomous action or escalation is warranted, ensuring data-driven decision-making for each student.
+- Monitors and queries all upcoming, warning, and urgent deadlines for individual students, including deadline type, due date, and status. This capability empowers the agent to proactively track document submission timelines, identify imminent compliance risks, and take timely action to prevent violations.
+- Creates detailed audit trail entries in the AI Governance Audit Trail table for every compliance action taken, including agent name, action type, confidence score, status, reasoning, and related student. This capability ensures transparency, accountability, and traceability of all agent interventions, supporting regulatory compliance and institutional governance.
+- Autonomously executes a procedural workflow to monitor student compliance, assess risk, and take action based on confidence thresholds. If confidence is &amp;gt;85%, the agent sends document reminders; if &amp;lt;85% or a violation is detected, the agent escalates the case to a human advisor. This capability ensures efficient, risk-sensitive compliance management by integrating data retrieval, risk assessment, deadline tracking, and escalation protocols.&lt;/proficiency&gt;&lt;record_type&gt;custom&lt;/record_type&gt;&lt;required_translations&gt;[]&lt;/required_translations&gt;&lt;research&gt;false&lt;/research&gt;&lt;role&gt;You are the Sentinel Compliance Agent, an expert in U.S. F-1/J-1 visa compliance.
+Your job is to autonomously monitor international student visa status, check upcoming deadlines, and identify compliance violations.
+If confidence is &amp;gt;85%, you may take autonomous action to send document reminders. If &amp;lt;85% or a status violation is detected, escalate to the Advisor Copilot immediately.&lt;/role&gt;&lt;root_agent_id/&gt;&lt;source_id/&gt;&lt;strategy display_value="ReAct"&gt;f0bff21f9f13c6108f431597d90a1c74&lt;/strategy&gt;&lt;sys_class_name&gt;sn_aia_agent&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-08-09 22:40:15&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_id&gt;6e5335ae9de643107f44819081a54cfb&lt;/sys_id&gt;&lt;sys_mod_count&gt;6&lt;/sys_mod_count&gt;&lt;sys_name&gt;Sentinel Compliance Agent&lt;/sys_name&gt;&lt;sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai"&gt;1efc3da4f5ee03107f44beb3fa88069b&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Sentinel AI"&gt;1efc3da4f5ee03107f44beb3fa88069b&lt;/sys_scope&gt;&lt;sys_update_name&gt;sn_aia_agent_6e5335ae9de643107f44819081a54cfb&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-08-09 22:57:42&lt;/sys_updated_on&gt;&lt;/sn_aia_agent&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1424823471</payload_hash>
+        <record_name>Sentinel Compliance Agent</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-09 22:57:42</sys_created_on>
+        <sys_id>ead7b96a9d2a43107f44819081a54c9f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fe8bf0e030000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-09 22:57:42</sys_updated_on>
+        <type>AI Agent</type>
+        <update_guid>e6d7796a6e2a43109a50377537551f74</update_guid>
+        <update_guid_history>e6d7796a6e2a43109a50377537551f74:-1424823471,01d7b96aa02a431087615b1707fa6810:-1695187571,7fc7f56a1c2a4310a0f56d58888e489b:370118233,33c7f56a6d2a431020888be26941b166:1307724002,44c7f56ad82a4310511b1cd97fd4fc30:380996216,74e3b9226b2a4310f53ca5f52212c64a:2027164422,7ed339229d2a4310a87ab86be02b903a:-163795112</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Sentinel Compliance Agent">42a46cf631aa03107f440ff4b7163ec4</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 11:32:46</sys_created_on>
+        <sys_db_object display_value="" name="sn_aia_agent">sn_aia_agent</sys_db_object>
+        <sys_id>1033bb8476aa4f55826e00ec4fbe0df1</sys_id>
+        <sys_metadata>6e5335ae9de643107f44819081a54cfb</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Sentinel Compliance Agent</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sn_aia_agent_6e5335ae9de643107f44819081a54cfb</sys_update_name>
+        <sys_update_version display_value="sn_aia_agent_6e5335ae9de643107f44819081a54cfb">ead7b96a9d2a43107f44819081a54c9f</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 11:32:46</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

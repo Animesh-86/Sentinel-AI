@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_filter">
+    <sys_search_filter action="DELETE">
+        <active>true</active>
+        <ais_search_source display_value="Now Assist Panel QnA">02f1e0ef7f0452102bddc1836c8665ab</ais_search_source>
+        <label>Knowledge</label>
+        <name>Now Assist Panel QnA</name>
+        <order>200</order>
+        <search_context_config display_value="Now Assist in Virtual Agent - 1">820f2b2a31a203107f440ff4b7163ed7</search_context_config>
+        <sys_class_name>sys_search_filter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 07:39:57</sys_created_on>
+        <sys_id>ec6fe76a31a203107f440ff4b7163e2f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Now Assist Panel QnA</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_search_filter_ec6fe76a31a203107f440ff4b7163e2f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 07:39:57</sys_updated_on>
+    </sys_search_filter>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sys_search_filter_ec6fe76a31a203107f440ff4b7163e2f</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_filter"><sys_search_filter action="INSERT_OR_UPDATE"><active>true</active><ais_search_source display_value="Now Assist Panel QnA">02f1e0ef7f0452102bddc1836c8665ab</ais_search_source><label>Knowledge</label><name>Now Assist Panel QnA</name><order>200</order><search_context_config display_value="Now Assist in Virtual Agent - 1">820f2b2a31a203107f440ff4b7163ed7</search_context_config><sys_class_name>sys_search_filter</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-10 07:39:57</sys_created_on><sys_id>ec6fe76a31a203107f440ff4b7163e2f</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Now Assist Panel QnA</sys_name><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sys_search_filter_ec6fe76a31a203107f440ff4b7163e2f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-10 07:39:57</sys_updated_on></sys_search_filter></record_update>]]></payload>
+        <payload_hash>2078551935</payload_hash>
+        <record_name>Now Assist Panel QnA</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 07:39:57</sys_created_on>
+        <sys_id>ec6fe76a31a203107f440ff4b7163e31</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fea9d30240000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 07:39:57</sys_updated_on>
+        <type>Source Facet Bucket</type>
+        <update_guid>e06fe76ad4a20310f71c45db34fdcf31</update_guid>
+        <update_guid_history>e06fe76ad4a20310f71c45db34fdcf31:2078551935</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 07:42:09</sys_created_on>
+        <sys_db_object display_value="" name="sys_search_filter">sys_search_filter</sys_db_object>
+        <sys_id>0b5e43d6751741488a65feab21860e40</sys_id>
+        <sys_metadata>ec6fe76a31a203107f440ff4b7163e2f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Now Assist Panel QnA</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sys_search_filter_ec6fe76a31a203107f440ff4b7163e2f</sys_update_name>
+        <sys_update_version display_value="sys_search_filter_ec6fe76a31a203107f440ff4b7163e2f">ec6fe76a31a203107f440ff4b7163e31</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 07:42:09</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -10,101 +10,106 @@
         <name>SentinelPolicyAnalyzer</name>
         <sandbox_callable>false</sandbox_callable>
         <script><![CDATA[var SentinelPolicyAnalyzer = Class.create();
-
 SentinelPolicyAnalyzer.prototype = {
 
     initialize: function () {
     },
 
-    getActiveRules: function () {
+    analyzeImpact: function(policySysId) {
+        var grPolicy = new GlideRecord('x_snc_sentinel_ai_policy_change_tracking');
+        if (!grPolicy.get(policySysId)) return "0 students affected.";
 
-        var rules = [];
+        var visaTypes = grPolicy.affected_visa_types ? grPolicy.affected_visa_types.toString().split(',') : [];
 
-        var gr = new GlideRecord("x_snc_sentinel_ai_regulatory_rules_engine");
+        // 1. Find all affected active students
+        var grStudent = new GlideRecord('x_snc_sentinel_ai_international_student');
+        grStudent.addQuery('student_status', 'Active');
+        if (visaTypes.length > 0) {
+            grStudent.addQuery('visa_type', 'IN', visaTypes);
+        }
+        grStudent.query();
+        var affectedCount = grStudent.getRowCount();
 
-        gr.addQuery("active", true);
-
-        gr.query();
-
-        while (gr.next()) {
-
-            rules.push({
-
-                sys_id: gr.getUniqueValue(),
-
-                rule_name: gr.rule_name.toString(),
-
-                description: gr.description.toString(),
-
-                category: gr.category.toString(),
-
-                risk_weight: parseInt(gr.risk_weight, 10),
-
-                warning_days: parseInt(gr.warning_days, 10),
-
-                applicable_visa_types:
-                    gr.applicable_visa_types.toString(),
-
-                run_code: gr.run_code.toString()
-
-            });
-
+        // 2. AI Logic: Find pending cases requiring immediate attention
+        var pendingCases = 0;
+        while (grStudent.next()) {
+            var risk = grStudent.getValue('risk_level');
+            if (risk == 'High' || risk == 'Critical') {
+                pendingCases++;
+            }
         }
 
-        return rules;
+        // 3. AI Logic: Estimate Remediation Time (Average 3 hours per case)
+        var estimatedHours = pendingCases * 3;
 
+        // 4. Generate the exact sentence promised in your Hackathon PDF!
+        var aiSummary = "There are " + affectedCount + " affected students; " +
+                        "there are " + pendingCases + " pending cases requiring immediate attention; " +
+                        "estimated time for remediation – " + estimatedHours + " advisor hours.";
+
+        // 5. Save everything to the Policy Record
+        grPolicy.affected_student_count = affectedCount;
+        grPolicy.description = aiSummary;
+        grPolicy.status = 'Analyzed';
+        grPolicy.update();
+
+        return aiSummary;
+    },
+
+    getActiveRules: function () {
+        var rules = [];
+        var gr = new GlideRecord("x_snc_sentinel_ai_regulatory_rules_engine");
+        gr.addQuery("active", true);
+        gr.query();
+        while (gr.next()) {
+            rules.push({
+                sys_id: gr.getUniqueValue(),
+                rule_name: gr.rule_name.toString(),
+                description: gr.description.toString(),
+                category: gr.category.toString(),
+                risk_weight: parseInt(gr.risk_weight, 10),
+                warning_days: parseInt(gr.warning_days, 10),
+                applicable_visa_types: gr.applicable_visa_types.toString(),
+                run_code: gr.run_code.toString()
+            });
+        }
+        return rules;
     },
 
     getRuleByCategory: function (category) {
-
         var result = [];
-
         var rules = this.getActiveRules();
-
         for (var i = 0; i < rules.length; i++) {
-
             if (rules[i].category == category) {
-
                 result.push(rules[i]);
-
             }
-
         }
-
         return result;
-
     },
 
     getTotalRiskWeight: function () {
-
         var total = 0;
-
         var rules = this.getActiveRules();
-
         for (var i = 0; i < rules.length; i++) {
-
             total += rules[i].risk_weight;
-
         }
-
         return total;
-
     },
 
     type: "SentinelPolicyAnalyzer"
-
-};]]></script>
+};
+]]></script>
         <sys_class_name>sys_script_include</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-08-04 00:55:59</sys_created_on>
         <sys_id>f2499b6cf5ea43107f44beb3fa880676</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name>SentinelPolicyAnalyzer</sys_name>
         <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
         <sys_policy>read</sys_policy>
         <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
         <sys_update_name>sys_script_include_f2499b6cf5ea43107f44beb3fa880676</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-08-04 00:55:59</sys_updated_on>
+        <sys_updated_on>2026-08-09 21:02:31</sys_updated_on>
     </sys_script_include>
 </record_update>

@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function() {  /* widget controller */  var c = this;};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.quick-actions-section {
+  margin-top: 24px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0;
+}
+
+.section-desc {
+  font-size: 13px;
+  color: #64748B;
+  margin-top: 4px;
+  margin-bottom: 20px;
+}
+
+.actions-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.action-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+  display: flex;
+  flex-direction: column;
+}
+
+.action-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  margin-bottom: 16px;
+}
+
+.blue-bg { background: #EFF6FF; }
+.green-bg { background: #ECFDF5; }
+.orange-bg { background: #FFFBEB; }
+.purple-bg { background: #F3E8FF; }
+
+.action-card h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 6px 0;
+}
+
+.action-card p {
+  font-size: 12px;
+  color: #64748B;
+  margin: 0 0 20px 0;
+  flex-grow: 1;
+}
+
+.btn-action {
+  display: block;
+  text-align: center;
+  padding: 10px 16px;
+  border-radius: 10px;
+  color: #FFFFFF !important;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: opacity 0.2s ease;
+}
+
+.btn-action:hover { opacity: 0.9; }
+
+.blue-btn { background: #2563EB; }
+.green-btn { background: #10B981; }
+.orange-btn { background: #D97706; }
+.purple-btn { background: #7C3AED; }
+</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>sentinel_quick_actions</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {  }]]></link>
+        <name>Sentinel Quick Actions</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+  var userID = gs.getUserID();
+  
+  // 1. DYNAMIC ONBOARDING CHECK: Does this user have a student profile?
+  var grStudent = new GlideRecord('x_snc_sentinel_ai_international_student');
+  grStudent.addQuery('user', userID);
+  grStudent.query();
+  
+  if (!grStudent.next()) {
+    data.hasProfile = false;
+    return; 
+  }
+  
+  data.hasProfile = true;
+  var studentSysId = grStudent.getUniqueValue();
+  
+  data.optSysId = '';
+  data.travelSysId = '';
+  data.extensionSysId = '';
+  data.onboardingSysId = '';
+  data.parentToken = '';
+
+  var grCat = new GlideRecord('sc_cat_item');
+  grCat.addQuery('active', true);
+  grCat.query();
+  while (grCat.next()) {
+    var name = grCat.getValue('name');
+    if (name.indexOf('Copy') !== -1) continue;
+
+    if (name.indexOf('OPT') !== -1) data.optSysId = grCat.getUniqueValue();
+    if (name.indexOf('Travel') !== -1) data.travelSysId = grCat.getUniqueValue();
+    if (name.indexOf('Extension') !== -1) data.extensionSysId = grCat.getUniqueValue();
+    if (name.indexOf('Onboarding') !== -1) data.onboardingSysId = grCat.getUniqueValue();
+  }
+
+  // Auto-fetch OR Auto-create logged in student's Parent Link token!
+  var grLink = new GlideRecord('x_snc_sentinel_ai_parent_sponsor_transparency_link');
+  grLink.addQuery('student', studentSysId);
+  grLink.query();
+  
+  if (grLink.next()) {
+    data.parentToken = grLink.getValue('access_token') || grLink.getValue('token') || studentSysId;
+  } else {
+    // Auto-create missing transparency link record
+    grLink.initialize();
+    grLink.student = studentSysId;
+    var newToken = 'PAR-' + studentSysId;
+    grLink.access_token = newToken;
+    grLink.insert();
+    data.parentToken = newToken;
+  }
+})();
+]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-05 16:44:41</sys_created_on>
+        <sys_id>171cbb0dcda643107f44acc3c2fbb512</sys_id>
+        <sys_mod_count>21</sys_mod_count>
+        <sys_name>Sentinel Quick Actions</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sp_widget_171cbb0dcda643107f44acc3c2fbb512</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:32:54</sys_updated_on>
+        <template><![CDATA[<div ng-if="data.hasProfile">
+<div class="quick-actions-section">
+  <h2 class="section-title">Quick Actions</h2>
+  <p class="section-desc">Apply for visa services, request travel signatures, schedule advisor meetings, and manage immigration requests from one place.</p>
+  
+  <div class="actions-grid">
+    
+    <!-- Action 1: OPT / CPT -->
+<div class="action-card">
+  <div class="action-icon blue-bg">]]>📝<![CDATA[</div>
+  <h3>Apply for OPT / CPT</h3>
+  <p>Submit Work Authorization request (OPT/CPT).</p>
+  <a ng-href="?id=sc_cat_item&sys_id={{data.optSysId}}" class="btn-action blue-btn">Start Request ➔</a>
+</div>
+
+
+    <!-- Action 2: Travel Signature -->
+    <div class="action-card">
+      <div class="action-icon green-bg">✈️</div>
+      <h3>Travel Signature</h3>
+      <p>Request authorization before travel.</p>
+      <a ng-href="?id=sc_cat_item&sys_id={{data.travelSysId}}" class="btn-action green-btn">Request Signature ➔</a>
+    </div>
+
+    <!-- Action 3: I-20 Extension -->
+    <div class="action-card">
+      <div class="action-icon orange-bg">]]>📄<![CDATA[</div>
+      <h3>I-20 Extension</h3>
+      <p>Extend your program duration.</p>
+      <a ng-href="?id=sc_cat_item&sys_id={{data.extensionSysId}}" class="btn-action orange-btn">Apply Extension ➔</a>
+    </div>
+
+    <!-- Action 4: Upload Document -->
+    <div class="action-card">
+      <div class="action-icon purple-bg">]]>📤<![CDATA[</div>
+      <h3>Upload Document</h3>
+      <p>Upload passport, visa, or I-94.</p>
+     	<a href="?id=sc_cat_item&sys_id=32021e3a316a43107f440ff4b7163e0d" class="btn-action purple-btn">Upload File ➔</a>
+    </div>
+    
+    <!-- Action 5: Update Profile -->
+    <div class="action-card">
+      <div class="action-icon blue-bg">]]>👤<![CDATA[</div>
+      <h3>My Profile</h3>
+      <p>Update visa profile, SEVIS ID, or contact details.</p>
+      <a ng-href="?id=sc_cat_item&sys_id={{data.onboardingSysId}}" class="btn-action blue-btn">Update Profile ➔</a>
+    </div>
+
+    <!-- Action 6: Parent Share Link -->
+    <div class="action-card">
+      <div class="action-icon green-bg">]]>👨<![CDATA[‍]]>👩<![CDATA[‍]]>👦<![CDATA[</div>
+      <h3>Parent Share Link</h3>
+      <p>Share FERPA-compliant status link with parents abroad.</p>
+      <a ng-href="?id=parent_status&token={{data.parentToken}}" target="_blank" class="btn-action green-btn">
+        Share Link ➔
+      </a>
+    </div>
+
+  </div>
+</div>
+</div>
+]]></template>
+    </sp_widget>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>171cbb0dcda643107f44acc3c2fbb512</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-05 16:44:41</sys_created_on>
+        <sys_id>5b1cbb0dcda643107f44acc3c2fbb515</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-05 16:44:41</sys_updated_on>
+        <table>sp_widget</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>

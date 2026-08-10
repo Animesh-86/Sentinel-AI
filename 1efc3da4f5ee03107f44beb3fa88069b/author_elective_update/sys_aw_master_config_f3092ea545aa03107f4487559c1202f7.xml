@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_aw_master_config">
+    <sys_aw_master_config action="DELETE">
+        <active>true</active>
+        <brand_color>#0F62FE</brand_color>
+        <compiled_page display_value="Workspace Core">b70867ad0f603300bb57f4a1ff767e15</compiled_page>
+        <compiled_page_registry/>
+        <description>Advisor workspace for Sentinel AI International Student Services.</description>
+        <global_search display_value="Now Experience Search Configuration">0f8b85d0c7922010099a308dc7c2606a</global_search>
+        <global_search_data display_value="Now Experience Search Configuration">c861cea2c7022010099a308dc7c26041</global_search_data>
+        <hide_search_results_count>false</hide_search_results_count>
+        <name>Sentinel AI Advisor Workspace </name>
+        <navigation_type>tab</navigation_type>
+        <notifications_enabled>false</notifications_enabled>
+        <primary_color>#198038</primary_color>
+        <search_enabled>false</search_enabled>
+        <show_search_result_redaction_warning>false</show_search_result_redaction_warning>
+        <sys_class_name>sys_aw_master_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 00:04:21</sys_created_on>
+        <sys_id>f3092ea545aa03107f4487559c1202f7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Sentinel AI Advisor Workspace </sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_aw_master_config_f3092ea545aa03107f4487559c1202f7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 00:04:21</sys_updated_on>
+        <user_preference_controls_enabled>true</user_preference_controls_enabled>
+        <workspace_logo/>
+        <workspace_url>sentinel-advisor</workspace_url>
+    </sys_aw_master_config>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sys_aw_master_config_f3092ea545aa03107f4487559c1202f7</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_aw_master_config"><sys_aw_master_config action="INSERT_OR_UPDATE"><active>true</active><brand_color>#0F62FE</brand_color><compiled_page display_value="Workspace Core">b70867ad0f603300bb57f4a1ff767e15</compiled_page><compiled_page_registry/><description>Advisor workspace for Sentinel AI International Student Services.</description><global_search display_value="Now Experience Search Configuration">0f8b85d0c7922010099a308dc7c2606a</global_search><global_search_data display_value="Now Experience Search Configuration">c861cea2c7022010099a308dc7c26041</global_search_data><hide_search_results_count>false</hide_search_results_count><name>Sentinel AI Advisor Workspace </name><navigation_type>tab</navigation_type><notifications_enabled>false</notifications_enabled><primary_color>#198038</primary_color><search_enabled>false</search_enabled><show_search_result_redaction_warning>false</show_search_result_redaction_warning><sys_class_name>sys_aw_master_config</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-07 00:04:21</sys_created_on><sys_id>f3092ea545aa03107f4487559c1202f7</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Sentinel AI Advisor Workspace </sys_name><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sys_aw_master_config_f3092ea545aa03107f4487559c1202f7</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-07 00:04:21</sys_updated_on><user_preference_controls_enabled>true</user_preference_controls_enabled><workspace_logo/><workspace_url>sentinel-advisor</workspace_url></sys_aw_master_config></record_update>]]></payload>
+        <payload_hash>1070549194</payload_hash>
+        <record_name>Sentinel AI Advisor Workspace </record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 00:22:14</sys_created_on>
+        <sys_id>d36eaa6145ea03107f4487559c1202d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fd9995b7d0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 00:22:14</sys_updated_on>
+        <type>Workspace</type>
+        <update_guid>6d5aaa69a4aa0310adf2bc73d09f77bd</update_guid>
+        <update_guid_history>6d5aaa69a4aa0310adf2bc73d09f77bd:1868904885,6d5aaa69a4aa0310adf2bc73d09f77bd:1868904885</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 00:22:14</sys_created_on>
+        <sys_db_object display_value="" name="sys_aw_master_config">sys_aw_master_config</sys_db_object>
+        <sys_id>386f6063b2284cd0b3189b75d5601d29</sys_id>
+        <sys_metadata>f3092ea545aa03107f4487559c1202f7</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Sentinel AI Advisor Workspace </sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sys_aw_master_config_f3092ea545aa03107f4487559c1202f7</sys_update_name>
+        <sys_update_version display_value="sys_aw_master_config_f3092ea545aa03107f4487559c1202f7">d36eaa6145ea03107f4487559c1202d2</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 00:22:14</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

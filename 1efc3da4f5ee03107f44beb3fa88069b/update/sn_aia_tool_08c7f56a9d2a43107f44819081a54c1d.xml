@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_tool">
+    <sn_aia_tool action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description>Runs the Sentinel Risk Engine algorithm to calculate a student's Immigration Health Score (0-100) based on visa status, document validity, and deadline proximity.</description>
+        <input_schema>[{"name":"student_sys_id","description":"The sys_id of the student record","mandatory":false}]</input_schema>
+        <name>Calculate Immigration Risk Score</name>
+        <record_type>custom</record_type>
+        <script><![CDATA[(function execute(inputs, outputs) {
+    var engine = new x_snc_sentinel_ai.SentinelRiskEngine();
+    var result = engine.calculateScore(inputs.student_sys_id);
+    outputs.health_score = result;
+})(inputs, outputs);
+]]></script>
+        <sys_class_name>sn_aia_tool</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-09 22:57:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>08c7f56a9d2a43107f44819081a54c1d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Calculate Immigration Risk Score</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sn_aia_tool_08c7f56a9d2a43107f44819081a54c1d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-09 22:57:16</sys_updated_on>
+        <target_document/>
+        <target_document_table>sn_aia_tool</target_document_table>
+        <type>script</type>
+    </sn_aia_tool>
+</record_update>

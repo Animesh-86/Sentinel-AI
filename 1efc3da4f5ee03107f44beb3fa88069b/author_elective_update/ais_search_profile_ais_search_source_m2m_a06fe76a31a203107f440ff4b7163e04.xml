@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_search_source_m2m">
+    <ais_search_profile_ais_search_source_m2m action="DELETE">
+        <exclude_attachments_in_now_assist_genius_results>false</exclude_attachments_in_now_assist_genius_results>
+        <exclude_in_now_assist_genius_results>false</exclude_in_now_assist_genius_results>
+        <exclude_in_regular_search>true</exclude_in_regular_search>
+        <profile display_value="Sentinel Assistant Primary">4c6fa76a31a203107f440ff4b7163e6e</profile>
+        <search_source display_value="AI Agent Use Case">80b98b7c0b74121051c940976877b2d8</search_source>
+        <sys_class_name>ais_search_profile_ais_search_source_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 07:39:57</sys_created_on>
+        <sys_id>a06fe76a31a203107f440ff4b7163e04</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Sentinel Assistant Primary.AI Agent Use Case</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>ais_search_profile_ais_search_source_m2m_a06fe76a31a203107f440ff4b7163e04</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 07:39:57</sys_updated_on>
+    </ais_search_profile_ais_search_source_m2m>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>ais_search_profile_ais_search_source_m2m_a06fe76a31a203107f440ff4b7163e04</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_search_source_m2m"><ais_search_profile_ais_search_source_m2m action="INSERT_OR_UPDATE"><exclude_attachments_in_now_assist_genius_results>false</exclude_attachments_in_now_assist_genius_results><exclude_in_now_assist_genius_results>false</exclude_in_now_assist_genius_results><exclude_in_regular_search>true</exclude_in_regular_search><profile display_value="Sentinel Assistant Primary">4c6fa76a31a203107f440ff4b7163e6e</profile><search_source display_value="AI Agent Use Case">80b98b7c0b74121051c940976877b2d8</search_source><sys_class_name>ais_search_profile_ais_search_source_m2m</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-10 07:39:57</sys_created_on><sys_id>a06fe76a31a203107f440ff4b7163e04</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Sentinel Assistant Primary.AI Agent Use Case</sys_name><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>ais_search_profile_ais_search_source_m2m_a06fe76a31a203107f440ff4b7163e04</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-10 07:39:57</sys_updated_on></ais_search_profile_ais_search_source_m2m></record_update>]]></payload>
+        <payload_hash>1054733430</payload_hash>
+        <record_name>Sentinel Assistant Primary.AI Agent Use Case</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 07:39:57</sys_created_on>
+        <sys_id>e06fe76a31a203107f440ff4b7163e0a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fea9d2e3a0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 07:39:57</sys_updated_on>
+        <type>AI Search Search Profile Search Source M</type>
+        <update_guid>e46fe76ab7a20310d3be8cc388a95709</update_guid>
+        <update_guid_history>e46fe76ab7a20310d3be8cc388a95709:1054733430</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Sentinel Assistant Primary.AI Agent Use Case">adef2baa31a203107f440ff4b7163edb</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 07:42:12</sys_created_on>
+        <sys_db_object display_value="" name="ais_search_profile_ais_search_source_m2m">ais_search_profile_ais_search_source_m2m</sys_db_object>
+        <sys_id>07c5615da78b48689b7ce778ec5cbdc4</sys_id>
+        <sys_metadata>a06fe76a31a203107f440ff4b7163e04</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Sentinel Assistant Primary.AI Agent Use Case</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>ais_search_profile_ais_search_source_m2m_a06fe76a31a203107f440ff4b7163e04</sys_update_name>
+        <sys_update_version display_value="ais_search_profile_ais_search_source_m2m_a06fe76a31a203107f440ff4b7163e04">e06fe76a31a203107f440ff4b7163e0a</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 07:42:12</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

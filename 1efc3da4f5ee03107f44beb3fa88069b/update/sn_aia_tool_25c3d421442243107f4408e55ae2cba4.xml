@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_tool">
+    <sn_aia_tool action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description>Sends a personalized email notification to a student requesting a specific missing document, and schedules a 48-hour follow-up deadline. Use this after Check Missing Documents identifies a gap and you need to notify the student.</description>
+        <input_schema>[{"name":"student_sys_id","description":"Sys ID of the student to notify","mandatory":false},{"name":"missing_doc_type","description":"The type of document that is missing (e.g., \"Employment Letter\", \"I-20\")","mandatory":false}]</input_schema>
+        <name>Send Document Request</name>
+        <record_type>custom</record_type>
+        <script><![CDATA[(function execute(input, output) {
+    var studentId = input.student_sys_id;
+    var docType = input.missing_doc_type;
+    
+    var student = new GlideRecordSecure('x_snt_student');
+    if (!student.get(studentId)) {
+        output.result = "Student not found";
+        return;
+    }
+    
+    var studentEmail = student.getValue('email');
+    var studentName = student.getValue('name');
+    
+    // Generate and send notification (adjust event name to match your Notification setup)
+    gs.eventQueue('sentinel.document.request', student, docType, studentEmail);
+    
+    // Create follow-up deadline (48 hours)
+    var deadline = new GlideRecordSecure('x_snt_deadline');
+    deadline.initialize();
+    deadline.student = studentId;
+    deadline.deadline_type = 'Follow-Up';
+    deadline.due_date = new GlideDateTime();
+    deadline.due_date.addDaysUTC(2); // 48 hours
+    deadline.status = 'Upcoming';
+    deadline.insert();
+    
+    // Log the agent action
+    var log = new GlideRecordSecure('x_snt_agent_action_log');
+    log.initialize();
+    log.agent_name = 'Compliance Agent';
+    log.action_type = 'Document Request Sent';
+    log.confidence = 0.92;
+    log.reasoning = 'Missing ' + docType + ' for application';
+    log.status = 'Completed';
+    log.student = studentId;
+    log.insert();
+    
+    output.result = 'Document request sent to ' + studentName + ' for ' + docType;
+    output.email_sent_to = studentEmail;
+})(input, output);]]></script>
+        <sys_class_name>sn_aia_tool</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-06 13:06:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>25c3d421442243107f4408e55ae2cba4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Send Document Request</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sn_aia_tool_25c3d421442243107f4408e55ae2cba4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-06 13:06:32</sys_updated_on>
+        <target_document/>
+        <target_document_table>sn_aia_tool</target_document_table>
+        <type>script</type>
+    </sn_aia_tool>
+</record_update>

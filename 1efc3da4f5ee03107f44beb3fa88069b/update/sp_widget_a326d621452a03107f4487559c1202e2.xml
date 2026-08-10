@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function() {
+  /* widget controller */
+  var c = this;
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css>.recent-activity-section {&#13;
+  margin-top: 24px;&#13;
+  margin-bottom: 32px;&#13;
+}&#13;
+&#13;
+.section-title {&#13;
+  font-size: 20px;&#13;
+  font-weight: 800;&#13;
+  color: #0F172A;&#13;
+  margin: 0;&#13;
+}&#13;
+&#13;
+.section-desc {&#13;
+  font-size: 13px;&#13;
+  color: #64748B;&#13;
+  margin-top: 4px;&#13;
+  margin-bottom: 20px;&#13;
+}&#13;
+&#13;
+.activity-grid {&#13;
+  display: grid;&#13;
+  grid-template-columns: repeat(2, 1fr);&#13;
+  gap: 20px;&#13;
+}&#13;
+&#13;
+.activity-card {&#13;
+  background: #FFFFFF;&#13;
+  border: 1px solid #E2E8F0;&#13;
+  border-radius: 16px;&#13;
+  padding: 24px;&#13;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);&#13;
+}&#13;
+&#13;
+.card-header {&#13;
+  font-size: 16px;&#13;
+  font-weight: 700;&#13;
+  color: #0F172A;&#13;
+  padding-bottom: 14px;&#13;
+  border-bottom: 1px solid #F1F5F9;&#13;
+  margin-bottom: 16px;&#13;
+  display: flex;&#13;
+  align-items: center;&#13;
+  gap: 8px;&#13;
+}&#13;
+&#13;
+.header-icon {&#13;
+  font-size: 18px;&#13;
+}&#13;
+&#13;
+.activity-list {&#13;
+  display: flex;&#13;
+  flex-direction: column;&#13;
+  gap: 12px;&#13;
+}&#13;
+&#13;
+.activity-item {&#13;
+  display: flex;&#13;
+  align-items: center;&#13;
+  gap: 12px;&#13;
+  padding: 10px;&#13;
+  background: #F8FAFC;&#13;
+  border-radius: 10px;&#13;
+  border: 1px solid #F1F5F9;&#13;
+}&#13;
+&#13;
+.item-icon {&#13;
+  font-size: 20px;&#13;
+}&#13;
+&#13;
+.item-info {&#13;
+  flex-grow: 1;&#13;
+}&#13;
+&#13;
+.item-title {&#13;
+  font-size: 13px;&#13;
+  font-weight: 700;&#13;
+  color: #0F172A;&#13;
+}&#13;
+&#13;
+.item-date {&#13;
+  font-size: 11px;&#13;
+  color: #64748B;&#13;
+  margin-top: 2px;&#13;
+}&#13;
+&#13;
+.status-pill {&#13;
+  font-size: 11px;&#13;
+  font-weight: 700;&#13;
+  padding: 4px 10px;&#13;
+  border-radius: 12px;&#13;
+  background: #EFF6FF;&#13;
+  color: #2563EB;&#13;
+}&#13;
+&#13;
+.event-pill {&#13;
+  font-size: 11px;&#13;
+  font-weight: 700;&#13;
+  padding: 4px 10px;&#13;
+  border-radius: 12px;&#13;
+  background: #ECFDF5;&#13;
+  color: #10B981;&#13;
+}&#13;
+</css>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>sentinel_recent_activity</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>Sentinel Recent Activity</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+  var userID = gs.getUserID();
+  data.applications = [];
+
+  // Query ONLY catalog items in the Sentinel AI scope / category!
+  var grRitm = new GlideRecord('sc_req_item');
+  grRitm.addQuery('request.requested_for', userID);
+  
+  // Filter ONLY items created under Sentinel AI app scope or Sentinel category!
+  grRitm.addQuery('cat_item.sys_scope.name', 'CONTAINS', 'Sentinel')
+        .addOrCondition('cat_item.category.title', 'CONTAINS', 'Sentinel');
+        
+  grRitm.orderByDesc('sys_created_on');
+  grRitm.setLimit(5);
+  grRitm.query();
+
+  while (grRitm.next()) {
+    data.applications.push({
+      title: grRitm.getDisplayValue('cat_item') || "Immigration Request",
+      number: grRitm.getValue('number'),
+      date: grRitm.getDisplayValue('sys_created_on'),
+      stage: grRitm.getDisplayValue('stage') || "Submitted",
+      icon: "]]>📋<![CDATA["
+    });
+  }
+})();
+]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-06 22:36:54</sys_created_on>
+        <sys_id>a326d621452a03107f4487559c1202e2</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Sentinel Recent Activity</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sp_widget_a326d621452a03107f4487559c1202e2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-06 22:40:26</sys_updated_on>
+        <template><![CDATA[<div class="recent-activity-section">
+  <h2 class="section-title">Recent Activity</h2>
+  <p class="section-desc">Track your latest requests and upcoming compliance events.</p>
+
+  <div class="activity-grid">
+    
+    <!-- Left Card: Recent Applications -->
+    <div class="activity-card">
+      <div class="card-header">
+        <span class="header-icon">]]>📋<![CDATA[</span>
+        <span class="header-title">Recent Applications</span>
+      </div>
+      <div class="activity-list">
+        <div ng-repeat="app in data.applications" class="activity-item">
+          <span class="item-icon">{{app.icon}}</span>
+          <div class="item-info">
+            <div class="item-title">{{app.title}}</div>
+            <div class="item-date">{{app.date}}</div>
+          </div>
+          <span class="status-pill">{{app.stage}}</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Card: Upcoming Events -->
+    <div class="activity-card">
+      <div class="card-header">
+        <span class="header-icon">]]>📅<![CDATA[</span>
+        <span class="header-title">Upcoming Events</span>
+      </div>
+      <div class="activity-list">
+        <div ng-repeat="evt in data.events" class="activity-item">
+          <span class="item-icon">{{evt.icon}}</span>
+          <div class="item-info">
+            <div class="item-title">{{evt.title}}</div>
+            <div class="item-date">{{evt.date}}</div>
+          </div>
+          <span class="event-pill">Upcoming</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+]]></template>
+    </sp_widget>
+</record_update>

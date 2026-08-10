@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn">
+    <sys_rest_message_fn action="INSERT_OR_UPDATE">
+        <authentication_type>inherit_from_parent</authentication_type>
+        <basic_auth_password/>
+        <basic_auth_profile/>
+        <basic_auth_user/>
+        <content>{&#13;
+  "urlSource": "${document_url}"&#13;
+}&#13;
+</content>
+        <function_name>AnalyzeDocument</function_name>
+        <http_method>post</http_method>
+        <lock>false</lock>
+        <oauth2_profile/>
+        <protocol_name/>
+        <qualified_name>Azure Document Intelligence OCR [ AnalyzeDocument ]</qualified_name>
+        <rest_endpoint>https://sentinel-ocr-api.cognitiveservices.azure.com/formrecognizer/documentModels/prebuilt-idDocument:analyze?api-version=2023-07-31</rest_endpoint>
+        <rest_message display_value="Azure Document Intelligence OCR">798cf5f545e683107f4487559c12023f</rest_message>
+        <sys_class_name>sys_rest_message_fn</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 15:34:23</sys_created_on>
+        <sys_id>7dfe3df945e683107f4487559c1202e8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AnalyzeDocument</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_rest_message_fn_7dfe3df945e683107f4487559c1202e8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 15:34:23</sys_updated_on>
+        <use_auth_mid_server/>
+        <use_basic_auth>false</use_basic_auth>
+        <use_mid_server/>
+        <use_mutual_auth>false</use_mutual_auth>
+    </sys_rest_message_fn>
+</record_update>

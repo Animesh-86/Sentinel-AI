@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_write_back_action_item">
+    <sys_sg_write_back_action_item action="INSERT_OR_UPDATE">
+        <attach_in_activity_stream/>
+        <description>Create a request to extend the student's work authorization.</description>
+        <execution_script/>
+        <name>Request Extension</name>
+        <parameter_screen display_value="Request Extension Form">a66daeb6316e43107f440ff4b7163e51</parameter_screen>
+        <query_condition/>
+        <sys_class_name>sys_sg_write_back_action_item</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 21:30:13</sys_created_on>
+        <sys_id>ea6daeb6316e43107f440ff4b7163e56</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Request Extension</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_sg_write_back_action_item_ea6daeb6316e43107f440ff4b7163e56</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:30:13</sys_updated_on>
+        <table>x_snc_sentinel_ai_work_authorization_opt_cpt</table>
+        <template>student=ea2b9efe31aa43107f440ff4b7163e74^authorization_type=stem_opt_extension^status=submitted^EQ</template>
+        <type>new</type>
+        <use_current_record_as_condition>true</use_current_record_as_condition>
+        <use_fields_for_ref_lookup>false</use_fields_for_ref_lookup>
+    </sys_sg_write_back_action_item>
+    <sys_translated_text action="delete_multiple" query="documentkey=ea6daeb6316e43107f440ff4b7163e56"/>
+</record_update>

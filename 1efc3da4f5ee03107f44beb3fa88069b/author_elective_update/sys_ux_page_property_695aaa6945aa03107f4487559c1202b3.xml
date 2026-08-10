@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description>Exclude/include user preferences in workspace chrome.</description>
+        <name>ws_active_user_pref</name>
+        <page display_value="Sentinel AI Advisor Workspace ">a15a2a6945aa03107f4487559c12026b</page>
+        <required_translations/>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 00:04:21</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>695aaa6945aa03107f4487559c1202b3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ws_active_user_pref</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_ux_page_property_695aaa6945aa03107f4487559c1202b3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 00:04:21</sys_updated_on>
+        <type>boolean</type>
+        <unique_name>x_snc_sentinel_ai.a15a2a6945aa03107f4487559c12026b.root.global.ws_active_user_pref</unique_name>
+        <value>true</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="DELETE" query="documentkey=695aaa6945aa03107f4487559c1202b3"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sys_ux_page_property_695aaa6945aa03107f4487559c1202b3</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description>Exclude/include user preferences in workspace chrome.</description><name>ws_active_user_pref</name><page display_value="Sentinel AI Advisor Workspace ">a15a2a6945aa03107f4487559c12026b</page><required_translations/><route/><suffix/><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-07 00:04:21</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>695aaa6945aa03107f4487559c1202b3</sys_id><sys_mod_count>0</sys_mod_count><sys_name>ws_active_user_pref</sys_name><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sys_ux_page_property_695aaa6945aa03107f4487559c1202b3</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-07 00:04:21</sys_updated_on><type>boolean</type><unique_name>x_snc_sentinel_ai.a15a2a6945aa03107f4487559c12026b.root.global.ws_active_user_pref</unique_name><value>true</value></sys_ux_page_property><sys_translated_text action="delete_multiple" query="documentkey=695aaa6945aa03107f4487559c1202b3"/></record_update>]]></payload>
+        <payload_hash>-1706093889</payload_hash>
+        <record_name>ws_active_user_pref</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 00:04:21</sys_created_on>
+        <sys_id>255aaa6945aa03107f4487559c1202b6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fd988fe420000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 00:04:21</sys_updated_on>
+        <type>UX Page Property</type>
+        <update_guid>a55aaa691caa03107c2b945c5f8e49b5</update_guid>
+        <update_guid_history>a55aaa691caa03107c2b945c5f8e49b5:-1706093889</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 00:22:13</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>12ad3787093846f3820201761394bcc9</sys_id>
+        <sys_metadata>695aaa6945aa03107f4487559c1202b3</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ws_active_user_pref</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_695aaa6945aa03107f4487559c1202b3</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_695aaa6945aa03107f4487559c1202b3">255aaa6945aa03107f4487559c1202b6</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 00:22:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

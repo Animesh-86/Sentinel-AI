@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_agent_access_role_configuration">
+    <sys_agent_access_role_configuration action="DELETE">
+        <action>limit_to_roles</action>
+        <agent>6e5335ae9de643107f44819081a54cfb</agent>
+        <agent_table>sn_aia_agent</agent_table>
+        <allow_all_session_roles>false</allow_all_session_roles>
+        <description/>
+        <name>6e5335ae9de643107f44819081a54cfb</name>
+        <role_list>public</role_list>
+        <sys_class_name>sys_agent_access_role_configuration</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-09 23:00:56</sys_created_on>
+        <sys_id>fd9879aa9d2a43107f44819081a54c31</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>6e5335ae9de643107f44819081a54cfb</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_agent_access_role_configuration_fd9879aa9d2a43107f44819081a54c31</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-09 23:00:56</sys_updated_on>
+    </sys_agent_access_role_configuration>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sys_agent_access_role_configuration_fd9879aa9d2a43107f44819081a54c31</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_agent_access_role_configuration"><sys_agent_access_role_configuration action="INSERT_OR_UPDATE"><action>limit_to_roles</action><agent>6e5335ae9de643107f44819081a54cfb</agent><agent_table>sn_aia_agent</agent_table><allow_all_session_roles>false</allow_all_session_roles><description/><name>6e5335ae9de643107f44819081a54cfb</name><role_list>public</role_list><sys_class_name>sys_agent_access_role_configuration</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-09 23:00:56</sys_created_on><sys_id>fd9879aa9d2a43107f44819081a54c31</sys_id><sys_mod_count>0</sys_mod_count><sys_name>6e5335ae9de643107f44819081a54cfb</sys_name><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sys_agent_access_role_configuration_fd9879aa9d2a43107f44819081a54c31</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-09 23:00:56</sys_updated_on></sys_agent_access_role_configuration></record_update>]]></payload>
+        <payload_hash>585133539</payload_hash>
+        <record_name>6e5335ae9de643107f44819081a54cfb</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-09 23:00:56</sys_created_on>
+        <sys_id>b198b1ea9d2a43107f44819081a54c41</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fe8c203f50000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-09 23:00:56</sys_updated_on>
+        <type>Agent Access Role Configuration</type>
+        <update_guid>7198b1ea3a2a43105c3117fc118b1840</update_guid>
+        <update_guid_history>7198b1ea3a2a43105c3117fc118b1840:585133539</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 11:32:44</sys_created_on>
+        <sys_db_object display_value="" name="sys_agent_access_role_configuration">sys_agent_access_role_configuration</sys_db_object>
+        <sys_id>0771dcbada36431c8069e84d99d1f104</sys_id>
+        <sys_metadata>fd9879aa9d2a43107f44819081a54c31</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>6e5335ae9de643107f44819081a54cfb</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sys_agent_access_role_configuration_fd9879aa9d2a43107f44819081a54c31</sys_update_name>
+        <sys_update_version display_value="sys_agent_access_role_configuration_fd9879aa9d2a43107f44819081a54c31">b198b1ea9d2a43107f44819081a54c41</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 11:32:44</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_now_assist_deployment_group">
+    <sys_now_assist_deployment_group action="DELETE">
+        <primary_deployment_id display_value="Now Assist in Virtual Agent - 1">0d0fefe631a203107f440ff4b7163e74</primary_deployment_id>
+        <secondary_deployment_id display_value="Now Assist in Virtual Agent (default)">fa46d11b772131101b53c5ed3c5a99c5</secondary_deployment_id>
+        <sys_class_name>sys_now_assist_deployment_group</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 07:39:54</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>7b5fa76a31a203107f440ff4b7163e57</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_now_assist_deployment_group_7b5fa76a31a203107f440ff4b7163e57</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 07:39:54</sys_updated_on>
+    </sys_now_assist_deployment_group>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sys_now_assist_deployment_group_7b5fa76a31a203107f440ff4b7163e57</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_now_assist_deployment_group"><sys_now_assist_deployment_group action="INSERT_OR_UPDATE"><primary_deployment_id display_value="Now Assist in Virtual Agent - 1">0d0fefe631a203107f440ff4b7163e74</primary_deployment_id><secondary_deployment_id display_value="Now Assist in Virtual Agent (default)">fa46d11b772131101b53c5ed3c5a99c5</secondary_deployment_id><sys_class_name>sys_now_assist_deployment_group</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-10 07:39:54</sys_created_on><sys_domain>global</sys_domain><sys_id>7b5fa76a31a203107f440ff4b7163e57</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sys_now_assist_deployment_group_7b5fa76a31a203107f440ff4b7163e57</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-10 07:39:54</sys_updated_on></sys_now_assist_deployment_group></record_update>]]></payload>
+        <payload_hash>-977461369</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 07:39:55</sys_created_on>
+        <sys_id>406fa76a31a203107f440ff4b7163e6e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fea9d24f80000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 07:39:55</sys_updated_on>
+        <type>Deployment Hierarchy</type>
+        <update_guid>446fa76a58a203101b83285cbf10506d</update_guid>
+        <update_guid_history>446fa76a58a203101b83285cbf10506d:-977461369</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 11:40:26</sys_created_on>
+        <sys_db_object display_value="" name="sys_now_assist_deployment_group">sys_now_assist_deployment_group</sys_db_object>
+        <sys_id>350f579fe4cf48dfb2bec2408f77e8e9</sys_id>
+        <sys_metadata>7b5fa76a31a203107f440ff4b7163e57</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sys_now_assist_deployment_group_7b5fa76a31a203107f440ff4b7163e57</sys_update_name>
+        <sys_update_version display_value="sys_now_assist_deployment_group_7b5fa76a31a203107f440ff4b7163e57">406fa76a31a203107f440ff4b7163e6e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 11:40:26</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

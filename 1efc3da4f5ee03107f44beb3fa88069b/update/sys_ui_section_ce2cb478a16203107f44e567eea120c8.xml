@@ -4,13 +4,13 @@
             <element>12M.x_snc_sentinel_ai_international_student.x_snc_sentinel_ai_visa_record.student</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-08-04 09:47:46</sys_created_on>
-            <sys_id>d61359bca12603107f44e567eea12005</sys_id>
+            <sys_created_on>2026-08-06 20:43:53</sys_created_on>
+            <sys_id>057cb169452603107f4487559c12024e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Information " display_value="Information " name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">ce2cb478a16203107f44e567eea120c8</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-08-04 09:47:46</sys_updated_on>
+            <sys_updated_on>2026-08-06 20:43:53</sys_updated_on>
             <sys_user/>
             <type>list</type>
         </sys_ui_element>
@@ -18,13 +18,13 @@
             <element>12M.x_snc_sentinel_ai_international_student.x_snc_sentinel_ai_passport_with_mrz.student</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-08-04 09:47:46</sys_created_on>
-            <sys_id>921359bca12603107f44e567eea12006</sys_id>
+            <sys_created_on>2026-08-06 20:43:53</sys_created_on>
+            <sys_id>cd7cb169452603107f4487559c12024e</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Information " display_value="Information " name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">ce2cb478a16203107f44e567eea120c8</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-08-04 09:47:46</sys_updated_on>
+            <sys_updated_on>2026-08-06 20:43:53</sys_updated_on>
             <sys_user/>
             <type>list</type>
         </sys_ui_element>
@@ -32,13 +32,13 @@
             <element>REL.x_snc_sentinel_ai_international_student.REL:09e81282876120106e337f9719cb0b39</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-08-04 09:47:46</sys_created_on>
-            <sys_id>5e1359bca12603107f44e567eea12006</sys_id>
+            <sys_created_on>2026-08-06 20:43:54</sys_created_on>
+            <sys_id>897cb169452603107f4487559c12024f</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Information " display_value="Information " name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">ce2cb478a16203107f44e567eea120c8</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-08-04 09:47:46</sys_updated_on>
+            <sys_updated_on>2026-08-06 20:43:54</sys_updated_on>
             <sys_user/>
             <type>list</type>
         </sys_ui_element>
@@ -46,13 +46,13 @@
             <element>12M.x_snc_sentinel_ai_international_student.x_snc_sentinel_ai_work_authorization_opt_cpt.student</element>
             <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-08-04 09:47:46</sys_created_on>
-            <sys_id>1a1359bca12603107f44e567eea12007</sys_id>
+            <sys_created_on>2026-08-06 20:43:54</sys_created_on>
+            <sys_id>457cb169452603107f4487559c120250</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Information " display_value="Information " name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">ce2cb478a16203107f44e567eea120c8</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-08-04 09:47:46</sys_updated_on>
+            <sys_updated_on>2026-08-06 20:43:54</sys_updated_on>
             <sys_user/>
             <type>list</type>
         </sys_ui_element>
@@ -60,13 +60,13 @@
             <element>12M.x_snc_sentinel_ai_international_student.x_snc_sentinel_ai_deadline_tracking.student</element>
             <position>4</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-08-04 09:47:46</sys_created_on>
-            <sys_id>d21359bca12603107f44e567eea12008</sys_id>
+            <sys_created_on>2026-08-06 20:43:54</sys_created_on>
+            <sys_id>017cb169452603107f4487559c120251</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Information " display_value="Information " name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">ce2cb478a16203107f44e567eea120c8</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-08-04 09:47:46</sys_updated_on>
+            <sys_updated_on>2026-08-06 20:43:54</sys_updated_on>
             <sys_user/>
             <type>list</type>
         </sys_ui_element>
@@ -74,13 +74,13 @@
             <element>12M.x_snc_sentinel_ai_international_student.x_snc_sentinel_ai_risk_score_history.student</element>
             <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-08-04 09:47:46</sys_created_on>
-            <sys_id>9e1359bca12603107f44e567eea12008</sys_id>
+            <sys_created_on>2026-08-06 20:43:54</sys_created_on>
+            <sys_id>c97cb169452603107f4487559c120251</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Information " display_value="Information " name="x_snc_sentinel_ai_international_student" sys_domain="global" view="Default view">ce2cb478a16203107f44e567eea120c8</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-08-04 09:47:46</sys_updated_on>
+            <sys_updated_on>2026-08-06 20:43:54</sys_updated_on>
             <sys_user/>
             <type>list</type>
         </sys_ui_element>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
+    <sys_user_role_contains action="INSERT_OR_UPDATE">
+        <contains display_value="x_snc_sentinel_ai.advisor_dso_staff_user" name="x_snc_sentinel_ai.advisor_dso_staff_user">bbbdf128f5ee03107f44beb3fa880646</contains>
+        <role display_value="x_snc_sentinel_ai.sentinel_advisor" name="x_snc_sentinel_ai.sentinel_advisor">9efc3da4f5ee03107f44beb3fa8806cc</role>
+        <sys_class_name>sys_user_role_contains</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-09 18:39:26</sys_created_on>
+        <sys_id>cfbcb0a69d2243107f44819081a54cdb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_sentinel_ai.advisor_dso_staff_user.x_snc_sentinel_ai.sentinel_advisor</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_user_role_contains_cfbcb0a69d2243107f44819081a54cdb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-09 18:39:26</sys_updated_on>
+    </sys_user_role_contains>
+</record_update>

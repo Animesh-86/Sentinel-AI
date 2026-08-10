@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent_tool_m2m">
+    <sn_aia_agent_tool_m2m action="DELETE">
+        <active>true</active>
+        <agent display_value="Sentinel Compliance Agentss">b15d2a11446203107f4408e55ae2cbdb</agent>
+        <description>Sends a personalized email notification to a student requesting a specific missing document, and schedules a 48-hour follow-up deadline. Use this after Check Missing Documents identifies a gap and you need to notify the student.</description>
+        <display_mode>inline</display_mode>
+        <display_output>true</display_output>
+        <document_status/>
+        <entity>sn_aia_agent</entity>
+        <entity_id>b15d2a11446203107f4408e55ae2cbdb</entity_id>
+        <execution_mode>copilot</execution_mode>
+        <inputs>[{"name":"student_sys_id","value":"","description":"Sys ID of the student to notify","mandatory":false},{"name":"missing_doc_type","value":"","description":"The type of document that is missing (e.g., \"Employment Letter\", \"I-20\")","mandatory":false}]</inputs>
+        <max_auto_executions>10</max_auto_executions>
+        <name>Send Document Request</name>
+        <output_transformation_strategy>none</output_transformation_strategy>
+        <post_message>Sent document request</post_message>
+        <post_processing_script/>
+        <pre_message>Sending document request</pre_message>
+        <pre_run>false</pre_run>
+        <requires_text_refined_message>false</requires_text_refined_message>
+        <requires_widget_transformation>true</requires_widget_transformation>
+        <should_display_refined_message>false</should_display_refined_message>
+        <sys_class_name>sn_aia_agent_tool_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-06 13:06:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>a5c31821442243107f4408e55ae2cb0b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Send Document Request</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sn_aia_agent_tool_m2m_a5c31821442243107f4408e55ae2cb0b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-06 13:06:32</sys_updated_on>
+        <timeout/>
+        <tool display_value="Send Document Request">25c3d421442243107f4408e55ae2cba4</tool>
+        <tool_attributes>{}</tool_attributes>
+        <transformation_instructions/>
+        <widgets>db0e858eff62b210f465ffffffffff2c</widgets>
+    </sn_aia_agent_tool_m2m>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sn_aia_agent_tool_m2m_a5c31821442243107f4408e55ae2cb0b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent_tool_m2m"><sn_aia_agent_tool_m2m action="INSERT_OR_UPDATE"><active>true</active><agent display_value="Sentinel Compliance Agentss">b15d2a11446203107f4408e55ae2cbdb</agent><description>Sends a personalized email notification to a student requesting a specific missing document, and schedules a 48-hour follow-up deadline. Use this after Check Missing Documents identifies a gap and you need to notify the student.</description><display_mode>inline</display_mode><display_output>true</display_output><document_status/><entity>sn_aia_agent</entity><entity_id>b15d2a11446203107f4408e55ae2cbdb</entity_id><execution_mode>copilot</execution_mode><inputs>[{"name":"student_sys_id","value":"","description":"Sys ID of the student to notify","mandatory":false},{"name":"missing_doc_type","value":"","description":"The type of document that is missing (e.g., \"Employment Letter\", \"I-20\")","mandatory":false}]</inputs><max_auto_executions>10</max_auto_executions><name>Send Document Request</name><output_transformation_strategy>none</output_transformation_strategy><post_message>Sent document request</post_message><post_processing_script/><pre_message>Sending document request</pre_message><pre_run>false</pre_run><requires_text_refined_message>false</requires_text_refined_message><requires_widget_transformation>true</requires_widget_transformation><should_display_refined_message>false</should_display_refined_message><sys_class_name>sn_aia_agent_tool_m2m</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-06 13:06:32</sys_created_on><sys_domain>global</sys_domain><sys_id>a5c31821442243107f4408e55ae2cb0b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Send Document Request</sys_name><sys_overrides/><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sn_aia_agent_tool_m2m_a5c31821442243107f4408e55ae2cb0b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-06 13:06:32</sys_updated_on><timeout/><tool display_value="Send Document Request">25c3d421442243107f4408e55ae2cba4</tool><tool_attributes>{}</tool_attributes><transformation_instructions/><widgets>db0e858eff62b210f465ffffffffff2c</widgets></sn_aia_agent_tool_m2m></record_update>]]></payload>
+        <payload_hash>-1866180273</payload_hash>
+        <record_name>Send Document Request</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-06 13:06:32</sys_created_on>
+        <sys_id>e5c31821442243107f4408e55ae2cb0f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fd72ebe7c0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-06 13:06:32</sys_updated_on>
+        <type>Agent Tool</type>
+        <update_guid>69c318211f2243106d19f0f29695610e</update_guid>
+        <update_guid_history>69c318211f2243106d19f0f29695610e:-1866180273</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Send Document Request">62538cb545a643107f4487559c1202ae</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 06:33:16</sys_created_on>
+        <sys_db_object display_value="" name="sn_aia_agent_tool_m2m">sn_aia_agent_tool_m2m</sys_db_object>
+        <sys_id>1582990004a04d748425e2035eb0fe89</sys_id>
+        <sys_metadata>a5c31821442243107f4408e55ae2cb0b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Send Document Request</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sn_aia_agent_tool_m2m_a5c31821442243107f4408e55ae2cb0b</sys_update_name>
+        <sys_update_version display_value="sn_aia_agent_tool_m2m_a5c31821442243107f4408e55ae2cb0b">e5c31821442243107f4408e55ae2cb0f</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 06:33:16</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_aw_list">
+    <sys_aw_list action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category display_value="Students">855f626545ea03107f4487559c12029e</category>
+        <columns>student_id,first_name,last_name,enrollment_status,program,email,phone,assigned_advisor,expected_graduation,immigration_health_score,risk_level</columns>
+        <condition table="x_snc_sentinel_ai_international_student">^ORDERBYimmigration_health_score<item endquery="false" field="" goto="false" newquery="false" operator="ORDERBY" or="false" value="immigration_health_score"/>
+        </condition>
+        <groups/>
+        <list_attributes/>
+        <order>10</order>
+        <roles>x_snc_sentinel_ai.admin,x_snc_sentinel_ai.sentinel_advisor,admin</roles>
+        <sys_class_name>sys_aw_list</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 01:37:46</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>be5fb6e5456e03107f4487559c120293</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>International Students</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_aw_list_be5fb6e5456e03107f4487559c120293</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 01:37:46</sys_updated_on>
+        <table>x_snc_sentinel_ai_international_student</table>
+        <title>International Students</title>
+        <user/>
+        <workspace display_value="Sentinel AI Advisor Workspace">2651fa6945ea03107f4487559c120213</workspace>
+    </sys_aw_list>
+</record_update>

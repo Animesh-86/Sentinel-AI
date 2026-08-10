@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">b14f3e81cdee03107f44acc3c2fbb507</canvas>
+        <component display_value="List">7ff373544303121093711347efb8f23c</component>
+        <component_props>{"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MzYzNjA0MzU5NjM=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNell6TmpBME16VTVOak09MTczNjM2MDQzNjgwMQ==","numberFormat":{"customFormat":false}}],"showHeader":true,"wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"headingLevel":2,"limit":10,"columnLimit":0,"maxCharLimit":40,"showPersonalization":false,"hideDotwalk":false,"showColumnReorder":true,"showColumnGrouping":true,"showColumnResizing":true,"showColumnFiltering":false,"showColumnSorting":true,"allowAdditionalGroupByPerMetric":false,"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4X3NuY19zZW50aW5lbF9haV9haV9nb3Zlcm5hbmNlX2F1ZGl0X3RyYWlsMTc4NTkzNTM2MDU0MQ==","groupByField":"executed_at","isRange":true,"isChoice":false,"isPaBucket":false}],"maxNumberOfGroups":"ALL","numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"hideZeroValues":false}],"sortByOrder":"desc","followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableCustomEmptyState":false,"componentId":"6f9xvb1y","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","filterConfigurations":"@state.parFilters","table":"x_snc_sentinel_ai_ai_governance_audit_trail","groupByField":"executed_at","showLinks":true,"wrapCellContent":"useLineBreaksUserPref","showViewAll":false,"showInlineEditing":true,"allowListPagination":true,"lineClamp":1,"headerTitleAlignment":"start","headerTitle":"Agent Action Audit Log","showBorder":true,"showExportOption":true,"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"AI Governance Audit Trail","sourceType":"table","tableOrViewName":"x_snc_sentinel_ai_ai_governance_audit_trail","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4X3NuY19zZW50aW5lbF9haV9haV9nb3Zlcm5hbmNlX2F1ZGl0X3RyYWlsMTc4NTkzNTM2MDU0MQ==","dataCategories":["trend","group","simple"]}],"bareBorder":false,"showAdditionalGroupBySelector":false}</component_props>
+        <h>15</h>
+        <name/>
+        <required_translations>[{"comment":"","code":"PAR_DASHBOARD.b14f3e81cdee03107f44acc3c2fbb507.aa3c8b01cd2243107f44acc3c2fbb540","message":"No data available."},{"comment":"","code":"PAR_DASHBOARD.b14f3e81cdee03107f44acc3c2fbb507.aa3c8b01cd2243107f44acc3c2fbb540","message":"There are no scores available for the selected criteria. Contact your admin for more info."},{"comment":"","code":"PAR_DASHBOARD.b14f3e81cdee03107f44acc3c2fbb507.aa3c8b01cd2243107f44acc3c2fbb540","message":"Agent Action Audit Log"},{"comment":"","code":"PAR_DASHBOARD.b14f3e81cdee03107f44acc3c2fbb507.aa3c8b01cd2243107f44acc3c2fbb540","message":"AI Governance Audit Trail"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-05 13:15:27</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>aa3c8b01cd2243107f44acc3c2fbb540</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>par_dashboard_widget_aa3c8b01cd2243107f44acc3c2fbb540</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 01:14:46</sys_updated_on>
+        <visualization/>
+        <w>13</w>
+        <widget_props/>
+        <x>25</x>
+        <y>17</y>
+    </par_dashboard_widget>
+</record_update>

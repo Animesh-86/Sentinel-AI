@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_version">
+    <sn_aia_version action="DELETE">
+        <condition/>
+        <instructions>Retrieve the student's current record: enrolment (CoE), documents, course progress, and attendance data.
+Compare required documents against uploaded documents and identify any that are missing, invalid, or expiring soon.
+Check attendance percentage and course progress status against Standard 8 thresholds (80% attendance, satisfactory progress).
+Calculate a confidence score for the situation based on how clear-cut the compliance gap is.
+If confidence is above 85%, take the routine action directly: send a document request, create a follow-up deadline, or update the case record.
+If confidence is between 60% and 85%, prepare a recommended action and route it to the advisor for approval instead of acting directly.
+If confidence is below 60%, or the issue involves a status violation or possible non-compliance reporting, escalate immediately to a human advisor and take no autonomous action.
+Log every action taken (or recommended) with the agent name, action type, confidence score, reasoning, and outcome.</instructions>
+        <state>published</state>
+        <sys_class_name>sn_aia_version</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-05 05:28:04</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>84412549cd6203107f44acc3c2fbb570</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>V1</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sn_aia_version_84412549cd6203107f44acc3c2fbb570</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-05 05:28:04</sys_updated_on>
+        <target_id>7f906109cd6203107f44acc3c2fbb559</target_id>
+        <target_table>sn_aia_agent</target_table>
+        <version_name>V1</version_name>
+        <version_number>1</version_number>
+    </sn_aia_version>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sn_aia_version_84412549cd6203107f44acc3c2fbb570</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_version"><sn_aia_version action="INSERT_OR_UPDATE"><condition/><instructions>Retrieve the student's current record: enrolment (CoE), documents, course progress, and attendance data.
+Compare required documents against uploaded documents and identify any that are missing, invalid, or expiring soon.
+Check attendance percentage and course progress status against Standard 8 thresholds (80% attendance, satisfactory progress).
+Calculate a confidence score for the situation based on how clear-cut the compliance gap is.
+If confidence is above 85%, take the routine action directly: send a document request, create a follow-up deadline, or update the case record.
+If confidence is between 60% and 85%, prepare a recommended action and route it to the advisor for approval instead of acting directly.
+If confidence is below 60%, or the issue involves a status violation or possible non-compliance reporting, escalate immediately to a human advisor and take no autonomous action.
+Log every action taken (or recommended) with the agent name, action type, confidence score, reasoning, and outcome.</instructions><state>published</state><sys_class_name>sn_aia_version</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-05 05:28:04</sys_created_on><sys_domain>global</sys_domain><sys_id>84412549cd6203107f44acc3c2fbb570</sys_id><sys_mod_count>0</sys_mod_count><sys_name>V1</sys_name><sys_overrides/><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sn_aia_version_84412549cd6203107f44acc3c2fbb570</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-05 05:28:04</sys_updated_on><target_id>7f906109cd6203107f44acc3c2fbb559</target_id><target_table>sn_aia_agent</target_table><version_name>V1</version_name><version_number>1</version_number></sn_aia_version></record_update>]]></payload>
+        <payload_hash>1980061468</payload_hash>
+        <record_name>V1</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-05 05:28:05</sys_created_on>
+        <sys_id>4c412549cd6203107f44acc3c2fbb574</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fd064a8770000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-05 05:28:05</sys_updated_on>
+        <type>AIA Version</type>
+        <update_guid>c84125498b620310f34d0b5c4d72c073</update_guid>
+        <update_guid_history>c84125498b620310f34d0b5c4d72c073:1980061468</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="V1">c5530cb545a643107f4487559c1202fe</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 06:33:12</sys_created_on>
+        <sys_db_object display_value="" name="sn_aia_version">sn_aia_version</sys_db_object>
+        <sys_id>1ff12090f63c479786db502e8ee5f0d1</sys_id>
+        <sys_metadata>84412549cd6203107f44acc3c2fbb570</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>V1</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sn_aia_version_84412549cd6203107f44acc3c2fbb570</sys_update_name>
+        <sys_update_version display_value="sn_aia_version_84412549cd6203107f44acc3c2fbb570">4c412549cd6203107f44acc3c2fbb574</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 06:33:12</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

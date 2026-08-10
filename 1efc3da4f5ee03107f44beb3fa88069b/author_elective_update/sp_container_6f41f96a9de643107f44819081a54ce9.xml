@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_container">
+    <sp_container action="DELETE">
+        <aria_label/>
+        <background_color/>
+        <background_image/>
+        <background_style>default</background_style>
+        <bootstrap_alt>false</bootstrap_alt>
+        <class_name/>
+        <container_class_name/>
+        <name>DSO Command Center - Container 2</name>
+        <order>2</order>
+        <semantic_tag/>
+        <sp_page display_value="advisor_home">fa69e96a9da643107f44819081a54c2c</sp_page>
+        <subheader>false</subheader>
+        <sys_class_name>sp_container</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-09 22:29:07</sys_created_on>
+        <sys_id>6f41f96a9de643107f44819081a54ce9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>DSO Command Center - Container 2</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sp_container_6f41f96a9de643107f44819081a54ce9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-09 22:29:07</sys_updated_on>
+        <title/>
+        <width>container</width>
+    </sp_container>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sp_container_6f41f96a9de643107f44819081a54ce9</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_container"><sp_container action="INSERT_OR_UPDATE"><aria_label/><background_color/><background_image/><background_style>default</background_style><bootstrap_alt>false</bootstrap_alt><class_name/><container_class_name/><name>DSO Command Center - Container 2</name><order>2</order><semantic_tag/><sp_page display_value="advisor_home">fa69e96a9da643107f44819081a54c2c</sp_page><subheader>false</subheader><sys_class_name>sp_container</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-09 22:29:07</sys_created_on><sys_id>6f41f96a9de643107f44819081a54ce9</sys_id><sys_mod_count>0</sys_mod_count><sys_name>DSO Command Center - Container 2</sys_name><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sp_container_6f41f96a9de643107f44819081a54ce9</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-09 22:29:07</sys_updated_on><title/><width>container</width></sp_container></record_update>]]></payload>
+        <payload_hash>1149700339</payload_hash>
+        <record_name>DSO Command Center - Container 2</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-09 22:29:07</sys_created_on>
+        <sys_id>ef41f96a9de643107f44819081a54ceb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fe8a4df650000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-09 22:29:07</sys_updated_on>
+        <type>Container</type>
+        <update_guid>e341f96af1e643102812efd2f2db63eb</update_guid>
+        <update_guid_history>e341f96af1e643102812efd2f2db63eb:1149700339</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="DSO Command Center - Container 2">ba51bd6a9de643107f44819081a54c72</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-09 22:29:20</sys_created_on>
+        <sys_db_object display_value="" name="sp_container">sp_container</sys_db_object>
+        <sys_id>0338eaa7e4334f53aa6c59def7724729</sys_id>
+        <sys_metadata>6f41f96a9de643107f44819081a54ce9</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>DSO Command Center - Container 2</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sp_container_6f41f96a9de643107f44819081a54ce9</sys_update_name>
+        <sys_update_version display_value="sp_container_6f41f96a9de643107f44819081a54ce9">ef41f96a9de643107f44819081a54ceb</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-09 22:29:20</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

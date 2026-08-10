@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_input">
+    <sys_sg_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <autofill_variable/>
+        <category/>
+        <description>Provide the reason for requesting the extension.</description>
+        <label>Reason for Extension</label>
+        <mandatory>true</mandatory>
+        <name>extension_reason</name>
+        <order>30</order>
+        <page/>
+        <parameter_screen display_value="Request Extension Form">a66daeb6316e43107f440ff4b7163e51</parameter_screen>
+        <parameter_section/>
+        <placeholder/>
+        <readonly>false</readonly>
+        <sys_class_name>sys_sg_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 21:39:49</sys_created_on>
+        <sys_id>db9fa23e316e43107f440ff4b7163e39</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Reason for Extension</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_sg_input_db9fa23e316e43107f440ff4b7163e39</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 21:39:49</sys_updated_on>
+        <type display_value="String">7debec1517021010f2b43b9fadb959e3</type>
+    </sys_sg_input>
+</record_update>

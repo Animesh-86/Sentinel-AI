@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile">
+    <ais_search_profile action="DELETE">
+        <active>true</active>
+        <creator_source/>
+        <description/>
+        <exclude_from_evaluation>true</exclude_from_evaluation>
+        <genius_result_assembly/>
+        <label>Sentinel Assistant Primary</label>
+        <name>x_snc_sentinel_ai_sentinel_assistant_primary</name>
+        <publish_id>c6542c0a-a1cc-4338-926b-7975cebc1b28</publish_id>
+        <qna_model_id>bert-qa-model-1.1.6</qna_model_id>
+        <state>DRAFT</state>
+        <sys_class_name>ais_search_profile</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 07:39:55</sys_created_on>
+        <sys_id>4c6fa76a31a203107f440ff4b7163e6e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Sentinel Assistant Primary</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>ais_search_profile_4c6fa76a31a203107f440ff4b7163e6e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 07:42:10</sys_updated_on>
+    </ais_search_profile>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>ais_search_profile_4c6fa76a31a203107f440ff4b7163e6e</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile"><ais_search_profile action="INSERT_OR_UPDATE"><active>true</active><creator_source/><description/><exclude_from_evaluation>true</exclude_from_evaluation><genius_result_assembly/><label>Sentinel Assistant Primary</label><name>x_snc_sentinel_ai_sentinel_assistant_primary</name><publish_id>c6542c0a-a1cc-4338-926b-7975cebc1b28</publish_id><qna_model_id>bert-qa-model-1.1.6</qna_model_id><state>DRAFT</state><sys_class_name>ais_search_profile</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-10 07:39:55</sys_created_on><sys_id>4c6fa76a31a203107f440ff4b7163e6e</sys_id><sys_mod_count>2</sys_mod_count><sys_name>Sentinel Assistant Primary</sys_name><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>ais_search_profile_4c6fa76a31a203107f440ff4b7163e6e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-10 07:42:10</sys_updated_on></ais_search_profile></record_update>]]></payload>
+        <payload_hash>190916663</payload_hash>
+        <record_name>Sentinel Assistant Primary</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 07:42:10</sys_created_on>
+        <sys_id>01ef2baa31a203107f440ff4b7163e12</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fea9f35850000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 07:42:10</sys_updated_on>
+        <type>AI Search Search Profile</type>
+        <update_guid>05ef2baa70a203102d255c9437d97511</update_guid>
+        <update_guid_history>05ef2baa70a203102d255c9437d97511:190916663,c06fa76a45a20310bb9de2222ad040d1:1310633101,046fa76af3a20310f38fc7fc4d536176:-884612114</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Sentinel Assistant Primary">6576ec3e31aa03107f440ff4b7163e4c</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 11:40:37</sys_created_on>
+        <sys_db_object display_value="" name="ais_search_profile">ais_search_profile</sys_db_object>
+        <sys_id>22ac046e9eb44da0a5cb4bb60a53db10</sys_id>
+        <sys_metadata>4c6fa76a31a203107f440ff4b7163e6e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Sentinel Assistant Primary</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>ais_search_profile_4c6fa76a31a203107f440ff4b7163e6e</sys_update_name>
+        <sys_update_version display_value="ais_search_profile_4c6fa76a31a203107f440ff4b7163e6e">01ef2baa31a203107f440ff4b7163e12</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 11:40:37</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -6,7 +6,7 @@
         <caller_access/>
         <client_scripts_access>false</client_scripts_access>
         <configuration_access>false</configuration_access>
-        <create_access>false</create_access>
+        <create_access>true</create_access>
         <create_access_controls>true</create_access_controls>
         <delete_access>false</delete_access>
         <filter_extension/>
@@ -25,15 +25,15 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-08-03 20:52:07</sys_created_on>
         <sys_id>bd81a264f52643107f44beb3fa8806ca</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name>Uploaded Documents</sys_name>
         <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
         <sys_policy/>
         <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
         <sys_update_name>sys_db_object_bd81a264f52643107f44beb3fa8806ca</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-08-03 20:52:07</sys_updated_on>
-        <update_access>false</update_access>
+        <sys_updated_on>2026-08-06 19:38:21</sys_updated_on>
+        <update_access>true</update_access>
         <user_role display_value="x_snc_sentinel_ai.uploaded_documents_user" name="x_snc_sentinel_ai.uploaded_documents_user">4091e2a0f52643107f44beb3fa8806d3</user_role>
         <ws_access>true</ws_access>
     </sys_db_object>

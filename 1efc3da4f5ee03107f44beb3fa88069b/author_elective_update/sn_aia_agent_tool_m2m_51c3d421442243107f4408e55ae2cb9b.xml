@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent_tool_m2m">
+    <sn_aia_agent_tool_m2m action="DELETE">
+        <active>true</active>
+        <agent display_value="Sentinel Compliance Agentss">b15d2a11446203107f4408e55ae2cbdb</agent>
+        <description>Checks whether a student has missing or invalid documents required for their immigration request (OPT/CPT/etc). Compares uploaded documents against required documents and returns the list of gaps. Use this when you need to determine what documents a student still needs to submit.</description>
+        <display_mode>inline</display_mode>
+        <display_output>true</display_output>
+        <document_status/>
+        <entity>sn_aia_agent</entity>
+        <entity_id>b15d2a11446203107f4408e55ae2cbdb</entity_id>
+        <execution_mode>copilot</execution_mode>
+        <inputs>[{"name":"student_sys_id","value":"","description":"Sys ID of the student record (x_snt_student) to check documents for","mandatory":false}]</inputs>
+        <max_auto_executions>10</max_auto_executions>
+        <name>Check Missing Documents</name>
+        <output_transformation_strategy>none</output_transformation_strategy>
+        <post_message>Checked missing documents</post_message>
+        <post_processing_script/>
+        <pre_message>Checking missing documents</pre_message>
+        <pre_run>false</pre_run>
+        <requires_text_refined_message>false</requires_text_refined_message>
+        <requires_widget_transformation>true</requires_widget_transformation>
+        <should_display_refined_message>false</should_display_refined_message>
+        <sys_class_name>sn_aia_agent_tool_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-06 13:06:31</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>51c3d421442243107f4408e55ae2cb9b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Check Missing Documents</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sn_aia_agent_tool_m2m_51c3d421442243107f4408e55ae2cb9b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-06 13:06:31</sys_updated_on>
+        <timeout/>
+        <tool display_value="Check Missing Documents">05c31421442243107f4408e55ae2cbf3</tool>
+        <tool_attributes>{}</tool_attributes>
+        <transformation_instructions/>
+        <widgets>db0e858eff62b210f465ffffffffff2c</widgets>
+    </sn_aia_agent_tool_m2m>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sn_aia_agent_tool_m2m_51c3d421442243107f4408e55ae2cb9b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent_tool_m2m"><sn_aia_agent_tool_m2m action="INSERT_OR_UPDATE"><active>true</active><agent display_value="Sentinel Compliance Agentss">b15d2a11446203107f4408e55ae2cbdb</agent><description>Checks whether a student has missing or invalid documents required for their immigration request (OPT/CPT/etc). Compares uploaded documents against required documents and returns the list of gaps. Use this when you need to determine what documents a student still needs to submit.</description><display_mode>inline</display_mode><display_output>true</display_output><document_status/><entity>sn_aia_agent</entity><entity_id>b15d2a11446203107f4408e55ae2cbdb</entity_id><execution_mode>copilot</execution_mode><inputs>[{"name":"student_sys_id","value":"","description":"Sys ID of the student record (x_snt_student) to check documents for","mandatory":false}]</inputs><max_auto_executions>10</max_auto_executions><name>Check Missing Documents</name><output_transformation_strategy>none</output_transformation_strategy><post_message>Checked missing documents</post_message><post_processing_script/><pre_message>Checking missing documents</pre_message><pre_run>false</pre_run><requires_text_refined_message>false</requires_text_refined_message><requires_widget_transformation>true</requires_widget_transformation><should_display_refined_message>false</should_display_refined_message><sys_class_name>sn_aia_agent_tool_m2m</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-06 13:06:31</sys_created_on><sys_domain>global</sys_domain><sys_id>51c3d421442243107f4408e55ae2cb9b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Check Missing Documents</sys_name><sys_overrides/><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sn_aia_agent_tool_m2m_51c3d421442243107f4408e55ae2cb9b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-06 13:06:31</sys_updated_on><timeout/><tool display_value="Check Missing Documents">05c31421442243107f4408e55ae2cbf3</tool><tool_attributes>{}</tool_attributes><transformation_instructions/><widgets>db0e858eff62b210f465ffffffffff2c</widgets></sn_aia_agent_tool_m2m></record_update>]]></payload>
+        <payload_hash>-1823250338</payload_hash>
+        <record_name>Check Missing Documents</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-06 13:06:32</sys_created_on>
+        <sys_id>a5c3d421442243107f4408e55ae2cba3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fd72ebdfd0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-06 13:06:32</sys_updated_on>
+        <type>Agent Tool</type>
+        <update_guid>29c3d421b02243103a876205e42136a2</update_guid>
+        <update_guid_history>29c3d421b02243103a876205e42136a2:-1823250338</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Check Missing Documents">a2538cb545a643107f4487559c1202a2</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 06:33:16</sys_created_on>
+        <sys_db_object display_value="" name="sn_aia_agent_tool_m2m">sn_aia_agent_tool_m2m</sys_db_object>
+        <sys_id>0efa9b89b1cd48208308fc3e24b4dcc1</sys_id>
+        <sys_metadata>51c3d421442243107f4408e55ae2cb9b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Check Missing Documents</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sn_aia_agent_tool_m2m_51c3d421442243107f4408e55ae2cb9b</sys_update_name>
+        <sys_update_version display_value="sn_aia_agent_tool_m2m_51c3d421442243107f4408e55ae2cb9b">a5c3d421442243107f4408e55ae2cba3</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 06:33:16</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

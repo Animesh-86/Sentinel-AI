@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function() {
+  /* widget controller */
+  var c = this;
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css/>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id>sentinel_dso_triage</id>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>Sentinel DSO Triage Queue</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+    data.students = [];
+    var gr = new GlideRecord('x_snc_sentinel_ai_international_student');
+    gr.addQuery('assigned_advisor.user', gs.getUserID());
+    gr.orderBy('health_score'); // Lowest score (highest risk) first
+    gr.setLimit(5);
+    gr.query();
+    
+    while (gr.next()) {
+        data.students.push({
+            sys_id: gr.getUniqueValue(),
+            name: gr.getDisplayValue('first_name') + ' ' + gr.getDisplayValue('last_name'),
+            score: gr.getValue('health_score'),
+            risk: gr.getDisplayValue('risk_level'),
+            visa: gr.getDisplayValue('visa_type')
+        });
+    }
+})();
+]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-09 22:22:09</sys_created_on>
+        <sys_id>a96fa9669de643107f44819081a54c59</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Sentinel DSO Triage Queue</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sp_widget_a96fa9669de643107f44819081a54c59</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-09 22:22:09</sys_updated_on>
+        <template><![CDATA[<div class="panel panel-default">
+  <div class="panel-heading">
+    <h3 class="panel-title"><i class="fa fa-exclamation-triangle text-danger"></i> Urgent Risk Triage</h3>
+  </div>
+  <div class="list-group">
+    <a href="?id=form&table=x_snc_sentinel_ai_international_student&sys_id={{student.sys_id}}" 
+       class="list-group-item" ng-repeat="student in data.students">
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <div>
+          <h4 style="margin: 0; font-weight: 600;">{{student.name}}</h4>
+          <small class="text-muted">{{student.visa}} Visa</small>
+        </div>
+        <div style="text-align: right;">
+          <span class="label" ng-class="{'label-danger': student.risk=='Critical', 'label-warning': student.risk=='High', 'label-success': student.risk=='Low'}">{{student.risk}}</span>
+          <div style="font-size: 11px; margin-top: 4px;">Score: {{student.score}}</div>
+        </div>
+      </div>
+    </a>
+    <div class="list-group-item text-center" ng-if="data.students.length == 0">
+      No urgent cases found. You're all caught up!
+    </div>
+  </div>
+</div>
+]]></template>
+    </sp_widget>
+</record_update>

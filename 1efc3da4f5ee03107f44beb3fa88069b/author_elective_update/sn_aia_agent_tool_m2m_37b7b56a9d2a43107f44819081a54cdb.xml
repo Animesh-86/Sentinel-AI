@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent_tool_m2m">
+    <sn_aia_agent_tool_m2m action="DELETE">
+        <active>true</active>
+        <agent display_value="Sentinel Compliance Agent">6e5335ae9de643107f44819081a54cfb</agent>
+        <description>Retrieves an international student's full compliance profile including visa type, health score, risk level, SEVIS ID, and assigned advisor.</description>
+        <display_mode>inline</display_mode>
+        <display_output>true</display_output>
+        <document_status/>
+        <entity>sn_aia_agent</entity>
+        <entity_id>6e5335ae9de643107f44819081a54cfb</entity_id>
+        <execution_mode>autopilot</execution_mode>
+        <inputs>[{"name":"student_name","value":"","description":"The name of the student to look up.","mandatory":false},{"name":"crudInputs","value":{"operation":"lookup","table":{"value":"x_snc_sentinel_ai_international_student","displayValue":"International Student"},"query":"first_name={{student_name}}","returnFields":[{"name":"first_name","label":"First Name","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"first_name","sublabel":"first_name"},{"name":"last_name","label":"Last Name","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"last_name","sublabel":"last_name"},{"name":"student_id","label":"Student ID","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"student_id","sublabel":"student_id"},{"name":"student_status","label":"Student Status","type":"choice","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"student_status","sublabel":"student_status"},{"name":"visa_type","label":"Visa Type","type":"choice","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"visa_type","sublabel":"visa_type"},{"name":"sevis_id","label":"SEVIS ID","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"sevis_id","sublabel":"sevis_id"},{"name":"immigration_health_score","label":"Immigration Health Score","type":"integer","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"immigration_health_score","sublabel":"immigration_health_score"},{"name":"risk_level","label":"Risk Level","type":"choice","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"risk_level","sublabel":"risk_level"},{"name":"assigned_advisor","label":"Assigned Advisor","type":"reference","referenceTable":"x_snc_sentinel_ai_advisor_dso_staff","referenceTableDefaultField":"advisor_name","referenceKey":null,"id":"assigned_advisor","sublabel":"assigned_advisor"}],"limit":"5","orderBy":"","sortType":""},"description":"CRUD Input Variables. These are already pre-defined. Under no circumstances should you prompt the user for this information or attempt to change these values."}]</inputs>
+        <max_auto_executions>10</max_auto_executions>
+        <name>Look Up Student Compliance Status</name>
+        <output_transformation_strategy>none</output_transformation_strategy>
+        <post_message/>
+        <post_processing_script/>
+        <pre_message/>
+        <pre_run>false</pre_run>
+        <requires_text_refined_message>false</requires_text_refined_message>
+        <requires_widget_transformation>true</requires_widget_transformation>
+        <should_display_refined_message>false</should_display_refined_message>
+        <sys_class_name>sn_aia_agent_tool_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-09 22:57:15</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>37b7b56a9d2a43107f44819081a54cdb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Look Up Student Compliance Status</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sn_aia_agent_tool_m2m_37b7b56a9d2a43107f44819081a54cdb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-09 22:57:15</sys_updated_on>
+        <timeout/>
+        <tool display_value="Look Up Student Compliance Status">f3b7f16a9d2a43107f44819081a54c17</tool>
+        <tool_attributes>{}</tool_attributes>
+        <transformation_instructions/>
+        <widgets>db0e858eff62b210f465ffffffffff2c</widgets>
+    </sn_aia_agent_tool_m2m>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sn_aia_agent_tool_m2m_37b7b56a9d2a43107f44819081a54cdb</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent_tool_m2m"><sn_aia_agent_tool_m2m action="INSERT_OR_UPDATE"><active>true</active><agent display_value="Sentinel Compliance Agent">6e5335ae9de643107f44819081a54cfb</agent><description>Retrieves an international student's full compliance profile including visa type, health score, risk level, SEVIS ID, and assigned advisor.</description><display_mode>inline</display_mode><display_output>true</display_output><document_status/><entity>sn_aia_agent</entity><entity_id>6e5335ae9de643107f44819081a54cfb</entity_id><execution_mode>autopilot</execution_mode><inputs>[{"name":"student_name","value":"","description":"The name of the student to look up.","mandatory":false},{"name":"crudInputs","value":{"operation":"lookup","table":{"value":"x_snc_sentinel_ai_international_student","displayValue":"International Student"},"query":"first_name={{student_name}}","returnFields":[{"name":"first_name","label":"First Name","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"first_name","sublabel":"first_name"},{"name":"last_name","label":"Last Name","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"last_name","sublabel":"last_name"},{"name":"student_id","label":"Student ID","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"student_id","sublabel":"student_id"},{"name":"student_status","label":"Student Status","type":"choice","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"student_status","sublabel":"student_status"},{"name":"visa_type","label":"Visa Type","type":"choice","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"visa_type","sublabel":"visa_type"},{"name":"sevis_id","label":"SEVIS ID","type":"string","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"sevis_id","sublabel":"sevis_id"},{"name":"immigration_health_score","label":"Immigration Health Score","type":"integer","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"immigration_health_score","sublabel":"immigration_health_score"},{"name":"risk_level","label":"Risk Level","type":"choice","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"risk_level","sublabel":"risk_level"},{"name":"assigned_advisor","label":"Assigned Advisor","type":"reference","referenceTable":"x_snc_sentinel_ai_advisor_dso_staff","referenceTableDefaultField":"advisor_name","referenceKey":null,"id":"assigned_advisor","sublabel":"assigned_advisor"}],"limit":"5","orderBy":"","sortType":""},"description":"CRUD Input Variables. These are already pre-defined. Under no circumstances should you prompt the user for this information or attempt to change these values."}]</inputs><max_auto_executions>10</max_auto_executions><name>Look Up Student Compliance Status</name><output_transformation_strategy>none</output_transformation_strategy><post_message/><post_processing_script/><pre_message/><pre_run>false</pre_run><requires_text_refined_message>false</requires_text_refined_message><requires_widget_transformation>true</requires_widget_transformation><should_display_refined_message>false</should_display_refined_message><sys_class_name>sn_aia_agent_tool_m2m</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-09 22:57:15</sys_created_on><sys_domain>global</sys_domain><sys_id>37b7b56a9d2a43107f44819081a54cdb</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Look Up Student Compliance Status</sys_name><sys_overrides/><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sn_aia_agent_tool_m2m_37b7b56a9d2a43107f44819081a54cdb</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-09 22:57:15</sys_updated_on><timeout/><tool display_value="Look Up Student Compliance Status">f3b7f16a9d2a43107f44819081a54c17</tool><tool_attributes>{}</tool_attributes><transformation_instructions/><widgets>db0e858eff62b210f465ffffffffff2c</widgets></sn_aia_agent_tool_m2m></record_update>]]></payload>
+        <payload_hash>-1546441534</payload_hash>
+        <record_name>Look Up Student Compliance Status</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-09 22:57:16</sys_created_on>
+        <sys_id>84c7f56a9d2a43107f44819081a54c14</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fe8bea6240000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-09 22:57:16</sys_updated_on>
+        <type>Agent Tool</type>
+        <update_guid>48c7f56a0d2a4310966c50be83492913</update_guid>
+        <update_guid_history>48c7f56a0d2a4310966c50be83492913:-1546441534</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Look Up Student Compliance Status">e2a4ec3a31aa03107f440ff4b7163e22</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 11:32:45</sys_created_on>
+        <sys_db_object display_value="" name="sn_aia_agent_tool_m2m">sn_aia_agent_tool_m2m</sys_db_object>
+        <sys_id>0ca3d8615d754d5382361299fda62a51</sys_id>
+        <sys_metadata>37b7b56a9d2a43107f44819081a54cdb</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Look Up Student Compliance Status</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sn_aia_agent_tool_m2m_37b7b56a9d2a43107f44819081a54cdb</sys_update_name>
+        <sys_update_version display_value="sn_aia_agent_tool_m2m_37b7b56a9d2a43107f44819081a54cdb">84c7f56a9d2a43107f44819081a54c14</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 11:32:45</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

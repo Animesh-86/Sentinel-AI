@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn">
+    <sys_rest_message_fn action="INSERT_OR_UPDATE">
+        <authentication_type>inherit_from_parent</authentication_type>
+        <basic_auth_password/>
+        <basic_auth_profile/>
+        <basic_auth_user/>
+        <content>To=${to_phone}&amp;From=${from_phone}&amp;Body=${message_body}&#13;
+</content>
+        <function_name>SendSMS</function_name>
+        <http_method>post</http_method>
+        <lock>false</lock>
+        <oauth2_profile/>
+        <protocol_name/>
+        <qualified_name>Twilio SMS WhatsApp Gateway [ SendSMS ]</qualified_name>
+        <rest_endpoint/>
+        <rest_message display_value="Twilio SMS WhatsApp Gateway">d1380c0e456ec3107f4487559c1202c1</rest_message>
+        <sys_class_name>sys_rest_message_fn</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-08 01:55:02</sys_created_on>
+        <sys_id>085cc44a45aec3107f4487559c1202f2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SendSMS</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_rest_message_fn_085cc44a45aec3107f4487559c1202f2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-08 01:55:02</sys_updated_on>
+        <use_auth_mid_server/>
+        <use_basic_auth>false</use_basic_auth>
+        <use_mid_server/>
+        <use_mutual_auth>false</use_mutual_auth>
+    </sys_rest_message_fn>
+</record_update>

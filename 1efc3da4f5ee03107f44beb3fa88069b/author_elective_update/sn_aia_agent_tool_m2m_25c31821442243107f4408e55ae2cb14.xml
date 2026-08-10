@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent_tool_m2m">
+    <sn_aia_agent_tool_m2m action="DELETE">
+        <active>true</active>
+        <agent display_value="Sentinel Compliance Agentss">b15d2a11446203107f4408e55ae2cbdb</agent>
+        <description>Updates the status of a student's employment authorization case (e.g., OPT/CPT application) and notifies the student of the change. Use this when an application's status needs to change, such as when it moves from Submitted to Approved.</description>
+        <display_mode>inline</display_mode>
+        <display_output>true</display_output>
+        <document_status/>
+        <entity>sn_aia_agent</entity>
+        <entity_id>b15d2a11446203107f4408e55ae2cbdb</entity_id>
+        <execution_mode>copilot</execution_mode>
+        <inputs>[{"name":"new_status","value":"","description":"New status value (e.g., \"Approved\", \"Rejected\", \"Pending Review\")","mandatory":false},{"name":"employment_auth_sys_id","value":"","description":"Sys ID of the Work Authorization record to update","mandatory":false},{"name":"crudInputs","value":{"operation":"update","table":{"value":"x_snc_sentinel_ai_work_authorization_opt_cpt","displayValue":"Work Authorization (OPT/CPT)"},"query":"sys_id={{employment_auth_sys_id}}","fieldValues":[{"field":{"name":"status","label":"Status","type":"choice","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"status","sublabel":"status"},"value":{"fieldValue":"{{new_status}}"}}]},"description":"CRUD Input Variables. These are already pre-defined. Under no circumstances should you prompt the user for this information or attempt to change these values."}]</inputs>
+        <max_auto_executions>10</max_auto_executions>
+        <name>Update Case Status</name>
+        <output_transformation_strategy>none</output_transformation_strategy>
+        <post_message>Updated case status</post_message>
+        <post_processing_script/>
+        <pre_message>Updating case status</pre_message>
+        <pre_run>false</pre_run>
+        <requires_text_refined_message>false</requires_text_refined_message>
+        <requires_widget_transformation>true</requires_widget_transformation>
+        <should_display_refined_message>false</should_display_refined_message>
+        <sys_class_name>sn_aia_agent_tool_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-06 13:06:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>25c31821442243107f4408e55ae2cb14</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Update Case Status</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sn_aia_agent_tool_m2m_25c31821442243107f4408e55ae2cb14</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-06 13:06:32</sys_updated_on>
+        <timeout/>
+        <tool display_value="Update Case Status">29c31821442243107f4408e55ae2cb10</tool>
+        <tool_attributes>{}</tool_attributes>
+        <transformation_instructions/>
+        <widgets>db0e858eff62b210f465ffffffffff2c</widgets>
+    </sn_aia_agent_tool_m2m>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sn_aia_agent_tool_m2m_25c31821442243107f4408e55ae2cb14</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_agent_tool_m2m"><sn_aia_agent_tool_m2m action="INSERT_OR_UPDATE"><active>true</active><agent display_value="Sentinel Compliance Agentss">b15d2a11446203107f4408e55ae2cbdb</agent><description>Updates the status of a student's employment authorization case (e.g., OPT/CPT application) and notifies the student of the change. Use this when an application's status needs to change, such as when it moves from Submitted to Approved.</description><display_mode>inline</display_mode><display_output>true</display_output><document_status/><entity>sn_aia_agent</entity><entity_id>b15d2a11446203107f4408e55ae2cbdb</entity_id><execution_mode>copilot</execution_mode><inputs>[{"name":"new_status","value":"","description":"New status value (e.g., \"Approved\", \"Rejected\", \"Pending Review\")","mandatory":false},{"name":"employment_auth_sys_id","value":"","description":"Sys ID of the Work Authorization record to update","mandatory":false},{"name":"crudInputs","value":{"operation":"update","table":{"value":"x_snc_sentinel_ai_work_authorization_opt_cpt","displayValue":"Work Authorization (OPT/CPT)"},"query":"sys_id={{employment_auth_sys_id}}","fieldValues":[{"field":{"name":"status","label":"Status","type":"choice","referenceTable":null,"referenceTableDefaultField":null,"referenceKey":null,"id":"status","sublabel":"status"},"value":{"fieldValue":"{{new_status}}"}}]},"description":"CRUD Input Variables. These are already pre-defined. Under no circumstances should you prompt the user for this information or attempt to change these values."}]</inputs><max_auto_executions>10</max_auto_executions><name>Update Case Status</name><output_transformation_strategy>none</output_transformation_strategy><post_message>Updated case status</post_message><post_processing_script/><pre_message>Updating case status</pre_message><pre_run>false</pre_run><requires_text_refined_message>false</requires_text_refined_message><requires_widget_transformation>true</requires_widget_transformation><should_display_refined_message>false</should_display_refined_message><sys_class_name>sn_aia_agent_tool_m2m</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-06 13:06:32</sys_created_on><sys_domain>global</sys_domain><sys_id>25c31821442243107f4408e55ae2cb14</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Update Case Status</sys_name><sys_overrides/><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sn_aia_agent_tool_m2m_25c31821442243107f4408e55ae2cb14</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-06 13:06:32</sys_updated_on><timeout/><tool display_value="Update Case Status">29c31821442243107f4408e55ae2cb10</tool><tool_attributes>{}</tool_attributes><transformation_instructions/><widgets>db0e858eff62b210f465ffffffffff2c</widgets></sn_aia_agent_tool_m2m></record_update>]]></payload>
+        <payload_hash>-1107174903</payload_hash>
+        <record_name>Update Case Status</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-06 13:06:32</sys_created_on>
+        <sys_id>65c31821442243107f4408e55ae2cb18</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fd72ebf360000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-06 13:06:32</sys_updated_on>
+        <type>Agent Tool</type>
+        <update_guid>e5c31821262243100f6107e5da8b2c17</update_guid>
+        <update_guid_history>e5c31821262243100f6107e5da8b2c17:-1107174903</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Update Case Status">5a538cb545a643107f4487559c120263</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 06:33:15</sys_created_on>
+        <sys_db_object display_value="" name="sn_aia_agent_tool_m2m">sn_aia_agent_tool_m2m</sys_db_object>
+        <sys_id>4624dd53e6a0434aba737f039ece95a9</sys_id>
+        <sys_metadata>25c31821442243107f4408e55ae2cb14</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Update Case Status</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sn_aia_agent_tool_m2m_25c31821442243107f4408e55ae2cb14</sys_update_name>
+        <sys_update_version display_value="sn_aia_agent_tool_m2m_25c31821442243107f4408e55ae2cb14">65c31821442243107f4408e55ae2cb18</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 06:33:15</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

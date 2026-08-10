@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_aia_tool">
+    <sn_aia_tool action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description>Calculates a student's immigration compliance risk score and determines whether to act autonomously, recommend action for advisor approval, or escalate to a human advisor based on confidence thresholds. Use this to assess risk level before taking any compliance action on a student's case.</description>
+        <input_schema>[{"name":"student_sys_id","description":"Sys ID of the student to evaluate risk for","mandatory":true}]</input_schema>
+        <name>Evaluate and Escalate</name>
+        <record_type>custom</record_type>
+        <script><![CDATA[(function execute(input, output) {
+    var studentId = input.student_sys_id;
+    
+    // Call the risk engine script include (confirm exact name/method with Animesh/Anuj)
+    var riskEngine = new SentinelRiskEngine();
+    var score = riskEngine.calculateScore(studentId);
+    
+    var decision = {};
+    
+    if (score < 40) {
+        decision.confidence = 0.50;
+        decision.action = "Escalate to Human";
+        decision.risk_level = "Critical";
+    } else if (score < 60) {
+        decision.confidence = 0.70;
+        decision.action = "Recommend action to advisor";
+        decision.risk_level = "High";
+    } else {
+        decision.confidence = 0.90;
+        decision.action = "Continue autonomous actions";
+        decision.risk_level = "Normal";
+    }
+    
+    // Log the agent action
+    var log = new GlideRecordSecure('x_snc_sentinel_ai_ai_governance_audit_trail');
+    log.initialize();
+    log.agent_name = 'Compliance Agent';
+    log.action_type = decision.action;
+    log.confidence = decision.confidence;
+    log.reasoning = 'Risk score: ' + score + ' (' + decision.risk_level + ')';
+    log.status = (score < 40) ? 'Pending Approval' : 'Completed';
+    log.student = studentId;
+    log.insert();
+    
+    output.risk_score = score;
+    output.risk_level = decision.risk_level;
+    output.recommended_action = decision.action;
+    output.confidence = decision.confidence;
+})(input, output);]]></script>
+        <sys_class_name>sn_aia_tool</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-06 13:06:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>2dc31821442243107f4408e55ae2cb21</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Evaluate and Escalate</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sn_aia_tool_2dc31821442243107f4408e55ae2cb21</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-06 13:06:33</sys_updated_on>
+        <target_document/>
+        <target_document_table>sn_aia_tool</target_document_table>
+        <type>script</type>
+    </sn_aia_tool>
+</record_update>

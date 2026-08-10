@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Upload Immigration Document">32021e3a316a43107f440ff4b7163e0d</sc_cat_item>
+        <sc_category display_value="Sentinel AI – Immigration Services">50306499cdea43107f44acc3c2fbb538</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 19:31:27</sys_created_on>
+        <sys_id>cf32927a316a43107f440ff4b7163e13</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Sentinel AI – Immigration Services.Upload Immigration Document</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sc_cat_item_category_cf32927a316a43107f440ff4b7163e13</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 19:31:27</sys_updated_on>
+    </sc_cat_item_category>
+</record_update>

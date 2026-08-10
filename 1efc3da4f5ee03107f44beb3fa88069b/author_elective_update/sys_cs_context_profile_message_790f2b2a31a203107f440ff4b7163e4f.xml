@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cs_context_profile_message">
+    <sys_cs_context_profile_message action="DELETE">
+        <context_profile display_value="Sentinel Assistant">c50fe72a31a203107f440ff4b7163e7d</context_profile>
+        <message>Hi, I'm the Sentinel AI Assistant. I can help you check your compliance status and upcoming deadlines. How can I help?</message>
+        <sys_class_name>sys_cs_context_profile_message</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 07:38:23</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>790f2b2a31a203107f440ff4b7163e4f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Hi, I'm the Sentinel AI Assistant. I can help you check your compliance status and upcoming deadlines. How can I help?</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_update_name>sys_cs_context_profile_message_790f2b2a31a203107f440ff4b7163e4f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 07:46:07</sys_updated_on>
+        <type>greeting_guest</type>
+    </sys_cs_context_profile_message>
+    <sys_translated_text action="DELETE" query="documentkey=790f2b2a31a203107f440ff4b7163e4f"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</application>
+        <file_path/>
+        <instance_id>dbb1803093560750fb38f8284dba10c7</instance_id>
+        <instance_name>dlt-hck-8017-0006</instance_name>
+        <name>sys_cs_context_profile_message_790f2b2a31a203107f440ff4b7163e4f</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cs_context_profile_message"><sys_cs_context_profile_message action="INSERT_OR_UPDATE"><context_profile display_value="Sentinel Assistant">c50fe72a31a203107f440ff4b7163e7d</context_profile><message>Hi, I'm the Sentinel AI Assistant. I can help you check your compliance status and upcoming deadlines. How can I help?</message><sys_class_name>sys_cs_context_profile_message</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-10 07:38:23</sys_created_on><sys_domain>global</sys_domain><sys_id>790f2b2a31a203107f440ff4b7163e4f</sys_id><sys_mod_count>1</sys_mod_count><sys_name>Hi, I'm the Sentinel AI Assistant. I can help you check your compliance status and upcoming deadlines. How can I help?</sys_name><sys_overrides/><sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package><sys_policy/><sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope><sys_update_name>sys_cs_context_profile_message_790f2b2a31a203107f440ff4b7163e4f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-10 07:46:07</sys_updated_on><type>greeting_guest</type></sys_cs_context_profile_message><sys_translated_text action="delete_multiple" query="documentkey=790f2b2a31a203107f440ff4b7163e4f"/></record_update>]]></payload>
+        <payload_hash>1183244592</payload_hash>
+        <record_name>Hi, I'm the Sentinel AI Assistant. I can help you check your compliance status and upcoming deadline</record_name>
+        <reverted_from/>
+        <source>db860724f56a43107f44beb3fa880646</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 07:46:07</sys_created_on>
+        <sys_id>c3c0772e31a203107f440ff4b7163ec7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19feaa2d5d10000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 07:46:07</sys_updated_on>
+        <type>Custom Greetings and Setup Messages</type>
+        <update_guid>c7c0772e80a203100cd22cb6ce5f13c6</update_guid>
+        <update_guid_history>c7c0772e80a203100cd22cb6ce5f13c6:1183244592,710f2b2ae4a203104a216f103ec28451:-1538465678</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 11:40:29</sys_created_on>
+        <sys_db_object display_value="" name="sys_cs_context_profile_message">sys_cs_context_profile_message</sys_db_object>
+        <sys_id>89a28cdd2da24aec82abdd3269e8a304</sys_id>
+        <sys_metadata>790f2b2a31a203107f440ff4b7163e4f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Hi, I'm the Sentinel AI Assistant. I can help you check your compliance status and upcoming deadlines. How can I help?</sys_name>
+        <sys_package display_value="Sentinel AI" source="x_snc_sentinel_ai">1efc3da4f5ee03107f44beb3fa88069b</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Sentinel AI">1efc3da4f5ee03107f44beb3fa88069b</sys_scope>
+        <sys_scope_delete display_value="">621398ff20ea403c89418dfcfab15619</sys_scope_delete>
+        <sys_update_name>sys_cs_context_profile_message_790f2b2a31a203107f440ff4b7163e4f</sys_update_name>
+        <sys_update_version display_value="sys_cs_context_profile_message_790f2b2a31a203107f440ff4b7163e4f">c3c0772e31a203107f440ff4b7163ec7</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 11:40:29</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
