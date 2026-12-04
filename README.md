@@ -101,6 +101,14 @@ flowchart TD
 5. **Advisor Intervention:** Relevant cases and risk information are made available through the advisor command center.
 6. **Automated Communication:** Integrated communication services support student notifications and follow-ups.
 
+## Project Demonstration
+
+Watch Sentinel AI in action:
+
+[▶ Watch the Sentinel AI Demo Video](https://drive.google.com/file/d/1BSvgddKz9mBffvUbqdk1hwLj0u1P6rOQ/view?usp=drive_link)
+
+The demonstration showcases the platform's key features, AI-powered document processing, risk assessment, and advisor workflows.
+
 ## Why Sentinel AI?
 
 Most traditional approaches focus on identifying and addressing compliance problems after they have occurred.
